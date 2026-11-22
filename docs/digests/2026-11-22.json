@@ -1,0 +1,238 @@
+{
+  "date": "2026-11-22",
+  "generatedAt": "2026-11-22T08:38:04.509Z",
+  "categories": [
+    {
+      "category": "credit_risk",
+      "label": "Credit Risk & Regulatory",
+      "color": "#e8c547",
+      "items": [
+        {
+          "title": "When vacancies become cheap: vacancy posting costs and equilibrium labour market tightness",
+          "url": "https://www.bankofengland.co.uk/working-paper/2026/when-vacancies-become-cheap-vacancy-posting-costs-and-equilibrium-labour-market-tightness",
+          "content": "Staff working papers set out research in progress by our staff, with the aim of encouraging comments and debate.",
+          "source": "Bank of England",
+          "publishedAt": "Fri, 20 Nov 2026 14:00:00 Z",
+          "summary": "Staff working papers set out research in progress by our staff, with the aim of encouraging comments and debate...."
+        },
+        {
+          "title": "Bank of England Weekly Report 18 November 2026",
+          "url": "https://www.bankofengland.co.uk/weekly-report/2026/18-november-2026",
+          "content": "Our weekly report contains the latest data on our assets and liabilities. We publish it every Thursday.",
+          "source": "Bank of England",
+          "publishedAt": "Thu, 19 Nov 2026 14:12:46 Z",
+          "summary": "Our weekly report contains the latest data on our assets and liabilities. We publish it every Thursday...."
+        }
+      ],
+      "generatedAt": "2026-11-22T08:38:00.178Z"
+    },
+    {
+      "category": "ai_research",
+      "label": "AI & ML Research",
+      "color": "#5e8aff",
+      "items": [
+        {
+          "title": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
+          "url": "https://huggingface.co/blog/inkling2mini",
+          "content": "",
+          "source": "Hugging Face",
+          "publishedAt": "Fri, 20 Nov 2026 00:00:00 GMT",
+          "summary": "..."
+        },
+        {
+          "title": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
+          "url": "https://huggingface.co/blog/harness-adapters-at-scale",
+          "content": "",
+          "source": "Hugging Face",
+          "publishedAt": "Fri, 20 Nov 2026 00:00:00 GMT",
+          "summary": "..."
+        },
+        {
+          "title": "Introducing Gemini 4 Neon",
+          "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
+          "content": "",
+          "source": "DeepMind",
+          "publishedAt": "Wed, 18 Nov 2026 21:35:43 +0000",
+          "summary": "..."
+        },
+        {
+          "title": "Genie 4 is now available",
+          "url": "https://deepmind.google/blog/genie-4-is-now-available/",
+          "content": "",
+          "source": "DeepMind",
+          "publishedAt": "Wed, 18 Nov 2026 18:13:42 +0000",
+          "summary": "..."
+        },
+        {
+          "title": "The most misunderstood graph in AI just got a major update",
+          "url": "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/",
+          "content": "A new report from the AI evaluation nonprofit METR finds that some AI capabilities are continuing to improve along an exponential trajectory—but it also indicates that models aren’t quite as good at tasks that require judgment as they are at coding.  The report is an update to the organization’s time horizon plot, which was widely…",
+          "source": "MIT Tech Review",
+          "publishedAt": "Fri, 20 Nov 2026 18:15:15 +0000",
+          "summary": "A new report from the AI evaluation nonprofit METR finds that some AI capabilities are continuing to improve along an exponential trajectory—but it also indicates that models aren’t quite as good at t..."
+        },
+        {
+          "title": "The Download: inside the quest to make our minds immortal",
+          "url": "https://www.technologyreview.com/2026/11/20/1149371/the-download-quest-to-make-minds-immortal/",
+          "content": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. What we learned when our Roundtables explored the quest to make minds immortal To preserve our sense of self, some scientists are working on ways to keep our brains going—even beyond…",
+          "source": "MIT Tech Review",
+          "publishedAt": "Fri, 20 Nov 2026 13:10:00 +0000",
+          "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. What we learned when our Roundtables explored the quest to mak..."
+        }
+      ],
+      "generatedAt": "2026-11-22T08:38:00.839Z"
+    },
+    {
+      "category": "macro",
+      "label": "Macro & Markets",
+      "color": "#3dd6c8",
+      "items": [
+        {
+          "title": "Argentina’s borrowing costs jump as Milei’s falling popularity rattles investors",
+          "url": "https://www.ft.com/content/f3ecede4-74a3-431a-89c5-a06fcd30812a?syn-25a6b1a6=1",
+          "content": "Libertarian’s financing plans and declining approval ratings damp spirits ahead of re-election bid",
+          "source": "FT Markets",
+          "publishedAt": "Sun, 22 Nov 2026 05:00:14 GMT",
+          "summary": "Libertarian’s financing plans and declining approval ratings damp spirits ahead of re-election bid..."
+        },
+        {
+          "title": "Tech suppliers raise AI server prices up to 45% months after deals are signed",
+          "url": "https://www.ft.com/content/dd2a6594-6146-4ff1-ac8e-54749c1fc99f?syn-25a6b1a6=1",
+          "content": "Dell, HPE, Lenovo and Supermicro demand more for equipment, with the increased costs hitting trading firms",
+          "source": "FT Markets",
+          "publishedAt": "Sun, 22 Nov 2026 05:00:06 GMT",
+          "summary": "Dell, HPE, Lenovo and Supermicro demand more for equipment, with the increased costs hitting trading firms..."
+        },
+        {
+          "title": "\n        Bond yields are rising everywhere—except China\n      ",
+          "url": "https://www.economist.com/finance-and-economics/2026/11/19/bond-yields-are-rising-everywhere-except-china",
+          "content": "The Chinese central bank has cut interest rates despite itself",
+          "source": "The Economist",
+          "publishedAt": "Thu, 19 Nov 2026 10:04:37 +0000",
+          "summary": "The Chinese central bank has cut interest rates despite itself..."
+        },
+        {
+          "title": "\n        Europe tightens sanctions on Russia. America loosens them\n      ",
+          "url": "https://www.economist.com/finance-and-economics/2026/11/19/europe-tightens-sanctions-on-russia-america-loosens-them",
+          "content": "The West’s sanctions regimes are pulling in opposite directions",
+          "source": "The Economist",
+          "publishedAt": "Thu, 19 Nov 2026 10:03:23 +0000",
+          "summary": "The West’s sanctions regimes are pulling in opposite directions..."
+        },
+        {
+          "title": "Senate passes bipartisan bill to cut permitting times for energy projects; House to vote next month",
+          "url": "https://seekingalpha.com/news/4675399-senate-passes-bipartisan-bill-to-cut-permitting-times-for-energy-projects-house-to-vote-next-month?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "content": "",
+          "source": "Seeking Alpha",
+          "publishedAt": "Sat, 21 Nov 2026 21:30:34 -0500",
+          "summary": "..."
+        },
+        {
+          "title": "Here are the major earnings before the open Monday",
+          "url": "https://seekingalpha.com/news/4675400-here-are-the-major-earnings-before-the-open-monday?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "content": "",
+          "source": "Seeking Alpha",
+          "publishedAt": "Sat, 21 Nov 2026 18:00:39 -0500",
+          "summary": "..."
+        },
+        {
+          "title": "Why gold’s five-year winning streak is under threat after dramatic selloff ",
+          "url": "https://economictimes.indiatimes.com/markets/commodities/why-golds-five-year-winning-streak-is-under-threat-after-dramatic-selloff/articleshow/136070323.cms",
+          "content": "Gold has fallen to around $3,510 an ounce after hitting a record $5,594.82 earlier in 2026, putting it on track for its first annual loss in five years. A stronger dollar, elevated bond yields, profit-booking and weaker safe-haven demand continue to pressure prices.",
+          "source": "ET Markets",
+          "publishedAt": "Sun, 22 Nov 2026 13:51:09 +0530",
+          "summary": "Gold has fallen to around $3,510 an ounce after hitting a record $5,594.82 earlier in 2026, putting it on track for its first annual loss in five years. A stronger dollar, elevated bond yields, profit..."
+        },
+        {
+          "title": "InvIT IPO rush gathers pace; 4-5 private trusts likely to go public by Mar 2027 ",
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/invit-ipo-rush-gathers-pace-4-5-private-trusts-likely-to-go-public-by-mar-2027/articleshow/136069094.cms",
+          "content": "Four to five Infrastructure Investment Trusts are expected to launch public offerings to raise Rs 17,000 crore by 2027. These offerings aim to mobilise long-term capital for infrastructure development while appealing to a broader pool of investors. Notable companies like Brookfield and Investcorp are preparing to shift to public InvITs. In the past, InvITs raised around Rs 88,000 crore, demonstrating investor appetite.",
+          "source": "ET Markets",
+          "publishedAt": "Sun, 22 Nov 2026 12:15:10 +0530",
+          "summary": "Four to five Infrastructure Investment Trusts are expected to launch public offerings to raise Rs 17,000 crore by 2027. These offerings aim to mobilise long-term capital for infrastructure development..."
+        }
+      ],
+      "generatedAt": "2026-11-22T08:38:02.188Z"
+    },
+    {
+      "category": "breakthroughs",
+      "label": "Science Breakthroughs",
+      "color": "#ff6b6b",
+      "items": [
+        {
+          "title": "BepiColombo finally reaches Mercury after eight-year odyssey",
+          "url": "https://www.nature.com/articles/d41586-026-03803-8",
+          "content": "",
+          "source": "Nature",
+          "publishedAt": "2026-11-21T00:00:00.000Z",
+          "summary": "..."
+        },
+        {
+          "title": "How AI is affecting science careers",
+          "url": "https://www.nature.com/articles/d41586-026-03680-1",
+          "content": "",
+          "source": "Nature",
+          "publishedAt": "2026-11-20T00:00:00.000Z",
+          "summary": "..."
+        },
+        {
+          "title": "AI may not work like the human brain after all, scientists discover",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261120075701.htm",
+          "content": "AI may not think like the human brain after all, according to a striking new discovery that challenges how scientists understand artificial intelligence. Researchers found that even AI models that closely predict brain activity may rely on internal processes the brain doesn't use, raising important questions about their reliability in neuroscience research.",
+          "source": "Science Daily",
+          "publishedAt": "Sat, 21 Nov 2026 10:24:58 EST",
+          "summary": "AI may not think like the human brain after all, according to a striking new discovery that challenges how scientists understand artificial intelligence. Researchers found that even AI models that clo..."
+        },
+        {
+          "title": "Time may be far stranger than we realize. Scientists have a way to test it",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261120075558.htm",
+          "content": "Time may be far stranger than we realize, and scientists have proposed a way to detect clocks experiencing multiple flows of time simultaneously. Using atomic clocks with dramatically enhanced sensitivity, researchers hope to reveal a never-before-observed quantum effect that could transform our understanding of time and gravity.",
+          "source": "Science Daily",
+          "publishedAt": "Sat, 21 Nov 2026 10:09:46 EST",
+          "summary": "Time may be far stranger than we realize, and scientists have proposed a way to detect clocks experiencing multiple flows of time simultaneously. Using atomic clocks with dramatically enhanced sensiti..."
+        },
+        {
+          "title": "“Race realism” isn’t realistic—and it isn’t good science",
+          "url": "https://arstechnica.com/science/2026/11/race-realism-isnt-realistic-and-it-isnt-good-science/",
+          "content": "Modern genetics does not support claims of innate racial differences in intelligence.",
+          "source": "Ars Technica",
+          "publishedAt": "Sat, 21 Nov 2026 12:01:13 +0000",
+          "summary": "Modern genetics does not support claims of innate racial differences in intelligence...."
+        },
+        {
+          "title": "Watching as a giant star swallowed its neighbor and exploded",
+          "url": "https://arstechnica.com/science/2026/11/astronomers-watched-a-star-spiral-to-its-death-inside-a-giant-companion/",
+          "content": "A recent brightening turned out to be from a star orbiting inside another.",
+          "source": "Ars Technica",
+          "publishedAt": "Fri, 20 Nov 2026 20:41:17 +0000",
+          "summary": "A recent brightening turned out to be from a star orbiting inside another...."
+        }
+      ],
+      "generatedAt": "2026-11-22T08:38:02.903Z"
+    },
+    {
+      "category": "builder",
+      "label": "Builder & Product",
+      "color": "#c084fc",
+      "items": [
+        {
+          "title": "The Engineering Manager's role is under attack (again)",
+          "url": "https://www.manager.dev/newsletter/the-engineering-manager-s-role-is-under-attack-again",
+          "content": "Article URL: https://www.manager.dev/newsletter/the-engineering-manager-s-role-is-under-attack-again\nComments URL: https://news.ycombinator.com/item?id=50597014\nPoints: 34\n# Comments: 30",
+          "source": "Hacker News",
+          "publishedAt": "Sun, 22 Nov 2026 07:01:00 +0000",
+          "summary": "Article URL: https://www.manager.dev/newsletter/the-engineering-manager-s-role-is-under-attack-again\nComments URL: https://news.ycombinator.com/item?id=50597014\nPoints: 34\n# Comments: 30..."
+        },
+        {
+          "title": "Notes on the discrete Fourier transform (DFT)",
+          "url": "https://eli.thegreenplace.net/2026/notes-on-the-discrete-fourier-transform-dft/",
+          "content": "Article URL: https://eli.thegreenplace.net/2026/notes-on-the-discrete-fourier-transform-dft/\nComments URL: https://news.ycombinator.com/item?id=50596960\nPoints: 17\n# Comments: 4",
+          "source": "Hacker News",
+          "publishedAt": "Sun, 22 Nov 2026 06:52:25 +0000",
+          "summary": "Article URL: https://eli.thegreenplace.net/2026/notes-on-the-discrete-fourier-transform-dft/\nComments URL: https://news.ycombinator.com/item?id=50596960\nPoints: 17\n# Comments: 4..."
+        }
+      ],
+      "generatedAt": "2026-11-22T08:38:04.509Z"
+    }
+  ]
+}
