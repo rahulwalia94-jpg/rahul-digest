@@ -1,0 +1,238 @@
+{
+  "date": "2026-11-23",
+  "generatedAt": "2026-11-23T09:35:40.329Z",
+  "categories": [
+    {
+      "category": "credit_risk",
+      "label": "Credit Risk & Regulatory",
+      "color": "#e8c547",
+      "items": [
+        {
+          "title": "When vacancies become cheap: vacancy posting costs and equilibrium labour market tightness",
+          "url": "https://www.bankofengland.co.uk/working-paper/2026/when-vacancies-become-cheap-vacancy-posting-costs-and-equilibrium-labour-market-tightness",
+          "content": "Staff working papers set out research in progress by our staff, with the aim of encouraging comments and debate.",
+          "source": "Bank of England",
+          "publishedAt": "Fri, 20 Nov 2026 14:00:00 Z",
+          "summary": "Staff working papers set out research in progress by our staff, with the aim of encouraging comments and debate...."
+        },
+        {
+          "title": "Bank of England Weekly Report 18 November 2026",
+          "url": "https://www.bankofengland.co.uk/weekly-report/2026/18-november-2026",
+          "content": "Our weekly report contains the latest data on our assets and liabilities. We publish it every Thursday.",
+          "source": "Bank of England",
+          "publishedAt": "Thu, 19 Nov 2026 14:12:46 Z",
+          "summary": "Our weekly report contains the latest data on our assets and liabilities. We publish it every Thursday...."
+        }
+      ],
+      "generatedAt": "2026-11-23T09:35:36.500Z"
+    },
+    {
+      "category": "ai_research",
+      "label": "AI & ML Research",
+      "color": "#5e8aff",
+      "items": [
+        {
+          "title": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
+          "url": "https://huggingface.co/blog/inkling2mini",
+          "content": "",
+          "source": "Hugging Face",
+          "publishedAt": "Fri, 20 Nov 2026 00:00:00 GMT",
+          "summary": "..."
+        },
+        {
+          "title": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
+          "url": "https://huggingface.co/blog/harness-adapters-at-scale",
+          "content": "",
+          "source": "Hugging Face",
+          "publishedAt": "Fri, 20 Nov 2026 00:00:00 GMT",
+          "summary": "..."
+        },
+        {
+          "title": "Introducing Gemini 4 Neon",
+          "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
+          "content": "",
+          "source": "DeepMind",
+          "publishedAt": "Wed, 18 Nov 2026 21:35:43 +0000",
+          "summary": "..."
+        },
+        {
+          "title": "Genie 4 is now available",
+          "url": "https://deepmind.google/blog/genie-4-is-now-available/",
+          "content": "",
+          "source": "DeepMind",
+          "publishedAt": "Wed, 18 Nov 2026 18:13:42 +0000",
+          "summary": "..."
+        },
+        {
+          "title": "The most misunderstood graph in AI just got a major update",
+          "url": "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/",
+          "content": "A new report from the AI evaluation nonprofit METR finds that some AI capabilities are continuing to improve along an exponential trajectory—but it also indicates that models aren’t quite as good at tasks that require judgment as they are at coding.  The report is an update to the organization’s time horizon plot, which was widely…",
+          "source": "MIT Tech Review",
+          "publishedAt": "Fri, 20 Nov 2026 18:15:15 +0000",
+          "summary": "A new report from the AI evaluation nonprofit METR finds that some AI capabilities are continuing to improve along an exponential trajectory—but it also indicates that models aren’t quite as good at t..."
+        },
+        {
+          "title": "The Download: inside the quest to make our minds immortal",
+          "url": "https://www.technologyreview.com/2026/11/20/1149371/the-download-quest-to-make-minds-immortal/",
+          "content": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. What we learned when our Roundtables explored the quest to make minds immortal To preserve our sense of self, some scientists are working on ways to keep our brains going—even beyond…",
+          "source": "MIT Tech Review",
+          "publishedAt": "Fri, 20 Nov 2026 13:10:00 +0000",
+          "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. What we learned when our Roundtables explored the quest to mak..."
+        }
+      ],
+      "generatedAt": "2026-11-23T09:35:37.367Z"
+    },
+    {
+      "category": "macro",
+      "label": "Macro & Markets",
+      "color": "#3dd6c8",
+      "items": [
+        {
+          "title": "Wall Street set to rebound after AI stock sell-off",
+          "url": "https://www.ft.com/content/0f5a7285-fbf1-4120-86df-c9cca29644fc?syn-25a6b1a6=1",
+          "content": "Asian markets decline as South Korean chipmakers shed about 3%",
+          "source": "FT Markets",
+          "publishedAt": "Mon, 23 Nov 2026 09:35:16 GMT",
+          "summary": "Asian markets decline as South Korean chipmakers shed about 3%..."
+        },
+        {
+          "title": "From rotation to contagion",
+          "url": "https://www.ft.com/content/046984ab-9a7c-41fd-804c-fb356db28099?syn-25a6b1a6=1",
+          "content": "Plus, chips are not cheap",
+          "source": "FT Markets",
+          "publishedAt": "Mon, 23 Nov 2026 06:30:02 GMT",
+          "summary": "Plus, chips are not cheap..."
+        },
+        {
+          "title": "\n        How much more air can come out of the AI trade?\n      ",
+          "url": "https://www.economist.com/finance-and-economics/2026/11/22/how-much-more-air-can-come-out-of-the-ai-trade",
+          "content": "Markets are troubled—for good reason",
+          "source": "The Economist",
+          "publishedAt": "Sun, 22 Nov 2026 19:44:21 +0000",
+          "summary": "Markets are troubled—for good reason..."
+        },
+        {
+          "title": "\n        Saudi Arabia’s $1trn wealth pot suffers an identity crisis\n      ",
+          "url": "https://www.economist.com/finance-and-economics/2026/11/22/saudi-arabias-1trn-wealth-pot-suffers-an-identity-crisis",
+          "content": "The Public Investment Fund is distracted, and not just by war",
+          "source": "The Economist",
+          "publishedAt": "Sun, 22 Nov 2026 11:13:42 +0000",
+          "summary": "The Public Investment Fund is distracted, and not just by war..."
+        },
+        {
+          "title": "VNET Group GAAP EPADS of -$0.04, revenue of $442M",
+          "url": "https://seekingalpha.com/news/4675471-vnet-group-gaap-epads-of--004-revenue-of-442m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "content": "",
+          "source": "Seeking Alpha",
+          "publishedAt": "Mon, 23 Nov 2026 04:26:52 -0500",
+          "summary": "..."
+        },
+        {
+          "title": "Nasdaq futures lead rebound as Wall Street looks to recover from AI-driven selloff",
+          "url": "https://seekingalpha.com/news/4675470-sp500-nasdaq-dow-jones-outlook-stock-market?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "content": "",
+          "source": "Seeking Alpha",
+          "publishedAt": "Mon, 23 Nov 2026 04:12:46 -0500",
+          "summary": "..."
+        },
+        {
+          "title": "India bonds give up marginal opening gains as profit booking takes over ",
+          "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-give-up-marginal-opening-gains-as-profit-booking-takes-over/articleshow/136093136.cms",
+          "content": "Indian government bonds fell after initial gains due to profit booking by traders and a sharp rupee decline. The benchmark yield of the 6.94% 2036 bond increased to 7.2185% during trading hours. Last week, the yield had dropped significantly due to lower US Treasury yields and a stronger rupee. Investors now focus on the upcoming Reserve Bank of India's policy decision on December 4.",
+          "source": "ET Markets",
+          "publishedAt": "Mon, 23 Nov 2026 12:46:54 +0530",
+          "summary": "Indian government bonds fell after initial gains due to profit booking by traders and a sharp rupee decline. The benchmark yield of the 6.94% 2036 bond increased to 7.2185% during trading hours. Last ..."
+        },
+        {
+          "title": "Rupee retreats, Goldman calls it a 'port of stability' in AI storm ",
+          "url": "https://economictimes.indiatimes.com/markets/forex/rupee-retreats-goldman-calls-it-a-port-of-stability-in-ai-storm/articleshow/136092977.cms",
+          "content": "The Indian rupee initially rose to a seven-month high before retreating amid corporate dollar buying. It is on track for a monthly gain of over 2%, bolstered by significant foreign investment in Indian equities. Analysts noted that the rupee's early gains pushed it into overbought territory, prompting some selling. Despite recent fluctuations, the rupee has remained stable compared to other major currencies.",
+          "source": "ET Markets",
+          "publishedAt": "Mon, 23 Nov 2026 12:39:49 +0530",
+          "summary": "The Indian rupee initially rose to a seven-month high before retreating amid corporate dollar buying. It is on track for a monthly gain of over 2%, bolstered by significant foreign investment in India..."
+        }
+      ],
+      "generatedAt": "2026-11-23T09:35:38.777Z"
+    },
+    {
+      "category": "breakthroughs",
+      "label": "Science Breakthroughs",
+      "color": "#ff6b6b",
+      "items": [
+        {
+          "title": "BepiColombo finally reaches Mercury after eight-year odyssey",
+          "url": "https://www.nature.com/articles/d41586-026-03803-8",
+          "content": "",
+          "source": "Nature",
+          "publishedAt": "2026-11-21T00:00:00.000Z",
+          "summary": "..."
+        },
+        {
+          "title": "How AI is affecting science careers",
+          "url": "https://www.nature.com/articles/d41586-026-03680-1",
+          "content": "",
+          "source": "Nature",
+          "publishedAt": "2026-11-20T00:00:00.000Z",
+          "summary": "..."
+        },
+        {
+          "title": "A 194-year-old tortoise has a remarkable anti-aging secret hidden in its DNA",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261121221130.htm",
+          "content": "At an astonishing 194 years old, Jonathan the giant tortoise is the world's oldest living land animal, and scientists may have finally uncovered the secrets behind his extraordinary lifespan. Researchers identified 287 unique genetic variants linked to processes that help repair damaged DNA, control inflammation, regulate insulin, and suppress cancer.",
+          "source": "Science Daily",
+          "publishedAt": "Sun, 22 Nov 2026 06:04:06 EST",
+          "summary": "At an astonishing 194 years old, Jonathan the giant tortoise is the world's oldest living land animal, and scientists may have finally uncovered the secrets behind his extraordinary lifespan. Research..."
+        },
+        {
+          "title": "DNA’s secret sunscreen may have helped life survive on early Earth",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261121221128.htm",
+          "content": "Scientists have uncovered a surprising reason why early life may have survived Earth's intense ultraviolet radiation: a key component of DNA appears to turn potentially destructive damage into something easier to repair. The discovery could help solve a decades-old evolutionary mystery and reveal how life endured the harsh conditions of our planet's earliest days.",
+          "source": "Science Daily",
+          "publishedAt": "Sun, 22 Nov 2026 06:31:14 EST",
+          "summary": "Scientists have uncovered a surprising reason why early life may have survived Earth's intense ultraviolet radiation: a key component of DNA appears to turn potentially destructive damage into somethi..."
+        },
+        {
+          "title": "“Race realism” isn’t realistic—and it isn’t good science",
+          "url": "https://arstechnica.com/science/2026/11/race-realism-isnt-realistic-and-it-isnt-good-science/",
+          "content": "Modern genetics does not support claims of innate racial differences in intelligence.",
+          "source": "Ars Technica",
+          "publishedAt": "Sat, 21 Nov 2026 12:01:13 +0000",
+          "summary": "Modern genetics does not support claims of innate racial differences in intelligence...."
+        },
+        {
+          "title": "Watching as a giant star swallowed its neighbor and exploded",
+          "url": "https://arstechnica.com/science/2026/11/astronomers-watched-a-star-spiral-to-its-death-inside-a-giant-companion/",
+          "content": "A recent brightening turned out to be from a star orbiting inside another.",
+          "source": "Ars Technica",
+          "publishedAt": "Fri, 20 Nov 2026 20:41:17 +0000",
+          "summary": "A recent brightening turned out to be from a star orbiting inside another...."
+        }
+      ],
+      "generatedAt": "2026-11-23T09:35:39.600Z"
+    },
+    {
+      "category": "builder",
+      "label": "Builder & Product",
+      "color": "#c084fc",
+      "items": [
+        {
+          "title": "CollectWise (YC F24) Is Hiring",
+          "url": "https://www.ycombinator.com/companies/collectwise/jobs/lgobCse-founding-customer-success-manager",
+          "content": "Article URL: https://www.ycombinator.com/companies/collectwise/jobs/lgobCse-founding-customer-success-manager\nComments URL: https://news.ycombinator.com/item?id=50608390\nPoints: 0\n# Comments: 0",
+          "source": "Hacker News",
+          "publishedAt": "Mon, 23 Nov 2026 07:01:08 +0000",
+          "summary": "Article URL: https://www.ycombinator.com/companies/collectwise/jobs/lgobCse-founding-customer-success-manager\nComments URL: https://news.ycombinator.com/item?id=50608390\nPoints: 0\n# Comments: 0..."
+        },
+        {
+          "title": "Yes, 17M lines of Lean is a lot",
+          "url": "https://micjm.com/blog/yes-17m-lines-of-lean-is-a-lot/",
+          "content": "Article URL: https://micjm.com/blog/yes-17m-lines-of-lean-is-a-lot/\nComments URL: https://news.ycombinator.com/item?id=50607668\nPoints: 51\n# Comments: 64",
+          "source": "Hacker News",
+          "publishedAt": "Mon, 23 Nov 2026 05:00:49 +0000",
+          "summary": "Article URL: https://micjm.com/blog/yes-17m-lines-of-lean-is-a-lot/\nComments URL: https://news.ycombinator.com/item?id=50607668\nPoints: 51\n# Comments: 64..."
+        }
+      ],
+      "generatedAt": "2026-11-23T09:35:40.329Z"
+    }
+  ]
+}
