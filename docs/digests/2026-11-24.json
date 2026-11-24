@@ -1,0 +1,206 @@
+{
+  "date": "2026-11-24",
+  "generatedAt": "2026-11-24T11:29:00.403Z",
+  "categories": [
+    {
+      "category": "credit_risk",
+      "label": "Credit Risk & Regulatory",
+      "color": "#e8c547",
+      "items": [
+        {
+          "title": "When vacancies become cheap: vacancy posting costs and equilibrium labour market tightness",
+          "url": "https://www.bankofengland.co.uk/working-paper/2026/when-vacancies-become-cheap-vacancy-posting-costs-and-equilibrium-labour-market-tightness",
+          "content": "Staff working papers set out research in progress by our staff, with the aim of encouraging comments and debate.",
+          "source": "Bank of England",
+          "publishedAt": "Fri, 20 Nov 2026 14:00:00 Z",
+          "summary": "Staff working papers set out research in progress by our staff, with the aim of encouraging comments and debate...."
+        },
+        {
+          "title": "Bank of England Weekly Report 18 November 2026",
+          "url": "https://www.bankofengland.co.uk/weekly-report/2026/18-november-2026",
+          "content": "Our weekly report contains the latest data on our assets and liabilities. We publish it every Thursday.",
+          "source": "Bank of England",
+          "publishedAt": "Thu, 19 Nov 2026 14:12:46 Z",
+          "summary": "Our weekly report contains the latest data on our assets and liabilities. We publish it every Thursday...."
+        }
+      ],
+      "generatedAt": "2026-11-24T11:28:53.411Z"
+    },
+    {
+      "category": "ai_research",
+      "label": "AI & ML Research",
+      "color": "#5e8aff",
+      "items": [
+        {
+          "title": "RoboTrack: Point tracking for real-world robotic manipulation",
+          "url": "https://huggingface.co/blog/allenai/robotrack",
+          "content": "",
+          "source": "Hugging Face",
+          "publishedAt": "Mon, 23 Nov 2026 17:20:37 GMT",
+          "summary": "..."
+        },
+        {
+          "title": "How to build and maintain an agentic evaluation",
+          "url": "https://huggingface.co/blog/agentic-evals",
+          "content": "",
+          "source": "Hugging Face",
+          "publishedAt": "Mon, 23 Nov 2026 00:00:00 GMT",
+          "summary": "..."
+        },
+        {
+          "title": "A legendary philosopher isn’t buying Anthropic’s consciousness argument",
+          "url": "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument/",
+          "content": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Before going public last week, Anthropic named the possibility that AI could be conscious or sentient as a risk factor for anyone investing. Given “the way we approach model sentience and moral…",
+          "source": "MIT Tech Review",
+          "publishedAt": "Mon, 23 Nov 2026 17:36:08 +0000",
+          "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Before going public last week, Anthropic named the possibility..."
+        },
+        {
+          "title": "The Download: AI’s judgment problem and carbon removal’s crop threat",
+          "url": "https://www.technologyreview.com/2026/11/23/1149548/the-download-ai-judgment-problem-carbon-removal-crop-threat/",
+          "content": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The most misunderstood graph in AI just got a major update A new report from the AI evaluation nonprofit METR finds that some capabilities are improving exponentially—but models aren’t as good…",
+          "source": "MIT Tech Review",
+          "publishedAt": "Mon, 23 Nov 2026 13:10:00 +0000",
+          "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The most misunderstood graph in AI just got a major update A n..."
+        }
+      ],
+      "generatedAt": "2026-11-24T11:28:54.209Z"
+    },
+    {
+      "category": "macro",
+      "label": "Macro & Markets",
+      "color": "#3dd6c8",
+      "items": [
+        {
+          "title": "US tech stocks set to slip after blistering rally",
+          "url": "https://www.ft.com/content/c0cb932a-076e-4471-8009-91749fde5f47?syn-25a6b1a6=1",
+          "content": "Asian markets rise as investors react to news of Jensen Huang’s reinstatement as Nvidia chief",
+          "source": "FT Markets",
+          "publishedAt": "Tue, 24 Nov 2026 11:04:25 GMT",
+          "summary": "Asian markets rise as investors react to news of Jensen Huang’s reinstatement as Nvidia chief..."
+        },
+        {
+          "title": "China extends pause in controls on critical mineral exports to US",
+          "url": "https://www.ft.com/content/9104866d-f69e-497d-aeb9-f7e0db59f143?syn-25a6b1a6=1",
+          "content": "Beijing’s dominance of supply chains has given it leverage against Washington",
+          "source": "FT Markets",
+          "publishedAt": "Tue, 24 Nov 2026 10:21:16 GMT",
+          "summary": "Beijing’s dominance of supply chains has given it leverage against Washington..."
+        },
+        {
+          "title": "\n        How much more air can come out of the AI trade?\n      ",
+          "url": "https://www.economist.com/finance-and-economics/2026/11/22/how-much-more-air-can-come-out-of-the-ai-trade",
+          "content": "Markets are troubled—for good reason",
+          "source": "The Economist",
+          "publishedAt": "Sun, 22 Nov 2026 19:44:21 +0000",
+          "summary": "Markets are troubled—for good reason..."
+        },
+        {
+          "title": "\n        Saudi Arabia’s $1trn wealth pot suffers an identity crisis\n      ",
+          "url": "https://www.economist.com/finance-and-economics/2026/11/22/saudi-arabias-1trn-wealth-pot-suffers-an-identity-crisis",
+          "content": "The Public Investment Fund is distracted, and not just by war",
+          "source": "The Economist",
+          "publishedAt": "Sun, 22 Nov 2026 11:13:42 +0000",
+          "summary": "The Public Investment Fund is distracted, and not just by war..."
+        },
+        {
+          "title": "Breturn? Burnham says it's unthinkable for UK to rejoin EU without referendum",
+          "url": "https://seekingalpha.com/news/4676000-burnham-says-its-unthinkable-for-uk-to-rejoin-eu-without-referendum?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "content": "",
+          "source": "Seeking Alpha",
+          "publishedAt": "Tue, 24 Nov 2026 06:21:26 -0500",
+          "summary": "..."
+        },
+        {
+          "title": "Shoe Station Group misses top-line and bottom-line estimates; updates FY26 outlook",
+          "url": "https://seekingalpha.com/news/4676052-shoe-station-group-misses-top-line-and-bottom-line-estimates-updates-fy26-outlook?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "content": "",
+          "source": "Seeking Alpha",
+          "publishedAt": "Tue, 24 Nov 2026 06:16:49 -0500",
+          "summary": "..."
+        },
+        {
+          "title": "RBI DG asks primary dealers to bid responsibly in G-Sec underwriting auctions ",
+          "url": "https://economictimes.indiatimes.com/markets/bonds/rbi-dg-asks-primary-dealers-to-bid-responsibly-in-g-sec-underwriting-auctions/articleshow/136125661.cms",
+          "content": "RBI Deputy Governor Rohit Jain has urged primary dealers to bid responsibly in government securities auctions. Jain noted instances of volatile pricing that misalign with orderly market conditions, impacting government borrowing costs. He highlighted the challenge of liquidity concentration in a few securities and called for improved market-making activities. Jain also pointed out declining demand from institutional investors for long-term sovereign debt amid uncertain interest rates.",
+          "source": "ET Markets",
+          "publishedAt": "Tue, 24 Nov 2026 14:56:23 +0530",
+          "summary": "RBI Deputy Governor Rohit Jain has urged primary dealers to bid responsibly in government securities auctions. Jain noted instances of volatile pricing that misalign with orderly market conditions, im..."
+        },
+        {
+          "title": "IIFCL IPO: Govt plans to sell part of its stake, company to issue fresh shares ",
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/iifcl-ipo-govt-plans-to-sell-part-of-its-stake-company-to-issue-fresh-shares/articleshow/136124476.cms",
+          "content": "The government aims to partially divest its shareholding in India Infrastructure Finance Company Ltd through an initial public offering. The IPO is expected to occur by the end of the current fiscal year, according to an official statement. IIFCL will issue fresh shares to raise capital alongside the government stake sale. The proceeds from the stake sale will contribute to the government's disinvestment revenue.",
+          "source": "ET Markets",
+          "publishedAt": "Tue, 24 Nov 2026 14:02:38 +0530",
+          "summary": "The government aims to partially divest its shareholding in India Infrastructure Finance Company Ltd through an initial public offering. The IPO is expected to occur by the end of the current fiscal y..."
+        }
+      ],
+      "generatedAt": "2026-11-24T11:28:55.867Z"
+    },
+    {
+      "category": "breakthroughs",
+      "label": "Science Breakthroughs",
+      "color": "#ff6b6b",
+      "items": [
+        {
+          "title": "2,200-year-old Roman shipwreck reveals an ingenious waterproofing trick",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261123232342.htm",
+          "content": "A 2,200-year-old Roman shipwreck has revealed sophisticated waterproofing techniques involving pine tar and beeswax. Microscopic pollen grains trapped in the ancient coatings are now helping scientists reconstruct where the vessel may have traveled and undergone repairs more than two millennia ago.",
+          "source": "Science Daily",
+          "publishedAt": "Tue, 24 Nov 2026 06:09:06 EST",
+          "summary": "A 2,200-year-old Roman shipwreck has revealed sophisticated waterproofing techniques involving pine tar and beeswax. Microscopic pollen grains trapped in the ancient coatings are now helping scientist..."
+        },
+        {
+          "title": "IBM quantum computer solves problem classical computers can’t in just 15 minutes",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261123231244.htm",
+          "content": "IBM and University of Chicago researchers have demonstrated that a quantum computer can complete an extraordinarily complex calculation in just 15 minutes, beyond the practical reach of leading classical computing methods. A novel error-detection technique also allows scientists to establish confidence in the accuracy of the results, overcoming a major hurdle in quantum computing.",
+          "source": "Science Daily",
+          "publishedAt": "Mon, 23 Nov 2026 23:46:12 EST",
+          "summary": "IBM and University of Chicago researchers have demonstrated that a quantum computer can complete an extraordinarily complex calculation in just 15 minutes, beyond the practical reach of leading classi..."
+        },
+        {
+          "title": "COP31 ends in failure as countries split over fossil fuels, climate finance",
+          "url": "https://arstechnica.com/science/2026/11/cop31-ends-in-failure-as-countries-split-over-fossil-fuels-climate-finance/",
+          "content": "COP31 ended without a consensus deal for the first time since 2009.",
+          "source": "Ars Technica",
+          "publishedAt": "Mon, 23 Nov 2026 15:23:26 +0000",
+          "summary": "COP31 ended without a consensus deal for the first time since 2009...."
+        },
+        {
+          "title": "“Race realism” isn’t realistic—and it isn’t good science",
+          "url": "https://arstechnica.com/science/2026/11/race-realism-isnt-realistic-and-it-isnt-good-science/",
+          "content": "Modern genetics does not support claims of innate racial differences in intelligence.",
+          "source": "Ars Technica",
+          "publishedAt": "Sat, 21 Nov 2026 12:01:13 +0000",
+          "summary": "Modern genetics does not support claims of innate racial differences in intelligence...."
+        }
+      ],
+      "generatedAt": "2026-11-24T11:28:57.548Z"
+    },
+    {
+      "category": "builder",
+      "label": "Builder & Product",
+      "color": "#c084fc",
+      "items": [
+        {
+          "title": "Jevons Paradox in AI: Cheaper Tokens Won't Pay for Capex",
+          "url": "https://philippdubach.com/posts/cheaper-ai-tokens-wont-pay-for-capex/",
+          "content": "Article URL: https://philippdubach.com/posts/cheaper-ai-tokens-wont-pay-for-capex/\nComments URL: https://news.ycombinator.com/item?id=50625888\nPoints: 27\n# Comments: 4",
+          "source": "Hacker News",
+          "publishedAt": "Tue, 24 Nov 2026 09:39:50 +0000",
+          "summary": "Article URL: https://philippdubach.com/posts/cheaper-ai-tokens-wont-pay-for-capex/\nComments URL: https://news.ycombinator.com/item?id=50625888\nPoints: 27\n# Comments: 4..."
+        },
+        {
+          "title": "2035 Came Early",
+          "url": "https://fzakaria.com/2026/11/23/2035-came-early",
+          "content": "Article URL: https://fzakaria.com/2026/11/23/2035-came-early\nComments URL: https://news.ycombinator.com/item?id=50624497\nPoints: 314\n# Comments: 98",
+          "source": "Hacker News",
+          "publishedAt": "Tue, 24 Nov 2026 06:30:33 +0000",
+          "summary": "Article URL: https://fzakaria.com/2026/11/23/2035-came-early\nComments URL: https://news.ycombinator.com/item?id=50624497\nPoints: 314\n# Comments: 98..."
+        }
+      ],
+      "generatedAt": "2026-11-24T11:29:00.403Z"
+    }
+  ]
+}
