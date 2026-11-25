@@ -1,0 +1,238 @@
+{
+  "date": "2026-11-25",
+  "generatedAt": "2026-11-25T10:15:38.962Z",
+  "categories": [
+    {
+      "category": "credit_risk",
+      "label": "Credit Risk & Regulatory",
+      "color": "#e8c547",
+      "items": [
+        {
+          "title": "When vacancies become cheap: vacancy posting costs and equilibrium labour market tightness",
+          "url": "https://www.bankofengland.co.uk/working-paper/2026/when-vacancies-become-cheap-vacancy-posting-costs-and-equilibrium-labour-market-tightness",
+          "content": "Staff working papers set out research in progress by our staff, with the aim of encouraging comments and debate.",
+          "source": "Bank of England",
+          "publishedAt": "Fri, 20 Nov 2026 14:00:00 Z",
+          "summary": "Staff working papers set out research in progress by our staff, with the aim of encouraging comments and debate...."
+        },
+        {
+          "title": "Bank of England Weekly Report 18 November 2026",
+          "url": "https://www.bankofengland.co.uk/weekly-report/2026/18-november-2026",
+          "content": "Our weekly report contains the latest data on our assets and liabilities. We publish it every Thursday.",
+          "source": "Bank of England",
+          "publishedAt": "Thu, 19 Nov 2026 14:12:46 Z",
+          "summary": "Our weekly report contains the latest data on our assets and liabilities. We publish it every Thursday...."
+        }
+      ],
+      "generatedAt": "2026-11-25T10:15:35.512Z"
+    },
+    {
+      "category": "ai_research",
+      "label": "AI & ML Research",
+      "color": "#5e8aff",
+      "items": [
+        {
+          "title": "Microduck Obstacle Avoidance: A Sim2Real Workflow with Isaac Lab and Newton",
+          "url": "https://huggingface.co/blog/nvidia/microduck-obstacle-avoidance",
+          "content": "",
+          "source": "Hugging Face",
+          "publishedAt": "Tue, 24 Nov 2026 16:34:13 GMT",
+          "summary": "..."
+        },
+        {
+          "title": "RoboTrack: Point tracking for real-world robotic manipulation",
+          "url": "https://huggingface.co/blog/allenai/robotrack",
+          "content": "",
+          "source": "Hugging Face",
+          "publishedAt": "Mon, 23 Nov 2026 17:20:37 GMT",
+          "summary": "..."
+        },
+        {
+          "title": "Finding faster quantum algorithms with agents and formal verification",
+          "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+          "content": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
+          "source": "DeepMind",
+          "publishedAt": "Mon, 23 Nov 2026 16:59:40 +0000",
+          "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry...."
+        },
+        {
+          "title": "Introducing Gemini 4 Neon",
+          "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
+          "content": "",
+          "source": "DeepMind",
+          "publishedAt": "Wed, 18 Nov 2026 21:35:43 +0000",
+          "summary": "..."
+        },
+        {
+          "title": "AI is straining America’s open records systems",
+          "url": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
+          "content": "In Panton, Vermont, population 660, town clerk Kyle Rowe did it all. He crafted budgets, paid vendors, handled property tax disputes, and served as the town’s zoning supervisor and presiding elections officer. During morning office hours at the town hall—a wood-frame structure built as a church in 1858—he also fielded public records requests. Recently, he…",
+          "source": "MIT Tech Review",
+          "publishedAt": "Wed, 25 Nov 2026 10:00:00 +0000",
+          "summary": "In Panton, Vermont, population 660, town clerk Kyle Rowe did it all. He crafted budgets, paid vendors, handled property tax disputes, and served as the town’s zoning supervisor and presiding elections..."
+        },
+        {
+          "title": "The Download: AI’s gas power boom and a consciousness reality check",
+          "url": "https://www.technologyreview.com/2026/11/24/1149669/the-download-data-centers-gas-ai-consciousness/",
+          "content": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Data centers are getting their own natural gas power plants One of the biggest obstacles to building a data center is getting approval to connect to the grid, a wait that…",
+          "source": "MIT Tech Review",
+          "publishedAt": "Tue, 24 Nov 2026 13:10:00 +0000",
+          "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Data centers are getting their own natural gas power plants On..."
+        }
+      ],
+      "generatedAt": "2026-11-25T10:15:36.338Z"
+    },
+    {
+      "category": "macro",
+      "label": "Macro & Markets",
+      "color": "#3dd6c8",
+      "items": [
+        {
+          "title": "Tech stocks slide as confidence in AI trade fades",
+          "url": "https://www.ft.com/content/705eb84c-801d-4a96-b908-e366511e886a?syn-25a6b1a6=1",
+          "content": "Nasdaq 100 set to open lower as weeks-long sell-off continues",
+          "source": "FT Markets",
+          "publishedAt": "Wed, 25 Nov 2026 09:58:43 GMT",
+          "summary": "Nasdaq 100 set to open lower as weeks-long sell-off continues..."
+        },
+        {
+          "title": "Shein to pay $100mn to resolve US allegations that it deceived customers",
+          "url": "https://www.ft.com/content/0128d44e-8ca1-49b8-868b-b8fe0e4824c6?syn-25a6b1a6=1",
+          "content": "Regulators claim cotton that the retailer’s suppliers said was US-grown was harvested in China",
+          "source": "FT Markets",
+          "publishedAt": "Wed, 25 Nov 2026 08:55:32 GMT",
+          "summary": "Regulators claim cotton that the retailer’s suppliers said was US-grown was harvested in China..."
+        },
+        {
+          "title": "\n        Are America’s supply chains really more vulnerable than China’s?\n      ",
+          "url": "https://www.economist.com/finance-and-economics/2026/11/24/are-americas-supply-chains-really-more-vulnerable-than-chinas",
+          "content": "Mapping the vulnerabilities in global commerce",
+          "source": "The Economist",
+          "publishedAt": "Tue, 24 Nov 2026 20:34:14 +0000",
+          "summary": "Mapping the vulnerabilities in global commerce..."
+        },
+        {
+          "title": "\n        Copper shows how AI is messing with markets\n      ",
+          "url": "https://www.economist.com/finance-and-economics/2026/11/24/copper-shows-how-ai-is-messing-with-markets",
+          "content": "The pitfalls of being a proxy bet for a technological revolution",
+          "source": "The Economist",
+          "publishedAt": "Tue, 24 Nov 2026 18:12:38 +0000",
+          "summary": "The pitfalls of being a proxy bet for a technological revolution..."
+        },
+        {
+          "title": "Ellington Financial declares estimated book value of $13.40 per share",
+          "url": "https://seekingalpha.com/news/4676468-ellington-financial-declares-estimated-book-value-of-1340-per-share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "content": "",
+          "source": "Seeking Alpha",
+          "publishedAt": "Wed, 25 Nov 2026 05:06:48 -0500",
+          "summary": "..."
+        },
+        {
+          "title": "Vornado Realty Trust to sell 49% stake in 90 Park Avenue for $722.5M",
+          "url": "https://seekingalpha.com/news/4676478-vornado-realty-trust-to-sell-49-stake-in-90-park-avenue-for-7225m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "content": "",
+          "source": "Seeking Alpha",
+          "publishedAt": "Wed, 25 Nov 2026 05:06:26 -0500",
+          "summary": "..."
+        },
+        {
+          "title": "Why are investors betting on Abercrombie's growth story? ",
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/why-are-investors-betting-on-abercrombies-growth-story/slideshow/136151161.cms",
+          "content": "Abercrombie & Fitch shares surged 22% after record third-quarter sales and earnings beat estimates. The retailer also raised its full-year outlook, boosting optimism ahead of the holiday season.",
+          "source": "ET Markets",
+          "publishedAt": "Wed, 25 Nov 2026 11:09:11 +0530",
+          "summary": "Abercrombie & Fitch shares surged 22% after record third-quarter sales and earnings beat estimates. The retailer also raised its full-year outlook, boosting optimism ahead of the holiday season...."
+        },
+        {
+          "title": "India bonds inch higher as oil steadies ahead of RBI verdict ",
+          "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-inch-higher-as-oil-steadies-ahead-of-rbi-verdict/articleshow/136149265.cms",
+          "content": "Indian government bonds have experienced a modest rise, driven by declining oil prices and consistent US Treasury yields. With the Reserve Bank of India's policy decision approaching, traders are treading carefully and shying away from large investments. The yield for the benchmark 2036 bond has dropped, suggesting a cautious market outlook.",
+          "source": "ET Markets",
+          "publishedAt": "Wed, 25 Nov 2026 10:59:37 +0530",
+          "summary": "Indian government bonds have experienced a modest rise, driven by declining oil prices and consistent US Treasury yields. With the Reserve Bank of India's policy decision approaching, traders are trea..."
+        }
+      ],
+      "generatedAt": "2026-11-25T10:15:37.644Z"
+    },
+    {
+      "category": "breakthroughs",
+      "label": "Science Breakthroughs",
+      "color": "#ff6b6b",
+      "items": [
+        {
+          "title": "Fight AI slop without punishing legitimate researchers",
+          "url": "https://www.nature.com/articles/d41586-026-03824-3",
+          "content": "",
+          "source": "Nature",
+          "publishedAt": "2026-11-24T00:00:00.000Z",
+          "summary": "..."
+        },
+        {
+          "title": "Richard of Wallingford and his Rectangulus",
+          "url": "https://www.nature.com/articles/d41586-026-03725-5",
+          "content": "",
+          "source": "Nature",
+          "publishedAt": "2026-11-24T00:00:00.000Z",
+          "summary": "..."
+        },
+        {
+          "title": "2,200-year-old Roman shipwreck reveals an ingenious waterproofing trick",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261123232342.htm",
+          "content": "A 2,200-year-old Roman shipwreck has revealed sophisticated waterproofing techniques involving pine tar and beeswax. Microscopic pollen grains trapped in the ancient coatings are now helping scientists reconstruct where the vessel may have traveled and undergone repairs more than two millennia ago.",
+          "source": "Science Daily",
+          "publishedAt": "Tue, 24 Nov 2026 06:09:06 EST",
+          "summary": "A 2,200-year-old Roman shipwreck has revealed sophisticated waterproofing techniques involving pine tar and beeswax. Microscopic pollen grains trapped in the ancient coatings are now helping scientist..."
+        },
+        {
+          "title": "IBM quantum computer solves problem classical computers can’t in just 15 minutes",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261123231244.htm",
+          "content": "IBM and University of Chicago researchers have demonstrated that a quantum computer can complete an extraordinarily complex calculation in just 15 minutes, beyond the practical reach of leading classical computing methods. A novel error-detection technique also allows scientists to establish confidence in the accuracy of the results, overcoming a major hurdle in quantum computing.",
+          "source": "Science Daily",
+          "publishedAt": "Mon, 23 Nov 2026 23:46:12 EST",
+          "summary": "IBM and University of Chicago researchers have demonstrated that a quantum computer can complete an extraordinarily complex calculation in just 15 minutes, beyond the practical reach of leading classi..."
+        },
+        {
+          "title": "Half of NASA's aging Mars fleet knocked offline by technical issues",
+          "url": "https://arstechnica.com/space/2026/11/half-of-nasas-aging-mars-fleet-knocked-offline-by-technical-issues/",
+          "content": "Perseverance is having trouble transmitting to Earth. Odyssey is rapidly burning through its waning fuel supply.",
+          "source": "Ars Technica",
+          "publishedAt": "Tue, 24 Nov 2026 22:50:11 +0000",
+          "summary": "Perseverance is having trouble transmitting to Earth. Odyssey is rapidly burning through its waning fuel supply...."
+        },
+        {
+          "title": "How brewers can protect beers from smoke-tainted hops",
+          "url": "https://arstechnica.com/science/2026/11/how-brewers-can-protect-beers-from-smoke-tainted-hops/",
+          "content": "Study: Brewers can still use up to 50% of smoke-tainted hops without affecting beer taste and aroma.",
+          "source": "Ars Technica",
+          "publishedAt": "Tue, 24 Nov 2026 18:18:37 +0000",
+          "summary": "Study: Brewers can still use up to 50% of smoke-tainted hops without affecting beer taste and aroma...."
+        }
+      ],
+      "generatedAt": "2026-11-25T10:15:38.522Z"
+    },
+    {
+      "category": "builder",
+      "label": "Builder & Product",
+      "color": "#c084fc",
+      "items": [
+        {
+          "title": "Why Automated Proof-Solving Is the Same Old Dead End",
+          "url": "https://arxiv.org/abs/2611.31286",
+          "content": "Article URL: https://arxiv.org/abs/2611.31286\nComments URL: https://news.ycombinator.com/item?id=50639929\nPoints: 21\n# Comments: 20",
+          "source": "Hacker News",
+          "publishedAt": "Wed, 25 Nov 2026 08:23:34 +0000",
+          "summary": "Article URL: https://arxiv.org/abs/2611.31286\nComments URL: https://news.ycombinator.com/item?id=50639929\nPoints: 21\n# Comments: 20..."
+        },
+        {
+          "title": "Show HN: Old Nvidia and ATI tech demos, running again in the browser",
+          "url": "https://gpu-demo-gallery.pages.dev/",
+          "content": "Article URL: https://gpu-demo-gallery.pages.dev/\nComments URL: https://news.ycombinator.com/item?id=50638503\nPoints: 124\n# Comments: 26",
+          "source": "Hacker News",
+          "publishedAt": "Wed, 25 Nov 2026 04:31:48 +0000",
+          "summary": "Article URL: https://gpu-demo-gallery.pages.dev/\nComments URL: https://news.ycombinator.com/item?id=50638503\nPoints: 124\n# Comments: 26..."
+        }
+      ],
+      "generatedAt": "2026-11-25T10:15:38.962Z"
+    }
+  ]
+}
