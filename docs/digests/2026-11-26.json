@@ -1,0 +1,222 @@
+{
+  "date": "2026-11-26",
+  "generatedAt": "2026-11-26T09:55:47.614Z",
+  "categories": [
+    {
+      "category": "credit_risk",
+      "label": "Credit Risk & Regulatory",
+      "color": "#e8c547",
+      "items": [
+        {
+          "title": "When vacancies become cheap: vacancy posting costs and equilibrium labour market tightness",
+          "url": "https://www.bankofengland.co.uk/working-paper/2026/when-vacancies-become-cheap-vacancy-posting-costs-and-equilibrium-labour-market-tightness",
+          "content": "Staff working papers set out research in progress by our staff, with the aim of encouraging comments and debate.",
+          "source": "Bank of England",
+          "publishedAt": "Fri, 20 Nov 2026 14:00:00 Z",
+          "summary": "Staff working papers set out research in progress by our staff, with the aim of encouraging comments and debate...."
+        },
+        {
+          "title": "Bank of England Weekly Report 18 November 2026",
+          "url": "https://www.bankofengland.co.uk/weekly-report/2026/18-november-2026",
+          "content": "Our weekly report contains the latest data on our assets and liabilities. We publish it every Thursday.",
+          "source": "Bank of England",
+          "publishedAt": "Thu, 19 Nov 2026 14:12:46 Z",
+          "summary": "Our weekly report contains the latest data on our assets and liabilities. We publish it every Thursday...."
+        }
+      ],
+      "generatedAt": "2026-11-26T09:55:43.837Z"
+    },
+    {
+      "category": "ai_research",
+      "label": "AI & ML Research",
+      "color": "#5e8aff",
+      "items": [
+        {
+          "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
+          "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
+          "content": "",
+          "source": "Hugging Face",
+          "publishedAt": "Thu, 26 Nov 2026 05:05:36 GMT",
+          "summary": "..."
+        },
+        {
+          "title": "Where scientists draw the line on AI agents",
+          "url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
+          "content": "",
+          "source": "Hugging Face",
+          "publishedAt": "Wed, 25 Nov 2026 18:52:55 GMT",
+          "summary": "..."
+        },
+        {
+          "title": "How data centers are driving a US natural-gas boom",
+          "url": "https://www.technologyreview.com/2026/11/25/1149836/data-centers-gas-power-plants/",
+          "content": "In May 2025, my colleague David Rotman wrote a feature story describing how AI could keep us dependent on natural gas. Just 18 months later, I’ve lost count of how many times he’s already been proved right. Sure, it’s technically possible to meet the world’s rising electricity demand with other power sources, including renewables like…",
+          "source": "MIT Tech Review",
+          "publishedAt": "Wed, 25 Nov 2026 17:00:00 +0000",
+          "summary": "In May 2025, my colleague David Rotman wrote a feature story describing how AI could keep us dependent on natural gas. Just 18 months later, I’ve lost count of how many times he’s already been proved ..."
+        },
+        {
+          "title": "The Download: AI swamping open records, and firefighting for permafrost",
+          "url": "https://www.technologyreview.com/2026/11/25/1149808/the-download-ai-open-records-permafrost-fires/",
+          "content": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI is straining America’s open records systems AI has intensified investors’ interest in public records. Over the last few years, venture-backed startups have raised upwards of $100 million to collect data…",
+          "source": "MIT Tech Review",
+          "publishedAt": "Wed, 25 Nov 2026 13:10:00 +0000",
+          "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI is straining America’s open records systems AI has intensif..."
+        }
+      ],
+      "generatedAt": "2026-11-26T09:55:44.570Z"
+    },
+    {
+      "category": "macro",
+      "label": "Macro & Markets",
+      "color": "#3dd6c8",
+      "items": [
+        {
+          "title": "Global stocks steady after volatile US trading over AI risks",
+          "url": "https://www.ft.com/content/6e217409-9fbb-456c-b405-2eb15bb69679?syn-25a6b1a6=1",
+          "content": "Tech shares hit this month by fears over whether an AI boom can be sustained",
+          "source": "FT Markets",
+          "publishedAt": "Thu, 26 Nov 2026 08:31:48 GMT",
+          "summary": "Tech shares hit this month by fears over whether an AI boom can be sustained..."
+        },
+        {
+          "title": "It’s an earnings bubble, not a valuation bubble",
+          "url": "https://www.ft.com/content/511cf4f3-36ea-47a8-9c0b-96e0f8137a9f?syn-25a6b1a6=1",
+          "content": "The difference matters",
+          "source": "FT Markets",
+          "publishedAt": "Thu, 26 Nov 2026 07:30:10 GMT",
+          "summary": "The difference matters..."
+        },
+        {
+          "title": "\n        Can America’s government afford “affordability”?\n      ",
+          "url": "https://www.economist.com/finance-and-economics/2026/11/25/can-americas-government-afford-affordability",
+          "content": "Making things cheap is expensive",
+          "source": "The Economist",
+          "publishedAt": "Wed, 25 Nov 2026 22:33:27 +0000",
+          "summary": "Making things cheap is expensive..."
+        },
+        {
+          "title": "\n        Are America’s supply chains really more vulnerable than China’s?\n      ",
+          "url": "https://www.economist.com/finance-and-economics/2026/11/24/are-americas-supply-chains-really-more-vulnerable-than-chinas",
+          "content": "Mapping the vulnerabilities in global commerce",
+          "source": "The Economist",
+          "publishedAt": "Tue, 24 Nov 2026 20:34:14 +0000",
+          "summary": "Mapping the vulnerabilities in global commerce..."
+        },
+        {
+          "title": "Huawei eyes AI memory market dominated by Samsung, SK Hynix, Micron",
+          "url": "https://seekingalpha.com/news/4676781-huawei-eyes-ai-memory-market-dominated-by-samsung-sk-hynix-micron?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "content": "",
+          "source": "Seeking Alpha",
+          "publishedAt": "Thu, 26 Nov 2026 04:50:00 -0500",
+          "summary": "..."
+        },
+        {
+          "title": "Skanska gets additional contract to build data center in Georgia",
+          "url": "https://seekingalpha.com/news/4676792-skanska-gets-additional-contract-to-build-data-center-in-georgia?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "content": "",
+          "source": "Seeking Alpha",
+          "publishedAt": "Thu, 26 Nov 2026 04:48:22 -0500",
+          "summary": "..."
+        },
+        {
+          "title": "Rupee falls 20 paise to 92.40 against US dollar in early trade ",
+          "url": "https://economictimes.indiatimes.com/markets/forex/rupee-falls-20-paise-to-92-40-against-us-dollar-in-early-trade/articleshow/136179591.cms",
+          "content": "The rupee fell 20 paise to 92.40 against the US dollar in early trade. Higher crude oil prices and proposed tariffs by the US administration increased dollar demand. Foreign fund inflows supported the rupee but it faced pressure from rising crude prices. The US proposed 25 percent tariffs on imports from India, which raised inflation concerns. India rejected these allegations and expressed commitment to finalize a bilateral trade deal.",
+          "source": "ET Markets",
+          "publishedAt": "Thu, 26 Nov 2026 10:54:36 +0530",
+          "summary": "The rupee fell 20 paise to 92.40 against the US dollar in early trade. Higher crude oil prices and proposed tariffs by the US administration increased dollar demand. Foreign fund inflows supported the..."
+        },
+        {
+          "title": "India bonds tumble as Brent tops $95 per barrel, RBI flags food inflation risks ",
+          "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-tumble-as-brent-tops-95-per-barrel-rbi-flags-food-inflation-risks/articleshow/136179562.cms",
+          "content": "Indian government bonds fell as oil prices surged, raising concerns about inflation and economic stability. The Reserve Bank of India highlighted rising food inflation pressures, indicating widespread price increases. Higher oil prices may widen the current account deficit and impact the rupee negatively. Investors are anticipating the monetary policy decision scheduled for December 4, with rate hikes expected. The overall economic situation reveals significant inflation challenges ahead for the country.",
+          "source": "ET Markets",
+          "publishedAt": "Thu, 26 Nov 2026 10:50:12 +0530",
+          "summary": "Indian government bonds fell as oil prices surged, raising concerns about inflation and economic stability. The Reserve Bank of India highlighted rising food inflation pressures, indicating widespread..."
+        }
+      ],
+      "generatedAt": "2026-11-26T09:55:46.021Z"
+    },
+    {
+      "category": "breakthroughs",
+      "label": "Science Breakthroughs",
+      "color": "#ff6b6b",
+      "items": [
+        {
+          "title": "The leading cities in the world for high-quality research in 2025",
+          "url": "https://www.nature.com/articles/d41586-026-03468-3",
+          "content": "",
+          "source": "Nature",
+          "publishedAt": "2026-11-25T00:00:00.000Z",
+          "summary": "..."
+        },
+        {
+          "title": "Dual proofs of legendary Riemann hypothesis stun mathematicians",
+          "url": "https://www.nature.com/articles/d41586-026-03853-y",
+          "content": "",
+          "source": "Nature",
+          "publishedAt": "2026-11-25T00:00:00.000Z",
+          "summary": "..."
+        },
+        {
+          "title": "Scientists discover mysterious lakes more than a mile beneath the Red Sea",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261125045259.htm",
+          "content": "More than a mile beneath the surface of the Red Sea, scientists have discovered rare underwater lakes that could reveal secrets about Earth's ancient oceans and the possibility of alien life. Known as brine pools, these extremely salty, oxygen-free environments are surprisingly teeming with microbial life, challenging our understanding of where living organisms can survive.",
+          "source": "Science Daily",
+          "publishedAt": "Wed, 25 Nov 2026 21:42:37 EST",
+          "summary": "More than a mile beneath the surface of the Red Sea, scientists have discovered rare underwater lakes that could reveal secrets about Earth's ancient oceans and the possibility of alien life. Known as..."
+        },
+        {
+          "title": "World’s largest trial of robotic knee replacement reveals surprising results",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261124055904.htm",
+          "content": "Robot-assisted knee replacement surgery offers greater surgical precision, but a landmark clinical trial has revealed a surprising limitation. Despite the advanced technology, patients experienced no meaningful improvements in pain, mobility, or recovery compared with conventional surgery after one year.",
+          "source": "Science Daily",
+          "publishedAt": "Wed, 25 Nov 2026 20:04:22 EST",
+          "summary": "Robot-assisted knee replacement surgery offers greater surgical precision, but a landmark clinical trial has revealed a surprising limitation. Despite the advanced technology, patients experienced no ..."
+        },
+        {
+          "title": "European spacecraft finds chaotic scene after asteroid deflection experiment",
+          "url": "https://arstechnica.com/space/2026/11/europes-hera-mission-returns-to-the-chaotic-scene-of-a-cosmic-smashup/",
+          "content": "\"DART made a really, really large mess. However, we didn’t really know what kind of mess.\"",
+          "source": "Ars Technica",
+          "publishedAt": "Wed, 25 Nov 2026 22:36:45 +0000",
+          "summary": "\"DART made a really, really large mess. However, we didn’t really know what kind of mess.\"..."
+        },
+        {
+          "title": "AI may soon change what it means to be a theoretical physicist",
+          "url": "https://arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next/",
+          "content": "Frontier AI is already solving problems that once took top physicists a full day.",
+          "source": "Ars Technica",
+          "publishedAt": "Wed, 25 Nov 2026 12:00:28 +0000",
+          "summary": "Frontier AI is already solving problems that once took top physicists a full day...."
+        }
+      ],
+      "generatedAt": "2026-11-26T09:55:46.916Z"
+    },
+    {
+      "category": "builder",
+      "label": "Builder & Product",
+      "color": "#c084fc",
+      "items": [
+        {
+          "title": "Moat: Your OpenRouter Replacement",
+          "url": "https://commandcode.ai/moat",
+          "content": "Article URL: https://commandcode.ai/moat\nComments URL: https://news.ycombinator.com/item?id=50652184\nPoints: 50\n# Comments: 30",
+          "source": "Hacker News",
+          "publishedAt": "Thu, 26 Nov 2026 06:32:48 +0000",
+          "summary": "Article URL: https://commandcode.ai/moat\nComments URL: https://news.ycombinator.com/item?id=50652184\nPoints: 50\n# Comments: 30..."
+        },
+        {
+          "title": "Lions' Commentary on Unix: Why It Was Secretly Copied for 20 Years",
+          "url": "https://fosscomics.com/posts/17.%20Lions%27%20Commentary%20on%20Unix/",
+          "content": "Article URL: https://fosscomics.com/posts/17.%20Lions%27%20Commentary%20on%20Unix/\nComments URL: https://news.ycombinator.com/item?id=50651719\nPoints: 95\n# Comments: 16",
+          "source": "Hacker News",
+          "publishedAt": "Thu, 26 Nov 2026 05:12:59 +0000",
+          "summary": "Article URL: https://fosscomics.com/posts/17.%20Lions%27%20Commentary%20on%20Unix/\nComments URL: https://news.ycombinator.com/item?id=50651719\nPoints: 95\n# Comments: 16..."
+        }
+      ],
+      "generatedAt": "2026-11-26T09:55:47.614Z"
+    }
+  ]
+}
