@@ -1,0 +1,205 @@
+{
+  "date": "2026-11-27",
+  "generatedAt": "2026-11-27T10:00:14.869Z",
+  "categories": [
+    {
+      "category": "credit_risk",
+      "label": "Credit Risk & Regulatory",
+      "color": "#e8c547",
+      "items": [
+        {
+          "title": "Bank of England Weekly Report 25 November 2026",
+          "url": "https://www.bankofengland.co.uk/weekly-report/2026/25-november-2026",
+          "content": "Our weekly report contains the latest data on our assets and liabilities. We publish it every Thursday.",
+          "source": "Bank of England",
+          "publishedAt": "Thu, 26 Nov 2026 15:00:00 Z",
+          "summary": "Our weekly report contains the latest data on our assets and liabilities. We publish it every Thursday...."
+        },
+        {
+          "title": "Financial Stability in Focus: Outcomes of the FPC’s review of the bank capital framework",
+          "url": "https://www.bankofengland.co.uk/financial-stability-in-focus/2026/fsif-outcomes-of-the-fpcs-review-of-the-bank-capital-framework",
+          "content": "The Financial Stability in Focus sets out the FPC’s view on specific topics related to financial stability.",
+          "source": "Bank of England",
+          "publishedAt": "Thu, 26 Nov 2026 10:30:00 Z",
+          "summary": "The Financial Stability in Focus sets out the FPC’s view on specific topics related to financial stability...."
+        }
+      ],
+      "generatedAt": "2026-11-27T09:59:58.021Z"
+    },
+    {
+      "category": "ai_research",
+      "label": "AI & ML Research",
+      "color": "#5e8aff",
+      "items": [
+        {
+          "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+          "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+          "content": "",
+          "source": "Hugging Face",
+          "publishedAt": "Thu, 26 Nov 2026 11:37:17 GMT",
+          "summary": "..."
+        },
+        {
+          "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
+          "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
+          "content": "",
+          "source": "Hugging Face",
+          "publishedAt": "Thu, 26 Nov 2026 05:05:36 GMT",
+          "summary": "..."
+        },
+        {
+          "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+          "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+          "content": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
+          "source": "DeepMind",
+          "publishedAt": "Tue, 24 Nov 2026 13:07:53 +0000",
+          "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra...."
+        },
+        {
+          "title": "Finding faster quantum algorithms with agents and formal verification",
+          "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+          "content": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
+          "source": "DeepMind",
+          "publishedAt": "Mon, 23 Nov 2026 16:59:40 +0000",
+          "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry...."
+        },
+        {
+          "title": "The Download: Better bionic hands and AI’s natural-gas boom",
+          "url": "https://www.technologyreview.com/2026/11/26/1149934/the-download-better-bionic-hands-ai-natural-gas-boom/",
+          "content": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The next generation of bionic hands is here—and they can feel Avi Davidson lost his left hand as a teenager. Since then, he’s cycled through a few prosthetics. But his latest…",
+          "source": "MIT Tech Review",
+          "publishedAt": "Thu, 26 Nov 2026 13:10:00 +0000",
+          "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The next generation of bionic hands is here—and they can feel ..."
+        },
+        {
+          "title": "The next generation of bionic hands is here—and they can feel",
+          "url": "https://www.technologyreview.com/2026/11/26/1149923/the-next-generation-of-bionic-hands-is-here-and-they-can-feel/",
+          "content": "Avi Davidson lost his left hand as a teenager. Since then, he’s cycled through a few prosthetics. But his latest is different—it’s wired up to nerves in the upper part of his forearm and allows him to feel pressure. For the first time in years, he can use his left limb to handle delicate objects…",
+          "source": "MIT Tech Review",
+          "publishedAt": "Thu, 26 Nov 2026 09:59:00 +0000",
+          "summary": "Avi Davidson lost his left hand as a teenager. Since then, he’s cycled through a few prosthetics. But his latest is different—it’s wired up to nerves in the upper part of his forearm and allows him to..."
+        }
+      ],
+      "generatedAt": "2026-11-27T09:59:59.138Z"
+    },
+    {
+      "category": "macro",
+      "label": "Macro & Markets",
+      "color": "#3dd6c8",
+      "items": [
+        {
+          "title": "Ladbrokes owner to settle money laundering case in Australia",
+          "url": "https://www.ft.com/content/5fe8a858-6ed2-40f0-a0f3-e8742b7656aa?syn-25a6b1a6=1",
+          "content": "Entain agrees preliminary settlement with financial crimes watchdog for $124mn over breaches of rules ahead of court hearing",
+          "source": "FT Markets",
+          "publishedAt": "Fri, 27 Nov 2026 09:51:44 GMT",
+          "summary": "Entain agrees preliminary settlement with financial crimes watchdog for $124mn over breaches of rules ahead of court hearing..."
+        },
+        {
+          "title": "US tech stocks set to jump at open as volatile trading continues",
+          "url": "https://www.ft.com/content/b80e6259-dca8-4da3-962d-402106a3cd81?syn-25a6b1a6=1",
+          "content": "All-powerful AI trade has been eclipsed by wild swings in a market struggling to price future earnings",
+          "source": "FT Markets",
+          "publishedAt": "Fri, 27 Nov 2026 09:17:19 GMT",
+          "summary": "All-powerful AI trade has been eclipsed by wild swings in a market struggling to price future earnings..."
+        },
+        {
+          "title": "\n        History’s warning lesson for Anthropic\n      ",
+          "url": "https://www.economist.com/finance-and-economics/2026/11/26/historys-warning-lesson-for-anthropic",
+          "content": "As tech stocks plunge, recall the fate of the East India Company",
+          "source": "The Economist",
+          "publishedAt": "Thu, 26 Nov 2026 09:49:07 +0000",
+          "summary": "As tech stocks plunge, recall the fate of the East India Company..."
+        },
+        {
+          "title": "\n        The fall of China’s most trusted wealth manager\n      ",
+          "url": "https://www.economist.com/finance-and-economics/2026/11/26/the-fall-of-chinas-most-trusted-wealth-manager",
+          "content": "A hard landing for CreditEase",
+          "source": "The Economist",
+          "publishedAt": "Thu, 26 Nov 2026 09:47:52 +0000",
+          "summary": "A hard landing for CreditEase..."
+        },
+        {
+          "title": "Coca-Cola HBC completes acquisition of 75% stake in Coca-Cola Beverages Africa",
+          "url": "https://seekingalpha.com/news/4676973-coca-cola-hbc-completes-acquisition-of-75-stake-in-coca-cola-beverages-africa?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "content": "",
+          "source": "Seeking Alpha",
+          "publishedAt": "Fri, 27 Nov 2026 04:52:01 -0500",
+          "summary": "..."
+        },
+        {
+          "title": "DSC partners with JAPANCARS to expand China’s used car exports",
+          "url": "https://seekingalpha.com/news/4676972-dsc-partners-with-japancars-to-expand-china-s-used-car-exports?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "content": "",
+          "source": "Seeking Alpha",
+          "publishedAt": "Fri, 27 Nov 2026 04:43:06 -0500",
+          "summary": "..."
+        },
+        {
+          "title": "Can SpaceX's AI ambitions drive further upside in its stock? ",
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/can-spacexs-ai-ambitions-drive-further-upside-in-its-stock/slideshow/136213079.cms",
+          "content": "SpaceX shares rally on bullish trading signals as Elon Musk expands the company's AI ambitions. Strong revenue growth and a proposed satellite data centre network fuel optimism, despite valuation concerns.",
+          "source": "ET Markets",
+          "publishedAt": "Fri, 27 Nov 2026 12:23:29 +0530",
+          "summary": "SpaceX shares rally on bullish trading signals as Elon Musk expands the company's AI ambitions. Strong revenue growth and a proposed satellite data centre network fuel optimism, despite valuation conc..."
+        },
+        {
+          "title": "India bonds decline ahead of fresh debt sale as elevated oil prices fan inflation worries ",
+          "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-decline-ahead-of-fresh-debt-sale-as-elevated-oil-prices-fan-inflation-worries/articleshow/136211546.cms",
+          "content": "Indian government bonds decreased in early trading due to rising oil prices and cautious investor sentiment. The benchmark 6.94% 2036 bond yield increased significantly amid higher expectations for a rate hike. New Delhi is set to raise 330 billion rupees through a bond sale, contributing to market tension. Concerns over food-price pressures and inflation continue to influence the Reserve Bank of India's upcoming decision.",
+          "source": "ET Markets",
+          "publishedAt": "Fri, 27 Nov 2026 11:40:03 +0530",
+          "summary": "Indian government bonds decreased in early trading due to rising oil prices and cautious investor sentiment. The benchmark 6.94% 2036 bond yield increased significantly amid higher expectations for a ..."
+        }
+      ],
+      "generatedAt": "2026-11-27T10:00:00.656Z"
+    },
+    {
+      "category": "breakthroughs",
+      "label": "Science Breakthroughs",
+      "color": "#ff6b6b",
+      "items": [
+        {
+          "title": "Harvard’s tiny UV light chip could help shrink quantum computers",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261126063333.htm",
+          "content": "Harvard-led researchers have developed a microscopic device that generates 120 times more ultraviolet light than previous comparable approaches by efficiently converting red light into UV. The breakthrough could unlock smaller quantum computers, ultra-precise atomic clocks, and compact environmental sensors.",
+          "source": "Science Daily",
+          "publishedAt": "Thu, 26 Nov 2026 22:22:20 EST",
+          "summary": "Harvard-led researchers have developed a microscopic device that generates 120 times more ultraviolet light than previous comparable approaches by efficiently converting red light into UV. The breakth..."
+        },
+        {
+          "title": "A fat-burning molecule has an unexpected benefit for your muscles",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261126063315.htm",
+          "content": "Researchers have discovered that a naturally occurring molecule released during exercise helps muscles become stronger, resist fatigue, and withstand damage. The molecule, already available as a dietary supplement, could open new avenues for treating muscle deterioration associated with type 2 diabetes.",
+          "source": "Science Daily",
+          "publishedAt": "Thu, 26 Nov 2026 23:42:17 EST",
+          "summary": "Researchers have discovered that a naturally occurring molecule released during exercise helps muscles become stronger, resist fatigue, and withstand damage. The molecule, already available as a dieta..."
+        },
+        {
+          "title": "Draining peatlands is responsible for a few percent of our global warming",
+          "url": "https://arstechnica.com/science/2026/11/draining-peatlands-is-responsible-for-a-few-percent-of-our-global-warming/",
+          "content": "Detailed estimate going back to 1800 shows how much carbon is being liberated.",
+          "source": "Ars Technica",
+          "publishedAt": "Thu, 26 Nov 2026 12:15:42 +0000",
+          "summary": "Detailed estimate going back to 1800 shows how much carbon is being liberated...."
+        },
+        {
+          "title": "European spacecraft finds chaotic scene after asteroid deflection experiment",
+          "url": "https://arstechnica.com/space/2026/11/europes-hera-mission-returns-to-the-chaotic-scene-of-a-cosmic-smashup/",
+          "content": "\"DART made a really, really large mess. However, we didn’t really know what kind of mess.\"",
+          "source": "Ars Technica",
+          "publishedAt": "Wed, 25 Nov 2026 22:36:45 +0000",
+          "summary": "\"DART made a really, really large mess. However, we didn’t really know what kind of mess.\"..."
+        }
+      ],
+      "generatedAt": "2026-11-27T10:00:02.648Z"
+    },
+    {
+      "category": "builder",
+      "label": "Builder & Product",
+      "color": "#c084fc",
+      "items": [],
+      "generatedAt": "2026-11-27T10:00:14.869Z"
+    }
+  ]
+}
