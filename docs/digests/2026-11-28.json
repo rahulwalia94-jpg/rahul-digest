@@ -1,0 +1,238 @@
+{
+  "date": "2026-11-28",
+  "generatedAt": "2026-11-28T09:16:38.455Z",
+  "categories": [
+    {
+      "category": "credit_risk",
+      "label": "Credit Risk & Regulatory",
+      "color": "#e8c547",
+      "items": [
+        {
+          "title": "Government bond issuance surprises and the term structure of interest rates in the UK ",
+          "url": "https://www.bankofengland.co.uk/working-paper/2026/government-bond-issuance-surprises-and-the-term-structure-of-interest-rates-in-the-uk",
+          "content": "Staff working papers set out research in progress by our staff, with the aim of encouraging comments and debate.",
+          "source": "Bank of England",
+          "publishedAt": "Fri, 27 Nov 2026 14:00:00 Z",
+          "summary": "Staff working papers set out research in progress by our staff, with the aim of encouraging comments and debate...."
+        },
+        {
+          "title": "Bank of England Weekly Report 25 November 2026",
+          "url": "https://www.bankofengland.co.uk/weekly-report/2026/25-november-2026",
+          "content": "Our weekly report contains the latest data on our assets and liabilities. We publish it every Thursday.",
+          "source": "Bank of England",
+          "publishedAt": "Thu, 26 Nov 2026 15:00:00 Z",
+          "summary": "Our weekly report contains the latest data on our assets and liabilities. We publish it every Thursday...."
+        }
+      ],
+      "generatedAt": "2026-11-28T09:16:32.174Z"
+    },
+    {
+      "category": "ai_research",
+      "label": "AI & ML Research",
+      "color": "#5e8aff",
+      "items": [
+        {
+          "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+          "url": "https://huggingface.co/blog/video-trainium3",
+          "content": "",
+          "source": "Hugging Face",
+          "publishedAt": "Fri, 27 Nov 2026 00:00:00 GMT",
+          "summary": "..."
+        },
+        {
+          "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+          "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+          "content": "",
+          "source": "Hugging Face",
+          "publishedAt": "Thu, 26 Nov 2026 11:37:17 GMT",
+          "summary": "..."
+        },
+        {
+          "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+          "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+          "content": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
+          "source": "DeepMind",
+          "publishedAt": "Tue, 24 Nov 2026 13:07:53 +0000",
+          "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra...."
+        },
+        {
+          "title": "Finding faster quantum algorithms with agents and formal verification",
+          "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+          "content": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
+          "source": "DeepMind",
+          "publishedAt": "Mon, 23 Nov 2026 16:59:40 +0000",
+          "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry...."
+        },
+        {
+          "title": "The Download: Innovators Under 35 nominations are open, and a bionic window into the mind",
+          "url": "https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand/",
+          "content": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Our 2027 Innovators Under 35 competition is now open Every year, MIT Technology Review honors 35 of the world’s brightest young scientists, entrepreneurs, and inventors in our Innovators Under 35 list.…",
+          "source": "MIT Tech Review",
+          "publishedAt": "Fri, 27 Nov 2026 13:00:00 +0000",
+          "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Our 2027 Innovators Under 35 competition is now open Every yea..."
+        },
+        {
+          "title": "Our 2027 Innovators Under 35 competition is now open",
+          "url": "https://www.technologyreview.com/2026/11/27/1149857/2027-innovators-under-35-competition-nominate/",
+          "content": "Every year, the editors at MIT Technology Review select 35 of the world’s top young scientists, entrepreneurs, and inventors to honor as our newest class of Innovators Under 35. And starting today, our 2027 competition is officially open for nominations.  We’re on the hunt for researchers and founders who are engineering solutions to some of…",
+          "source": "MIT Tech Review",
+          "publishedAt": "Fri, 27 Nov 2026 10:48:47 +0000",
+          "summary": "Every year, the editors at MIT Technology Review select 35 of the world’s top young scientists, entrepreneurs, and inventors to honor as our newest class of Innovators Under 35. And starting today, ou..."
+        }
+      ],
+      "generatedAt": "2026-11-28T09:16:33.086Z"
+    },
+    {
+      "category": "macro",
+      "label": "Macro & Markets",
+      "color": "#3dd6c8",
+      "items": [
+        {
+          "title": "Iran hitting same ships twice to deter traffic from Strait of Hormuz",
+          "url": "https://www.ft.com/content/f9c4da80-cc2c-4b0b-b083-b7acd0337790?syn-25a6b1a6=1",
+          "content": "At least six vessels have been victims of ‘double tapping’ in the past two months",
+          "source": "FT Markets",
+          "publishedAt": "Sat, 28 Nov 2026 05:00:41 GMT",
+          "summary": "At least six vessels have been victims of ‘double tapping’ in the past two months..."
+        },
+        {
+          "title": "How to get more UK money into UK equity markets",
+          "url": "https://www.ft.com/content/71b43a99-b58e-492a-8227-9ea49bec9a5d?syn-25a6b1a6=1",
+          "content": "A run of US outperformance hasn’t helped, but over five years, the FTSE 100 is up 80 per cent versus 68 per cent for the S&P 500",
+          "source": "FT Markets",
+          "publishedAt": "Sat, 28 Nov 2026 05:00:41 GMT",
+          "summary": "A run of US outperformance hasn’t helped, but over five years, the FTSE 100 is up 80 per cent versus 68 per cent for the S&P 500..."
+        },
+        {
+          "title": "\n        History’s warning lesson for Anthropic\n      ",
+          "url": "https://www.economist.com/finance-and-economics/2026/11/26/historys-warning-lesson-for-anthropic",
+          "content": "As tech stocks plunge, recall the fate of the East India Company",
+          "source": "The Economist",
+          "publishedAt": "Thu, 26 Nov 2026 09:49:07 +0000",
+          "summary": "As tech stocks plunge, recall the fate of the East India Company..."
+        },
+        {
+          "title": "\n        The fall of China’s most trusted wealth manager\n      ",
+          "url": "https://www.economist.com/finance-and-economics/2026/11/26/the-fall-of-chinas-most-trusted-wealth-manager",
+          "content": "A hard landing for CreditEase",
+          "source": "The Economist",
+          "publishedAt": "Thu, 26 Nov 2026 09:47:52 +0000",
+          "summary": "A hard landing for CreditEase..."
+        },
+        {
+          "title": "BNY Mellon Strategic Municipals declares $0.03 dividend",
+          "url": "https://seekingalpha.com/news/4677111-bny-mellon-strategic-municipals-declares-0_03-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "content": "",
+          "source": "Seeking Alpha",
+          "publishedAt": "Fri, 27 Nov 2026 16:27:47 -0500",
+          "summary": "..."
+        },
+        {
+          "title": "BNY Mellon strategic Municipal bond fund declares $0.03 dividend",
+          "url": "https://seekingalpha.com/news/4677110-bny-mellon-strategic-municipal-bond-fund-declares-0_03-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "content": "",
+          "source": "Seeking Alpha",
+          "publishedAt": "Fri, 27 Nov 2026 16:24:32 -0500",
+          "summary": "..."
+        },
+        {
+          "title": "Jaiprakash Power Ventures, CarTrade Tech among 11 smallcap stocks that plunged the most in a year, but mutual funds raised stakes ",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/jaiprakash-power-ventures-cartrade-tech-among-11-smallcap-stocks-that-plunged-the-most-in-a-year-but-mutual-funds-raised-stakes/slideshow/136242594.cms",
+          "content": "Mutual funds increased stakes in 16 Nifty Smallcap 250 companies despite significant share price declines. Explore 11 major laggards where institutional investors steadily raised holdings over five quarters, according to ACE Equity data.",
+          "source": "ET Markets",
+          "publishedAt": "Sat, 28 Nov 2026 14:01:12 +0530",
+          "summary": "Mutual funds increased stakes in 16 Nifty Smallcap 250 companies despite significant share price declines. Explore 11 major laggards where institutional investors steadily raised holdings over five qu..."
+        },
+        {
+          "title": "Concurrent Gainers: 9 stocks that gain for 5 days in a row ",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/concurrent-gainers-9-stocks-that-gain-for-5-days-in-a-row/slideshow/136241215.cms",
+          "content": "Nine BSE 500 stocks delivered gains in each of the five trading sessions between November 19 and 27, with PB Fintech leading the pack with a 16.66% return.",
+          "source": "ET Markets",
+          "publishedAt": "Sat, 28 Nov 2026 12:36:28 +0530",
+          "summary": "Nine BSE 500 stocks delivered gains in each of the five trading sessions between November 19 and 27, with PB Fintech leading the pack with a 16.66% return...."
+        }
+      ],
+      "generatedAt": "2026-11-28T09:16:34.632Z"
+    },
+    {
+      "category": "breakthroughs",
+      "label": "Science Breakthroughs",
+      "color": "#ff6b6b",
+      "items": [
+        {
+          "title": "The haunting loveliness of boglands: Books in brief",
+          "url": "https://www.nature.com/articles/d41586-026-03885-4",
+          "content": "",
+          "source": "Nature",
+          "publishedAt": "2026-11-27T00:00:00.000Z",
+          "summary": "..."
+        },
+        {
+          "title": "Brain area’s mysterious role in speech decoded at last",
+          "url": "https://www.nature.com/articles/d41586-026-03800-x",
+          "content": "",
+          "source": "Nature",
+          "publishedAt": "2026-11-27T00:00:00.000Z",
+          "summary": "..."
+        },
+        {
+          "title": "Harvard’s tiny UV light chip could help shrink quantum computers",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261126063333.htm",
+          "content": "Harvard-led researchers have developed a microscopic device that generates 120 times more ultraviolet light than previous comparable approaches by efficiently converting red light into UV. The breakthrough could unlock smaller quantum computers, ultra-precise atomic clocks, and compact environmental sensors.",
+          "source": "Science Daily",
+          "publishedAt": "Thu, 26 Nov 2026 22:22:20 EST",
+          "summary": "Harvard-led researchers have developed a microscopic device that generates 120 times more ultraviolet light than previous comparable approaches by efficiently converting red light into UV. The breakth..."
+        },
+        {
+          "title": "The narwhal’s legendary “unicorn horn” holds a remarkable engineering secret",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261126063316.htm",
+          "content": "The narwhal’s iconic spiral tusk, once prized in Europe as the horn of a mythical unicorn, conceals an extraordinary feat of natural engineering. Using advanced X-ray technology, an international team of scientists discovered that the tusk contains two intertwined microscopic spirals that twist in opposite directions.",
+          "source": "Science Daily",
+          "publishedAt": "Fri, 27 Nov 2026 05:01:39 EST",
+          "summary": "The narwhal’s iconic spiral tusk, once prized in Europe as the horn of a mythical unicorn, conceals an extraordinary feat of natural engineering. Using advanced X-ray technology, an international team..."
+        },
+        {
+          "title": "Draining peatlands is responsible for a few percent of our global warming",
+          "url": "https://arstechnica.com/science/2026/11/draining-peatlands-is-responsible-for-a-few-percent-of-our-global-warming/",
+          "content": "Detailed estimate going back to 1800 shows how much carbon is being liberated.",
+          "source": "Ars Technica",
+          "publishedAt": "Thu, 26 Nov 2026 12:15:42 +0000",
+          "summary": "Detailed estimate going back to 1800 shows how much carbon is being liberated...."
+        },
+        {
+          "title": "European spacecraft finds chaotic scene after asteroid deflection experiment",
+          "url": "https://arstechnica.com/space/2026/11/europes-hera-mission-returns-to-the-chaotic-scene-of-a-cosmic-smashup/",
+          "content": "\"DART made a really, really large mess. However, we didn’t really know what kind of mess.\"",
+          "source": "Ars Technica",
+          "publishedAt": "Wed, 25 Nov 2026 22:36:45 +0000",
+          "summary": "\"DART made a really, really large mess. However, we didn’t really know what kind of mess.\"..."
+        }
+      ],
+      "generatedAt": "2026-11-28T09:16:35.703Z"
+    },
+    {
+      "category": "builder",
+      "label": "Builder & Product",
+      "color": "#c084fc",
+      "items": [
+        {
+          "title": "FastLanes: Next-gen File Format [pdf]",
+          "url": "https://research.vu.nl/files/447013431/afroozehphdthesis%20-%2069280d90f0bfd.pdf",
+          "content": "Article URL: https://research.vu.nl/files/447013431/afroozehphdthesis%20-%2069280d90f0bfd.pdf\nComments URL: https://news.ycombinator.com/item?id=50675195\nPoints: 5\n# Comments: 0",
+          "source": "Hacker News",
+          "publishedAt": "Sat, 28 Nov 2026 06:14:21 +0000",
+          "summary": "Article URL: https://research.vu.nl/files/447013431/afroozehphdthesis%20-%2069280d90f0bfd.pdf\nComments URL: https://news.ycombinator.com/item?id=50675195\nPoints: 5\n# Comments: 0..."
+        },
+        {
+          "title": "Knuth: Moratorium on Error Reports",
+          "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
+          "content": "Article URL: https://www-cs-faculty.stanford.edu/~knuth/moratorium.html\nComments URL: https://news.ycombinator.com/item?id=50674452\nPoints: 57\n# Comments: 20",
+          "source": "Hacker News",
+          "publishedAt": "Sat, 28 Nov 2026 03:49:21 +0000",
+          "summary": "Article URL: https://www-cs-faculty.stanford.edu/~knuth/moratorium.html\nComments URL: https://news.ycombinator.com/item?id=50674452\nPoints: 57\n# Comments: 20..."
+        }
+      ],
+      "generatedAt": "2026-11-28T09:16:38.455Z"
+    }
+  ]
+}
