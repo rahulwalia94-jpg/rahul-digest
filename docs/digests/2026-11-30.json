@@ -1,0 +1,222 @@
+{
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T10:24:02.092Z",
+  "categories": [
+    {
+      "category": "credit_risk",
+      "label": "Credit Risk & Regulatory",
+      "color": "#e8c547",
+      "items": [
+        {
+          "title": "Government bond issuance surprises and the term structure of interest rates in the UK ",
+          "url": "https://www.bankofengland.co.uk/working-paper/2026/government-bond-issuance-surprises-and-the-term-structure-of-interest-rates-in-the-uk",
+          "content": "Staff working papers set out research in progress by our staff, with the aim of encouraging comments and debate.",
+          "source": "Bank of England",
+          "publishedAt": "Fri, 27 Nov 2026 14:00:00 Z",
+          "summary": "Staff working papers set out research in progress by our staff, with the aim of encouraging comments and debate...."
+        },
+        {
+          "title": "Bank of England Weekly Report 25 November 2026",
+          "url": "https://www.bankofengland.co.uk/weekly-report/2026/25-november-2026",
+          "content": "Our weekly report contains the latest data on our assets and liabilities. We publish it every Thursday.",
+          "source": "Bank of England",
+          "publishedAt": "Thu, 26 Nov 2026 15:00:00 Z",
+          "summary": "Our weekly report contains the latest data on our assets and liabilities. We publish it every Thursday...."
+        }
+      ],
+      "generatedAt": "2026-11-30T10:23:57.246Z"
+    },
+    {
+      "category": "ai_research",
+      "label": "AI & ML Research",
+      "color": "#5e8aff",
+      "items": [
+        {
+          "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+          "url": "https://huggingface.co/blog/video-trainium3",
+          "content": "",
+          "source": "Hugging Face",
+          "publishedAt": "Fri, 27 Nov 2026 00:00:00 GMT",
+          "summary": "..."
+        },
+        {
+          "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+          "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+          "content": "",
+          "source": "Hugging Face",
+          "publishedAt": "Thu, 26 Nov 2026 11:37:17 GMT",
+          "summary": "..."
+        },
+        {
+          "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+          "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+          "content": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
+          "source": "DeepMind",
+          "publishedAt": "Tue, 24 Nov 2026 13:07:53 +0000",
+          "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra...."
+        },
+        {
+          "title": "Finding faster quantum algorithms with agents and formal verification",
+          "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+          "content": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
+          "source": "DeepMind",
+          "publishedAt": "Mon, 23 Nov 2026 16:59:40 +0000",
+          "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry...."
+        },
+        {
+          "title": "The Download: Innovators Under 35 nominations are open, and a bionic window into the mind",
+          "url": "https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand/",
+          "content": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Our 2027 Innovators Under 35 competition is now open Every year, MIT Technology Review honors 35 of the world’s brightest young scientists, entrepreneurs, and inventors in our Innovators Under 35 list.…",
+          "source": "MIT Tech Review",
+          "publishedAt": "Fri, 27 Nov 2026 13:00:00 +0000",
+          "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Our 2027 Innovators Under 35 competition is now open Every yea..."
+        },
+        {
+          "title": "Our 2027 Innovators Under 35 competition is now open",
+          "url": "https://www.technologyreview.com/2026/11/27/1149857/2027-innovators-under-35-competition-nominate/",
+          "content": "Every year, the editors at MIT Technology Review select 35 of the world’s top young scientists, entrepreneurs, and inventors to honor as our newest class of Innovators Under 35. And starting today, our 2027 competition is officially open for nominations.  We’re on the hunt for researchers and founders who are engineering solutions to some of…",
+          "source": "MIT Tech Review",
+          "publishedAt": "Fri, 27 Nov 2026 10:48:47 +0000",
+          "summary": "Every year, the editors at MIT Technology Review select 35 of the world’s top young scientists, entrepreneurs, and inventors to honor as our newest class of Innovators Under 35. And starting today, ou..."
+        }
+      ],
+      "generatedAt": "2026-11-30T10:23:58.327Z"
+    },
+    {
+      "category": "macro",
+      "label": "Macro & Markets",
+      "color": "#3dd6c8",
+      "items": [
+        {
+          "title": "US tech stocks set to rise at end of bruising month",
+          "url": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1",
+          "content": "November has been marked by volatile trading as conviction in AI trade comes under strain",
+          "source": "FT Markets",
+          "publishedAt": "Mon, 30 Nov 2026 10:06:53 GMT",
+          "summary": "November has been marked by volatile trading as conviction in AI trade comes under strain..."
+        },
+        {
+          "title": "Scottish Mortgage warns of ‘fraudulent’ liquidation notice ",
+          "url": "https://www.ft.com/content/4e7885bb-3076-4d5c-b822-a2306ccab97c?syn-25a6b1a6=1",
+          "content": "Manager of one of UK’s top investment trusts warns investors of false claims",
+          "source": "FT Markets",
+          "publishedAt": "Mon, 30 Nov 2026 10:02:48 GMT",
+          "summary": "Manager of one of UK’s top investment trusts warns investors of false claims..."
+        },
+        {
+          "title": "\n        History’s warning lesson for Anthropic\n      ",
+          "url": "https://www.economist.com/finance-and-economics/2026/11/26/historys-warning-lesson-for-anthropic",
+          "content": "As tech stocks plunge, recall the fate of the East India Company",
+          "source": "The Economist",
+          "publishedAt": "Thu, 26 Nov 2026 09:49:07 +0000",
+          "summary": "As tech stocks plunge, recall the fate of the East India Company..."
+        },
+        {
+          "title": "\n        The fall of China’s most trusted wealth manager\n      ",
+          "url": "https://www.economist.com/finance-and-economics/2026/11/26/the-fall-of-chinas-most-trusted-wealth-manager",
+          "content": "A hard landing for CreditEase",
+          "source": "The Economist",
+          "publishedAt": "Thu, 26 Nov 2026 09:47:52 +0000",
+          "summary": "A hard landing for CreditEase..."
+        },
+        {
+          "title": "Mundoro Capital GAAP EPS of C$0.00",
+          "url": "https://seekingalpha.com/news/4677210-mundoro-capital-gaap-eps-of-c000?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "content": "",
+          "source": "Seeking Alpha",
+          "publishedAt": "Mon, 30 Nov 2026 05:18:39 -0500",
+          "summary": "..."
+        },
+        {
+          "title": "Amazon takes aim at Microsoft Office, Google Workspace with AWS Quick expansion",
+          "url": "https://seekingalpha.com/news/4677201-amazon-takes-aim-at-microsoft-office-google-workspace-with-aws-quick-expansion?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "content": "",
+          "source": "Seeking Alpha",
+          "publishedAt": "Mon, 30 Nov 2026 05:06:31 -0500",
+          "summary": "..."
+        },
+        {
+          "title": "IPO lock-in expiry: 26 companies to see nearly 199 million shares unlock in Dec 2026 ",
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/ipo-lock-in-expiry-26-companies-to-see-nearly-199-million-shares-unlock-in-dec-2026/slideshow/136290310.cms",
+          "content": "Nearly 199 million shares across 26 companies will become eligible for trading in December as pre-listing shareholder lock-in periods expire. Mahanadi Coalfields, NSE, Hero Motors and others feature among the major unlocks.",
+          "source": "ET Markets",
+          "publishedAt": "Mon, 30 Nov 2026 15:11:26 +0530",
+          "summary": "Nearly 199 million shares across 26 companies will become eligible for trading in December as pre-listing shareholder lock-in periods expire. Mahanadi Coalfields, NSE, Hero Motors and others feature a..."
+        },
+        {
+          "title": "Retail traders chase APL Apollo-Tata Steel swings with leverage ",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/retail-traders-chase-apl-apollo-tata-steel-swings-with-leverage/articleshow/136288193.cms",
+          "content": "Retail traders sharply increased leveraged bets on APL Apollo Tubes and Tata Steel amid volatility triggered by a proposed stake sale deal. Margin-trading funding in APL Apollo surged fivefold to Rs 550 crore, while Tata Steel’s rose 55% to Rs 1,160 crore. The episode highlights the growing role of margin trading in amplifying retail exposure to volatile stocks.",
+          "source": "ET Markets",
+          "publishedAt": "Mon, 30 Nov 2026 14:16:04 +0530",
+          "summary": "Retail traders sharply increased leveraged bets on APL Apollo Tubes and Tata Steel amid volatility triggered by a proposed stake sale deal. Margin-trading funding in APL Apollo surged fivefold to Rs 5..."
+        }
+      ],
+      "generatedAt": "2026-11-30T10:23:59.514Z"
+    },
+    {
+      "category": "breakthroughs",
+      "label": "Science Breakthroughs",
+      "color": "#ff6b6b",
+      "items": [
+        {
+          "title": "LSD and psilocybin leave surprisingly different marks on the brain",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261129014716.htm",
+          "content": "Psychedelic drugs may have far more distinct effects on the brain than scientists previously realized. Researchers from the University of Southern Denmark compared LSD, psilocybin, and 2C-B using brain scans in rats, discovering that each drug produced a unique pattern of brain activity, with differences still detectable a week later.",
+          "source": "Science Daily",
+          "publishedAt": "Sun, 29 Nov 2026 04:13:43 EST",
+          "summary": "Psychedelic drugs may have far more distinct effects on the brain than scientists previously realized. Researchers from the University of Southern Denmark compared LSD, psilocybin, and 2C-B using brai..."
+        },
+        {
+          "title": "Earth’s tectonic engine may have switched on 2.5 billion years ago",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm",
+          "content": "A mysterious chemical fingerprint hidden in ancient rocks has revealed a fundamental transformation in Earth’s geological history about 2.5 billion years ago. Scientists discovered that traces of the planet’s earliest crust abruptly disappeared from the geological record, signaling a dramatic change in how Earth’s surface evolved.",
+          "source": "Science Daily",
+          "publishedAt": "Sat, 28 Nov 2026 23:15:58 EST",
+          "summary": "A mysterious chemical fingerprint hidden in ancient rocks has revealed a fundamental transformation in Earth’s geological history about 2.5 billion years ago. Scientists discovered that traces of the ..."
+        },
+        {
+          "title": "Draining peatlands is responsible for a few percent of our global warming",
+          "url": "https://arstechnica.com/science/2026/11/draining-peatlands-is-responsible-for-a-few-percent-of-our-global-warming/",
+          "content": "Detailed estimate going back to 1800 shows how much carbon is being liberated.",
+          "source": "Ars Technica",
+          "publishedAt": "Thu, 26 Nov 2026 12:15:42 +0000",
+          "summary": "Detailed estimate going back to 1800 shows how much carbon is being liberated...."
+        },
+        {
+          "title": "European spacecraft finds chaotic scene after asteroid deflection experiment",
+          "url": "https://arstechnica.com/space/2026/11/europes-hera-mission-returns-to-the-chaotic-scene-of-a-cosmic-smashup/",
+          "content": "\"DART made a really, really large mess. However, we didn’t really know what kind of mess.\"",
+          "source": "Ars Technica",
+          "publishedAt": "Wed, 25 Nov 2026 22:36:45 +0000",
+          "summary": "\"DART made a really, really large mess. However, we didn’t really know what kind of mess.\"..."
+        }
+      ],
+      "generatedAt": "2026-11-30T10:24:01.266Z"
+    },
+    {
+      "category": "builder",
+      "label": "Builder & Product",
+      "color": "#c084fc",
+      "items": [
+        {
+          "title": "Ask HN: Apple suspended my dev account 69 days ago and no human will respond",
+          "url": "https://news.ycombinator.com/item?id=50697631",
+          "content": "I'm an independent iOS developer. On September 22, 2026, 44 minutes after an update of my app finished processing, Apple suspended my Apple Developer Program membership. The email said my business \"might involve dealing with or transacting with digital assets\" because I'm \"located in the Russian Federation or the Republic of Belarus\".\nBoth points are wrong:\n- My app shows public exchange rates (including USDT) for exchange points in Argentina. It does not hold, trade, exchange or advise on any digital assets.\n- I'm an Argentine citizen with residence in Argentina. My account was originally registered years ago with Russian documents, which I believe is what an automated screening flagged.\nThe same day I sent everything Apple asked for: written confirmation, Argentine ID, tax registration, citizenship certificate.\nSince then:\n- 0 decisions, 0 explanations, 0 named contacts\n- a formal notice under the Developer Program License Agreement, by email and registered mail: no reply after the 14-day deadline\n- several support cases: only auto-replies\n- phone support is now \"unavailable\" for my account, even during business hours\n- a GDPR / data access request: only an auto-reply so far\nI'm not asking for special treatment. I'm asking Apple to look at the documents it requested and make a decision. Instead, a developer's livelihood can be switched off by an automated flag, with no human, no timeline and no way to appeal.\nI'm honestly very disappointed. I've built for Apple platforms for years, and I didn't expect a company that talks so much about developers to leave one in limbo for more than two months.\nIf anyone at Apple sees this: Team ID 5XJCC23FML. I'm ready to re-verify my identity today.\nHas anyone gone through something similar and actually got it resolved?\nComments URL: https://news.ycombinator.com/item?id=50697631\nPoints: 47\n# Comments: 5",
+          "source": "Hacker News",
+          "publishedAt": "Mon, 30 Nov 2026 09:28:41 +0000",
+          "summary": "I'm an independent iOS developer. On September 22, 2026, 44 minutes after an update of my app finished processing, Apple suspended my Apple Developer Program membership. The email said my business \"mi..."
+        },
+        {
+          "title": "AWS Launches Quick Docs, Sheets and Slides",
+          "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+          "content": "Article URL: https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work\nComments URL: https://news.ycombinator.com/item?id=50697450\nPoints: 19\n# Comments: 4",
+          "source": "Hacker News",
+          "publishedAt": "Mon, 30 Nov 2026 09:02:38 +0000",
+          "summary": "Article URL: https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work\nComments URL: https://news.ycombinator.com/item?id=50697450\nPoints: 19\n# Comments: 4..."
+        }
+      ],
+      "generatedAt": "2026-11-30T10:24:02.092Z"
+    }
+  ]
+}
