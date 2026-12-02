@@ -1,0 +1,238 @@
+{
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-02T23:12:33.702Z",
+  "categories": [
+    {
+      "category": "credit_risk",
+      "label": "Credit Risk & Regulatory",
+      "color": "#e8c547",
+      "items": [
+        {
+          "title": "Bank of England submission to the Treasury Committee Inquiry:",
+          "url": "https://www.bankofengland.co.uk/paper/2026/boe-submission-to-the-treasury-committee-inquiry",
+          "content": "Bank of England monetary policy independence at 30: still fit for purpose?",
+          "source": "Bank of England",
+          "publishedAt": "Wed, 02 Dec 2026 00:00:00 Z",
+          "summary": "Bank of England monetary policy independence at 30: still fit for purpose?..."
+        },
+        {
+          "title": "RTGS and CHAPS annual update 2026",
+          "url": "https://www.bankofengland.co.uk/report/2026/annual-update-2026",
+          "content": "We are publishing this annual update for RTGS and CHAPS as an important part of our commitment to transparency and accountability.",
+          "source": "Bank of England",
+          "publishedAt": "Tue, 01 Dec 2026 11:35:00 Z",
+          "summary": "We are publishing this annual update for RTGS and CHAPS as an important part of our commitment to transparency and accountability...."
+        }
+      ],
+      "generatedAt": "2026-12-02T23:12:29.587Z"
+    },
+    {
+      "category": "ai_research",
+      "label": "AI & ML Research",
+      "color": "#5e8aff",
+      "items": [
+        {
+          "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+          "url": "https://huggingface.co/blog/allenai/molmoweb2",
+          "content": "",
+          "source": "Hugging Face",
+          "publishedAt": "Wed, 02 Dec 2026 15:59:23 GMT",
+          "summary": "..."
+        },
+        {
+          "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+          "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+          "content": "",
+          "source": "Hugging Face",
+          "publishedAt": "Wed, 02 Dec 2026 15:06:47 GMT",
+          "summary": "..."
+        },
+        {
+          "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+          "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+          "content": "",
+          "source": "DeepMind",
+          "publishedAt": "Tue, 01 Dec 2026 17:01:46 +0000",
+          "summary": "..."
+        },
+        {
+          "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+          "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+          "content": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+          "source": "DeepMind",
+          "publishedAt": "Tue, 01 Dec 2026 16:58:29 +0000",
+          "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts...."
+        },
+        {
+          "title": "How renewables can work together for cheaper power",
+          "url": "https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/",
+          "content": "A partnership can be a beautiful thing, especially when each member’s strengths complement the other’s. I’m thinking peanut butter and jelly, Thelma and Louise, and—of course—wind and solar power. Famously, the sun doesn’t always shine and the wind doesn’t always blow, so these key renewable resources don’t produce electricity constantly. But wind and solar are…",
+          "source": "MIT Tech Review",
+          "publishedAt": "Wed, 02 Dec 2026 17:01:00 +0000",
+          "summary": "A partnership can be a beautiful thing, especially when each member’s strengths complement the other’s. I’m thinking peanut butter and jelly, Thelma and Louise, and—of course—wind and solar power. Fam..."
+        },
+        {
+          "title": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
+          "url": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/",
+          "content": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Jensen Huang has admitted Nvidia chips were smuggled into China After repeatedly dismissing claims that Nvidia’s chips were being diverted to China, Jensen Huang yesterday acknowledged for the first time that…",
+          "source": "MIT Tech Review",
+          "publishedAt": "Wed, 02 Dec 2026 13:10:00 +0000",
+          "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Jensen Huang has admitted Nvidia chips were smuggled into Chin..."
+        }
+      ],
+      "generatedAt": "2026-12-02T23:12:30.464Z"
+    },
+    {
+      "category": "macro",
+      "label": "Macro & Markets",
+      "color": "#3dd6c8",
+      "items": [
+        {
+          "title": "Trump’s diesel deal with Putin ‘dead in the water’ as last tanker changes course",
+          "url": "https://www.ft.com/content/3ddff704-e2ab-4dd4-a8ee-712efb04c567?syn-25a6b1a6=1",
+          "content": "US president’s plan for Russian imports to ameliorate surge in inflation falls flat",
+          "source": "FT Markets",
+          "publishedAt": "Wed, 02 Dec 2026 22:02:02 GMT",
+          "summary": "US president’s plan for Russian imports to ameliorate surge in inflation falls flat..."
+        },
+        {
+          "title": "US tech stocks fall after Huang’s testimony in Washington",
+          "url": "https://www.ft.com/content/07011a99-7278-44a2-b62c-3daa4a31d410?syn-25a6b1a6=1",
+          "content": "Nvidia shares lower following CEO’s admission that chips had been smuggled into China",
+          "source": "FT Markets",
+          "publishedAt": "Wed, 02 Dec 2026 21:18:00 GMT",
+          "summary": "Nvidia shares lower following CEO’s admission that chips had been smuggled into China..."
+        },
+        {
+          "title": "\n        Unpacking Warren Buffett’s remarkable record\n      ",
+          "url": "https://www.economist.com/finance-and-economics/2026/12/02/unpacking-warren-buffetts-remarkable-record",
+          "content": "He knew what to value. Usually, the market came to agree",
+          "source": "The Economist",
+          "publishedAt": "Wed, 02 Dec 2026 22:49:25 +0000",
+          "summary": "He knew what to value. Usually, the market came to agree..."
+        },
+        {
+          "title": "\n        China’s communists have too much faith in the stock market\n      ",
+          "url": "https://www.economist.com/finance-and-economics/2026/12/01/chinas-communists-have-too-much-faith-in-the-stock-market",
+          "content": "They see share prices as a test of their “performance legitimacy”",
+          "source": "The Economist",
+          "publishedAt": "Tue, 01 Dec 2026 20:29:23 +0000",
+          "summary": "They see share prices as a test of their “performance legitimacy”..."
+        },
+        {
+          "title": "Exxon inspects Venezuela oil project partially owned by Russian firm - Reuters",
+          "url": "https://seekingalpha.com/news/4678941-exxon-inspects-venezuela-oil-project-partially-owned-by-russian-firm---reuters?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "content": "",
+          "source": "Seeking Alpha",
+          "publishedAt": "Wed, 02 Dec 2026 18:11:32 -0500",
+          "summary": "..."
+        },
+        {
+          "title": "Here are the major earnings before the open Thursday",
+          "url": "https://seekingalpha.com/news/4678673-here-are-the-major-earnings-before-the-open-thursday?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "content": "",
+          "source": "Seeking Alpha",
+          "publishedAt": "Wed, 02 Dec 2026 18:00:29 -0500",
+          "summary": "..."
+        },
+        {
+          "title": "Vietnam EV maker reports over $1 bn Q3 loss despite rising sales ",
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/vietnam-ev-maker-reports-over-1-bn-q3-loss-despite-rising-sales/articleshow/136382910.cms",
+          "content": "Nasdaq-listed Vietnamese electric vehicle maker VinFast lost more than $1 billion in the third quarter despite soaring sales, it said on Wednesday, following a prolonged trend. The figures come after VinFast reported net losses of more than $1 billion for each of the last three quarters.",
+          "source": "ET Markets",
+          "publishedAt": "Wed, 02 Dec 2026 21:38:00 +0530",
+          "summary": "Nasdaq-listed Vietnamese electric vehicle maker VinFast lost more than $1 billion in the third quarter despite soaring sales, it said on Wednesday, following a prolonged trend. The figures come after ..."
+        },
+        {
+          "title": "FIU imposes over Rs 8-crore penalty on US crypto exchange Kraken ",
+          "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/fiu-imposes-over-rs-8-crore-penalty-on-us-crypto-exchange-kraken/articleshow/136382848.cms",
+          "content": "In a significant move, the Financial Intelligence Unit has levied a hefty penalty exceeding Rs 8.64 crore on Kraken due to serious breaches of India’s anti-money laundering laws. The company reportedly failed to meet essential reporting requirements while servicing Indian clients. The directive underscores the critical need for virtual digital asset providers to maintain vigilant transaction records and comply with financial regulations.",
+          "source": "ET Markets",
+          "publishedAt": "Wed, 02 Dec 2026 21:31:07 +0530",
+          "summary": "In a significant move, the Financial Intelligence Unit has levied a hefty penalty exceeding Rs 8.64 crore on Kraken due to serious breaches of India’s anti-money laundering laws. The company reportedl..."
+        }
+      ],
+      "generatedAt": "2026-12-02T23:12:31.852Z"
+    },
+    {
+      "category": "breakthroughs",
+      "label": "Science Breakthroughs",
+      "color": "#ff6b6b",
+      "items": [
+        {
+          "title": "Cracked: researchers solve the paradox of eggshells’ strength",
+          "url": "https://www.nature.com/articles/d41586-026-03931-1",
+          "content": "",
+          "source": "Nature",
+          "publishedAt": "2026-12-02T00:00:00.000Z",
+          "summary": "..."
+        },
+        {
+          "title": "‘Ghost’ ships revealed by microphone-toting seabirds",
+          "url": "https://www.nature.com/articles/d41586-026-03903-5",
+          "content": "",
+          "source": "Nature",
+          "publishedAt": "2026-12-02T00:00:00.000Z",
+          "summary": "..."
+        },
+        {
+          "title": "Popular artificial sweetener contains a chemical that can break apart human DNA",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261202040211.htm",
+          "content": "A chemical found in the popular artificial sweetener sucralose and produced during its digestion can damage DNA in human cells, laboratory experiments reveal. Researchers also uncovered concerning effects on gut health and gene activity, raising fresh questions about the sweetener’s safety.",
+          "source": "Science Daily",
+          "publishedAt": "Wed, 02 Dec 2026 04:02:11 EST",
+          "summary": "A chemical found in the popular artificial sweetener sucralose and produced during its digestion can damage DNA in human cells, laboratory experiments reveal. Researchers also uncovered concerning eff..."
+        },
+        {
+          "title": "Scientists grow potatoes in simulated Moon soil with remarkable results",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm",
+          "content": "Future astronauts could grow their own potatoes on the Moon using little more than lunar soil and recycled organic waste. NASA-funded researchers discovered that adding 30% vermicompost to simulated lunar soil allowed potatoes to grow just as successfully as those cultivated in Earth soil. The potatoes maintained their nutritional quality and showed no significant increase in naturally occurring toxins.",
+          "source": "Science Daily",
+          "publishedAt": "Tue, 01 Dec 2026 22:25:23 EST",
+          "summary": "Future astronauts could grow their own potatoes on the Moon using little more than lunar soil and recycled organic waste. NASA-funded researchers discovered that adding 30% vermicompost to simulated l..."
+        },
+        {
+          "title": "How new materials can beat copper for internal chip wiring",
+          "url": "https://arstechnica.com/science/2026/12/building-nanowires-that-conduct-better-as-they-get-thinner/",
+          "content": "Wiring connections between transistors is a major bottleneck on chip performance.",
+          "source": "Ars Technica",
+          "publishedAt": "Wed, 02 Dec 2026 17:05:18 +0000",
+          "summary": "Wiring connections between transistors is a major bottleneck on chip performance...."
+        },
+        {
+          "title": "Making cement in seconds just needs a really big microwave",
+          "url": "https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/",
+          "content": "Approach can also recycle material from ground-up concrete.",
+          "source": "Ars Technica",
+          "publishedAt": "Tue, 01 Dec 2026 21:01:18 +0000",
+          "summary": "Approach can also recycle material from ground-up concrete...."
+        }
+      ],
+      "generatedAt": "2026-12-02T23:12:32.772Z"
+    },
+    {
+      "category": "builder",
+      "label": "Builder & Product",
+      "color": "#c084fc",
+      "items": [
+        {
+          "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+          "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+          "content": "Article URL: https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html\nComments URL: https://news.ycombinator.com/item?id=50736464\nPoints: 220\n# Comments: 35",
+          "source": "Hacker News",
+          "publishedAt": "Wed, 02 Dec 2026 21:26:00 +0000",
+          "summary": "Article URL: https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html\nComments URL: https://news.ycombinator.com/item?id=50736464\nPoints: 220\n# Comments: 35..."
+        },
+        {
+          "title": "The Rights Monster Legal, Ethical, and Scientific Problems with AI Personhood",
+          "url": "https://therightsmonster.org/",
+          "content": "Article URL: https://therightsmonster.org/\nComments URL: https://news.ycombinator.com/item?id=50736019\nPoints: 22\n# Comments: 19",
+          "source": "Hacker News",
+          "publishedAt": "Wed, 02 Dec 2026 20:55:39 +0000",
+          "summary": "Article URL: https://therightsmonster.org/\nComments URL: https://news.ycombinator.com/item?id=50736019\nPoints: 22\n# Comments: 19..."
+        }
+      ],
+      "generatedAt": "2026-12-02T23:12:33.702Z"
+    }
+  ]
+}
