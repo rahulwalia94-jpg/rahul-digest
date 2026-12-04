@@ -1,0 +1,238 @@
+{
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T02:25:29.250Z",
+  "categories": [
+    {
+      "category": "credit_risk",
+      "label": "Credit Risk & Regulatory",
+      "color": "#e8c547",
+      "items": [
+        {
+          "title": "Bank of England Weekly Report 2 December 2026",
+          "url": "https://www.bankofengland.co.uk/weekly-report/2026/2-december-2026",
+          "content": "Our weekly report contains the latest data on our assets and liabilities. We publish it every Thursday.",
+          "source": "Bank of England",
+          "publishedAt": "Thu, 03 Dec 2026 15:00:00 Z",
+          "summary": "Our weekly report contains the latest data on our assets and liabilities. We publish it every Thursday...."
+        },
+        {
+          "title": "Artificial Intelligence Consortium Report 2026",
+          "url": "https://www.bankofengland.co.uk/report/2026/artificial-intelligence-consortium-report-2026",
+          "content": "This report presents key insights developed by Consortium members through workshops on explainability and transparency within generative AI, emerging AI edge cases, concentration risk, and potential system-wide implications of AI adoption in financial services.",
+          "source": "Bank of England",
+          "publishedAt": "Thu, 03 Dec 2026 10:00:00 Z",
+          "summary": "This report presents key insights developed by Consortium members through workshops on explainability and transparency within generative AI, emerging AI edge cases, concentration risk, and potential s..."
+        }
+      ],
+      "generatedAt": "2026-12-04T02:25:25.783Z"
+    },
+    {
+      "category": "ai_research",
+      "label": "AI & ML Research",
+      "color": "#5e8aff",
+      "items": [
+        {
+          "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+          "url": "https://huggingface.co/blog/qwen4",
+          "content": "",
+          "source": "Hugging Face",
+          "publishedAt": "Fri, 04 Dec 2026 00:00:00 GMT",
+          "summary": "..."
+        },
+        {
+          "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+          "url": "https://huggingface.co/blog/allenai/molmo3",
+          "content": "",
+          "source": "Hugging Face",
+          "publishedAt": "Thu, 03 Dec 2026 15:55:32 GMT",
+          "summary": "..."
+        },
+        {
+          "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+          "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+          "content": "",
+          "source": "DeepMind",
+          "publishedAt": "Tue, 01 Dec 2026 17:01:46 +0000",
+          "summary": "..."
+        },
+        {
+          "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+          "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+          "content": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+          "source": "DeepMind",
+          "publishedAt": "Tue, 01 Dec 2026 16:58:29 +0000",
+          "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts...."
+        },
+        {
+          "title": "Rethinking governance for AI at scale",
+          "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+          "content": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to find them. That kind of frictionless experience starts at the blueprint…",
+          "source": "MIT Tech Review",
+          "publishedAt": "Thu, 03 Dec 2026 14:00:00 +0000",
+          "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signa..."
+        },
+        {
+          "title": "Building for two complementary modes of AI work",
+          "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+          "content": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy. Consider,…",
+          "source": "MIT Tech Review",
+          "publishedAt": "Thu, 03 Dec 2026 14:00:00 +0000",
+          "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer..."
+        }
+      ],
+      "generatedAt": "2026-12-04T02:25:26.505Z"
+    },
+    {
+      "category": "macro",
+      "label": "Macro & Markets",
+      "color": "#3dd6c8",
+      "items": [
+        {
+          "title": "Warren Buffett: Great guy or PR genius?",
+          "url": "https://www.ft.com/content/0d49efac-756e-455a-a6cc-fa7eaa71932f?syn-25a6b1a6=1",
+          "content": "How important was integrity, or the appearance of it, to Berkshire Hathaway’s success?",
+          "source": "FT Markets",
+          "publishedAt": "Thu, 03 Dec 2026 21:00:00 GMT",
+          "summary": "How important was integrity, or the appearance of it, to Berkshire Hathaway’s success?..."
+        },
+        {
+          "title": "BP earmarks $6bn for outstanding Deepwater Horizon claims",
+          "url": "https://www.ft.com/content/6d63978d-d57e-4a5b-b154-3ffd97f4dc40?syn-25a6b1a6=1",
+          "content": "UK oil major seeks to draw line under deadly accident that was one of industry’s worst ever environmental disasters",
+          "source": "FT Markets",
+          "publishedAt": "Thu, 03 Dec 2026 19:01:11 GMT",
+          "summary": "UK oil major seeks to draw line under deadly accident that was one of industry’s worst ever environmental disasters..."
+        },
+        {
+          "title": "\n        Is AI to blame for the graduate recession?\n      ",
+          "url": "https://www.economist.com/finance-and-economics/2026/12/03/is-ai-to-blame-for-the-graduate-recession",
+          "content": "Trouble may have started with Zoom, not ChatGPT",
+          "source": "The Economist",
+          "publishedAt": "Thu, 03 Dec 2026 12:15:43 +0000",
+          "summary": "Trouble may have started with Zoom, not ChatGPT..."
+        },
+        {
+          "title": "\n        Is OPEC about to implode?\n      ",
+          "url": "https://www.economist.com/finance-and-economics/2026/12/03/is-opec-about-to-implode",
+          "content": "Months after the Emirati exit, Iraq is questioning the value of the cartel",
+          "source": "The Economist",
+          "publishedAt": "Thu, 03 Dec 2026 10:23:19 +0000",
+          "summary": "Months after the Emirati exit, Iraq is questioning the value of the cartel..."
+        },
+        {
+          "title": "Docusign forecasts FY2027 ARR growth of 9.0%-9.25% while targeting IAM at 19%-20% of ARR exiting Q4",
+          "url": "https://seekingalpha.com/news/4679393-docusign-forecasts-fy2027-arr-growth-of-9_0-percentminus-9_25-percent-while-targeting-iam-at?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "content": "",
+          "source": "Seeking Alpha",
+          "publishedAt": "Thu, 03 Dec 2026 21:22:30 -0500",
+          "summary": "..."
+        },
+        {
+          "title": "SentinelOne forecasts FY 2027 revenue of ~$1.209B while raising operating income outlook to ~$132M",
+          "url": "https://seekingalpha.com/news/4679392-sentinelone-forecasts-fy-2027-revenue-of-1_209b-while-raising-operating-income-outlook-to?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "content": "",
+          "source": "Seeking Alpha",
+          "publishedAt": "Thu, 03 Dec 2026 21:02:37 -0500",
+          "summary": "..."
+        },
+        {
+          "title": "Global Market Today: Asian stocks rise as Korea rallies, Bitcoin sinks ",
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-to-track-us-chip-rally-bitcoin-sinks/articleshow/136437109.cms",
+          "content": "MSCI Inc.’s Asia Pacific equity index rose 0.5%, led by gains in tech shares. South Korea’s Kospi Index climbed 2.6%, extending its rebound from a Nov. 25 low to more than 20% and putting the benchmark in a technical bull market. Chip heavyweights SK Hynix Inc. and Samsung Electronics Co. each gained more than 4%.",
+          "source": "ET Markets",
+          "publishedAt": "Fri, 04 Dec 2026 06:33:49 +0530",
+          "summary": "MSCI Inc.’s Asia Pacific equity index rose 0.5%, led by gains in tech shares. South Korea’s Kospi Index climbed 2.6%, extending its rebound from a Nov. 25 low to more than 20% and putting the benchmar..."
+        },
+        {
+          "title": "Mapping the Market: Goldman shares ready to rebound ",
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/mapping-the-market-goldman-shares-ready-to-rebound/articleshow/136424728.cms",
+          "content": "Shares in Goldman Sachs fell more than 30%, peak to trough, from the all-time high hit in July, but they now appear ripe for a bounce, technical analysis",
+          "source": "ET Markets",
+          "publishedAt": "Thu, 03 Dec 2026 20:45:07 +0530",
+          "summary": "Shares in Goldman Sachs fell more than 30%, peak to trough, from the all-time high hit in July, but they now appear ripe for a bounce, technical analysis..."
+        }
+      ],
+      "generatedAt": "2026-12-04T02:25:27.928Z"
+    },
+    {
+      "category": "breakthroughs",
+      "label": "Science Breakthroughs",
+      "color": "#ff6b6b",
+      "items": [
+        {
+          "title": "Editorial Expression of Concern: The prolyl isomerase Pin1 reveals a mechanism to control p53 functions after genotoxic insults",
+          "url": "https://www.nature.com/articles/s41586-026-11476-6",
+          "content": "",
+          "source": "Nature",
+          "publishedAt": "2026-12-03T00:00:00.000Z",
+          "summary": "..."
+        },
+        {
+          "title": "A drug to help keep common breast tumours at bay",
+          "url": "https://www.nature.com/articles/d41586-026-03902-6",
+          "content": "",
+          "source": "Nature",
+          "publishedAt": "2026-12-03T00:00:00.000Z",
+          "summary": "..."
+        },
+        {
+          "title": "Oxford scientists discover a material that breaks a fundamental rule of solar energy",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261202080901.htm",
+          "content": "Scientists have discovered an unusual semiconductor that strongly absorbs sunlight while reducing the rate of electrical charge loss by approximately 75% compared with conventional materials with similar light absorption. The breakthrough challenges a fundamental limitation of solar energy and could unlock a new generation of more efficient solar panels.",
+          "source": "Science Daily",
+          "publishedAt": "Wed, 02 Dec 2026 22:23:42 EST",
+          "summary": "Scientists have discovered an unusual semiconductor that strongly absorbs sunlight while reducing the rate of electrical charge loss by approximately 75% compared with conventional materials with simi..."
+        },
+        {
+          "title": "This popular fermented food could help flush nanoplastics from your body",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261202040834.htm",
+          "content": "A beneficial bacterium isolated from kimchi may offer an unexpected way to help the body eliminate nanoplastics. The bacterium demonstrated a remarkable ability to capture tiny plastic particles, even under conditions resembling the human intestine. Mice given the probiotic excreted more than twice as many nanoplastics as untreated mice.",
+          "source": "Science Daily",
+          "publishedAt": "Thu, 03 Dec 2026 05:34:09 EST",
+          "summary": "A beneficial bacterium isolated from kimchi may offer an unexpected way to help the body eliminate nanoplastics. The bacterium demonstrated a remarkable ability to capture tiny plastic particles, even..."
+        },
+        {
+          "title": "Two intact royal tombs discovered in Guatemalan jungle",
+          "url": "https://arstechnica.com/science/2026/12/two-intact-royal-tombs-discovered-in-guatemalan-jungle/",
+          "content": "The find could help resolve a longstanding debate about a crucial period in Maya history.",
+          "source": "Ars Technica",
+          "publishedAt": "Thu, 03 Dec 2026 20:35:00 +0000",
+          "summary": "The find could help resolve a longstanding debate about a crucial period in Maya history...."
+        },
+        {
+          "title": "How new materials can beat copper for internal chip wiring",
+          "url": "https://arstechnica.com/science/2026/12/building-nanowires-that-conduct-better-as-they-get-thinner/",
+          "content": "Wiring connections between transistors is a major bottleneck on chip performance.",
+          "source": "Ars Technica",
+          "publishedAt": "Wed, 02 Dec 2026 17:05:18 +0000",
+          "summary": "Wiring connections between transistors is a major bottleneck on chip performance...."
+        }
+      ],
+      "generatedAt": "2026-12-04T02:25:28.666Z"
+    },
+    {
+      "category": "builder",
+      "label": "Builder & Product",
+      "color": "#c084fc",
+      "items": [
+        {
+          "title": "Certificate Transparency Search: All CT Logs, Free JSON API",
+          "url": "https://ctlogs.dev/",
+          "content": "Article URL: https://ctlogs.dev/\nComments URL: https://news.ycombinator.com/item?id=50754944\nPoints: 8\n# Comments: 0",
+          "source": "Hacker News",
+          "publishedAt": "Fri, 04 Dec 2026 01:05:36 +0000",
+          "summary": "Article URL: https://ctlogs.dev/\nComments URL: https://news.ycombinator.com/item?id=50754944\nPoints: 8\n# Comments: 0..."
+        },
+        {
+          "title": "I quit big tech to build with AI",
+          "url": "https://drawsolve.com/blog/building-with-ai",
+          "content": "Article URL: https://drawsolve.com/blog/building-with-ai\nComments URL: https://news.ycombinator.com/item?id=50754860\nPoints: 61\n# Comments: 44",
+          "source": "Hacker News",
+          "publishedAt": "Fri, 04 Dec 2026 00:55:48 +0000",
+          "summary": "Article URL: https://drawsolve.com/blog/building-with-ai\nComments URL: https://news.ycombinator.com/item?id=50754860\nPoints: 61\n# Comments: 44..."
+        }
+      ],
+      "generatedAt": "2026-12-04T02:25:29.250Z"
+    }
+  ]
+}
