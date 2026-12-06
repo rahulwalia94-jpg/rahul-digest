@@ -1,0 +1,222 @@
+{
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T09:19:32.459Z",
+  "categories": [
+    {
+      "category": "credit_risk",
+      "label": "Credit Risk & Regulatory",
+      "color": "#e8c547",
+      "items": [
+        {
+          "title": "Estimating second-round effects in the UK with the Bernanke-Blanchard model",
+          "url": "https://www.bankofengland.co.uk/macro-technical-paper/2026/estimating-second-round-effects-in-the-uk-with-the-bernanke-blanchard-model",
+          "content": "Part of the Macro Technical Paper series designed to document models, analysis and conceptual frameworks for monetary policy preparation – they are written by Bank staff to encourage feedback and foster continued model development.",
+          "source": "Bank of England",
+          "publishedAt": "Fri, 04 Dec 2026 14:01:00 Z",
+          "summary": "Part of the Macro Technical Paper series designed to document models, analysis and conceptual frameworks for monetary policy preparation – they are written by Bank staff to encourage feedback and fost..."
+        },
+        {
+          "title": "Dire straits: maritime oil supply shocks and inflation",
+          "url": "https://www.bankofengland.co.uk/working-paper/2026/dire-straits-maritime-oil-supply-shocks-and-inflation",
+          "content": "Staff working papers set out research in progress by our staff, with the aim of encouraging comments and debate.",
+          "source": "Bank of England",
+          "publishedAt": "Fri, 04 Dec 2026 14:00:00 Z",
+          "summary": "Staff working papers set out research in progress by our staff, with the aim of encouraging comments and debate...."
+        }
+      ],
+      "generatedAt": "2026-12-06T09:19:29.279Z"
+    },
+    {
+      "category": "ai_research",
+      "label": "AI & ML Research",
+      "color": "#5e8aff",
+      "items": [
+        {
+          "title": "Ash: a leading Physical AI model built for the edge",
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+          "content": "",
+          "source": "Hugging Face",
+          "publishedAt": "Fri, 04 Dec 2026 15:30:06 GMT",
+          "summary": "..."
+        },
+        {
+          "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+          "url": "https://huggingface.co/blog/qwen4",
+          "content": "",
+          "source": "Hugging Face",
+          "publishedAt": "Fri, 04 Dec 2026 00:00:00 GMT",
+          "summary": "..."
+        },
+        {
+          "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
+          "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
+          "content": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s…",
+          "source": "MIT Tech Review",
+          "publishedAt": "Fri, 04 Dec 2026 13:10:00 +0000",
+          "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbit..."
+        },
+        {
+          "title": "Here’s how AI is hijacking the drug industry from the inside",
+          "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+          "content": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in history’s largest stock offering, seems to be making a similar statement to the drug industry. Its CEO, Dario…",
+          "source": "MIT Tech Review",
+          "publishedAt": "Fri, 04 Dec 2026 10:00:00 +0000",
+          "summary": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab ..."
+        }
+      ],
+      "generatedAt": "2026-12-06T09:19:29.916Z"
+    },
+    {
+      "category": "macro",
+      "label": "Macro & Markets",
+      "color": "#3dd6c8",
+      "items": [
+        {
+          "title": "Could Buffett have thrived in a post-American world?",
+          "url": "https://www.ft.com/content/b14e945f-e862-4751-a485-6bd7e7355a81?syn-25a6b1a6=1",
+          "content": "The death of the Sage of Omaha echoes the death of a kind of US-centric capitalism",
+          "source": "FT Markets",
+          "publishedAt": "Sun, 06 Dec 2026 05:01:47 GMT",
+          "summary": "The death of the Sage of Omaha echoes the death of a kind of US-centric capitalism..."
+        },
+        {
+          "title": "Wall Street prepares to pull an all-nighter on stock trading",
+          "url": "https://www.ft.com/content/bc842478-fa8b-45c4-b277-7ae26898cf2f?syn-25a6b1a6=1",
+          "content": "NYSE and Nasdaq extend their opening hours to cater to global investors",
+          "source": "FT Markets",
+          "publishedAt": "Sun, 06 Dec 2026 05:00:15 GMT",
+          "summary": "NYSE and Nasdaq extend their opening hours to cater to global investors..."
+        },
+        {
+          "title": "\n        Is AI to blame for the graduate recession?\n      ",
+          "url": "https://www.economist.com/finance-and-economics/2026/12/03/is-ai-to-blame-for-the-graduate-recession",
+          "content": "Trouble may have started with Zoom, not ChatGPT",
+          "source": "The Economist",
+          "publishedAt": "Thu, 03 Dec 2026 12:15:43 +0000",
+          "summary": "Trouble may have started with Zoom, not ChatGPT..."
+        },
+        {
+          "title": "\n        Is OPEC about to implode?\n      ",
+          "url": "https://www.economist.com/finance-and-economics/2026/12/03/is-opec-about-to-implode",
+          "content": "Months after the Emirati exit, Iraq is questioning the value of the cartel",
+          "source": "The Economist",
+          "publishedAt": "Thu, 03 Dec 2026 10:23:19 +0000",
+          "summary": "Months after the Emirati exit, Iraq is questioning the value of the cartel..."
+        },
+        {
+          "title": "Eight killed after militants take hostages at Barrick mine in Pakistan",
+          "url": "https://seekingalpha.com/news/4679776-eight-killed-after-militants-take-hostages-at-barrick-mine-in-pakistan?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "content": "",
+          "source": "Seeking Alpha",
+          "publishedAt": "Sat, 05 Dec 2026 20:44:47 -0500",
+          "summary": "..."
+        },
+        {
+          "title": "Key deals this week: HSY, TRGP, SSNLF and more",
+          "url": "https://seekingalpha.com/news/4679773-key-deals-this-week-hsy-trgp-ssnlf-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "content": "",
+          "source": "Seeking Alpha",
+          "publishedAt": "Sat, 05 Dec 2026 15:15:42 -0500",
+          "summary": "..."
+        },
+        {
+          "title": "SpiceJet's Q4 loss widens to Rs 705 crore; fundraise to put airline on ‘stable footing’, says MD Ajay Singh ",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/earnings/spicejet-posts-rs-1843-crore-net-loss-in-fy26-revenue-falls-12-yoy/articleshow/136495774.cms",
+          "content": "In the March quarter of FY26, SpiceJet faced a standalone net loss of Rs 705 crore, a stark rise from losses of Rs 269 crore last quarter and Rs 325 crore from the same period last year. The airline attributes this downturn to soaring aviation fuel prices and geopolitical unrest. To counteract these challenges, it plans to secure Rs 5,500 crore while halting all scheduled flights until December 10, 2026.",
+          "source": "ET Markets",
+          "publishedAt": "Sun, 06 Dec 2026 13:21:41 +0530",
+          "summary": "In the March quarter of FY26, SpiceJet faced a standalone net loss of Rs 705 crore, a stark rise from losses of Rs 269 crore last quarter and Rs 325 crore from the same period last year. The airline a..."
+        },
+        {
+          "title": "2026 in crypto: What changed, what held up, and the road ahead for India ",
+          "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/2026-in-crypto-what-changed-what-held-up-and-the-road-ahead-for-india/articleshow/136495657.cms",
+          "content": "India's crypto debate must move beyond taxation and risk management to focus on building domestic digital asset businesses. Clear regulations, rationalised taxes and supervised blockchain experiments could help Indian founders retain more ownership, revenue and intellectual property.",
+          "source": "ET Markets",
+          "publishedAt": "Sun, 06 Dec 2026 13:13:04 +0530",
+          "summary": "India's crypto debate must move beyond taxation and risk management to focus on building domestic digital asset businesses. Clear regulations, rationalised taxes and supervised blockchain experiments ..."
+        }
+      ],
+      "generatedAt": "2026-12-06T09:19:31.101Z"
+    },
+    {
+      "category": "breakthroughs",
+      "label": "Science Breakthroughs",
+      "color": "#ff6b6b",
+      "items": [
+        {
+          "title": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
+          "url": "https://www.nature.com/articles/d41586-026-03994-0",
+          "content": "",
+          "source": "Nature",
+          "publishedAt": "2026-12-05T00:00:00.000Z",
+          "summary": "..."
+        },
+        {
+          "title": "Author Correction: Delayed electron–hole recombination in a pseudo-direct semiconductor",
+          "url": "https://www.nature.com/articles/s41586-026-11503-6",
+          "content": "",
+          "source": "Nature",
+          "publishedAt": "2026-12-04T00:00:00.000Z",
+          "summary": "..."
+        },
+        {
+          "title": "Popular joint pain supplement glucosamine linked to faster Alzheimer’s progression",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm",
+          "content": "Researchers have uncovered a troubling link between glucosamine, a popular joint health supplement, and a 25% higher likelihood of progressing from mild cognitive impairment to dementia. The findings point to a hidden metabolic dysfunction that may contribute to Alzheimer’s progression and could offer a new target for treatment.",
+          "source": "Science Daily",
+          "publishedAt": "Fri, 04 Dec 2026 13:28:02 EST",
+          "summary": "Researchers have uncovered a troubling link between glucosamine, a popular joint health supplement, and a 25% higher likelihood of progressing from mild cognitive impairment to dementia. The findings ..."
+        },
+        {
+          "title": "Eagles hunting human-sized baboons could rewrite the story of our evolution",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261202080908.htm",
+          "content": "Researchers have discovered that eagles prey on adult baboons large enough to rival some of our early human ancestors, overturning long-held assumptions about primate predators. The findings suggest that deadly threats from above may have helped shape the evolution of human cooperation and communication.",
+          "source": "Science Daily",
+          "publishedAt": "Thu, 03 Dec 2026 14:37:21 EST",
+          "summary": "Researchers have discovered that eagles prey on adult baboons large enough to rival some of our early human ancestors, overturning long-held assumptions about primate predators. The findings suggest t..."
+        },
+        {
+          "title": "Robot dogs and drones win DARPA's disaster triage challenge",
+          "url": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/",
+          "content": "How a university team mixed people and tech to decide who needs treatment fast.",
+          "source": "Ars Technica",
+          "publishedAt": "Fri, 04 Dec 2026 17:37:42 +0000",
+          "summary": "How a university team mixed people and tech to decide who needs treatment fast...."
+        },
+        {
+          "title": "Research roundup: 6 cool science stories we almost missed",
+          "url": "https://arstechnica.com/science/2026/12/research-roundup-6-cool-science-stories-we-almost-missed-8/",
+          "content": "Plus: a bull and a donkey find forbidden love, Iron Age king was really a queen, and more.",
+          "source": "Ars Technica",
+          "publishedAt": "Fri, 04 Dec 2026 17:10:18 +0000",
+          "summary": "Plus: a bull and a donkey find forbidden love, Iron Age king was really a queen, and more...."
+        }
+      ],
+      "generatedAt": "2026-12-06T09:19:31.884Z"
+    },
+    {
+      "category": "builder",
+      "label": "Builder & Product",
+      "color": "#c084fc",
+      "items": [
+        {
+          "title": "Intel confirms unfixable Hyper-Threading flaw in several CPUs",
+          "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+          "content": "Article URL: https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m\nComments URL: https://news.ycombinator.com/item?id=50781892\nPoints: 10\n# Comments: 2",
+          "source": "Hacker News",
+          "publishedAt": "Sun, 06 Dec 2026 07:53:47 +0000",
+          "summary": "Article URL: https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m\nComments URL: https://news.ycombinator.c..."
+        },
+        {
+          "title": "Minisign 2 Is Here",
+          "url": "https://00f.net/2026/12/04/minisign2/",
+          "content": "Article URL: https://00f.net/2026/12/04/minisign2/\nComments URL: https://news.ycombinator.com/item?id=50781605\nPoints: 38\n# Comments: 5",
+          "source": "Hacker News",
+          "publishedAt": "Sun, 06 Dec 2026 06:49:14 +0000",
+          "summary": "Article URL: https://00f.net/2026/12/04/minisign2/\nComments URL: https://news.ycombinator.com/item?id=50781605\nPoints: 38\n# Comments: 5..."
+        }
+      ],
+      "generatedAt": "2026-12-06T09:19:32.459Z"
+    }
+  ]
+}
