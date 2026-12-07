@@ -1,0 +1,238 @@
+{
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-07T10:22:34.025Z",
+  "categories": [
+    {
+      "category": "credit_risk",
+      "label": "Credit Risk & Regulatory",
+      "color": "#e8c547",
+      "items": [
+        {
+          "title": "A pathway to the UK’s future settlement regime",
+          "url": "https://www.bankofengland.co.uk/payments/payments-innovation/innovation-in-wholesale-markets/a-pathway-to-the-uks-future-settlement-regime",
+          "content": "A timeline from the DSS to a future permanent, technology-neutral settlement regime.",
+          "source": "Bank of England",
+          "publishedAt": "Mon, 07 Dec 2026 08:30:00 Z",
+          "summary": "A timeline from the DSS to a future permanent, technology-neutral settlement regime...."
+        },
+        {
+          "title": "Estimating second-round effects in the UK with the Bernanke-Blanchard model",
+          "url": "https://www.bankofengland.co.uk/macro-technical-paper/2026/estimating-second-round-effects-in-the-uk-with-the-bernanke-blanchard-model",
+          "content": "Part of the Macro Technical Paper series designed to document models, analysis and conceptual frameworks for monetary policy preparation – they are written by Bank staff to encourage feedback and foster continued model development.",
+          "source": "Bank of England",
+          "publishedAt": "Fri, 04 Dec 2026 14:01:00 Z",
+          "summary": "Part of the Macro Technical Paper series designed to document models, analysis and conceptual frameworks for monetary policy preparation – they are written by Bank staff to encourage feedback and fost..."
+        }
+      ],
+      "generatedAt": "2026-12-07T10:22:30.476Z"
+    },
+    {
+      "category": "ai_research",
+      "label": "AI & ML Research",
+      "color": "#5e8aff",
+      "items": [
+        {
+          "title": "Ash: a leading Physical AI model built for the edge",
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+          "content": "",
+          "source": "Hugging Face",
+          "publishedAt": "Fri, 04 Dec 2026 15:30:06 GMT",
+          "summary": "..."
+        },
+        {
+          "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+          "url": "https://huggingface.co/blog/qwen4",
+          "content": "",
+          "source": "Hugging Face",
+          "publishedAt": "Fri, 04 Dec 2026 00:00:00 GMT",
+          "summary": "..."
+        },
+        {
+          "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+          "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+          "content": "",
+          "source": "DeepMind",
+          "publishedAt": "Tue, 01 Dec 2026 17:01:46 +0000",
+          "summary": "..."
+        },
+        {
+          "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+          "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+          "content": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+          "source": "DeepMind",
+          "publishedAt": "Tue, 01 Dec 2026 16:58:29 +0000",
+          "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts...."
+        },
+        {
+          "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
+          "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
+          "content": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s…",
+          "source": "MIT Tech Review",
+          "publishedAt": "Fri, 04 Dec 2026 13:10:00 +0000",
+          "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbit..."
+        },
+        {
+          "title": "Here’s how AI is hijacking the drug industry from the inside",
+          "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+          "content": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in history’s largest stock offering, seems to be making a similar statement to the drug industry. Its CEO, Dario…",
+          "source": "MIT Tech Review",
+          "publishedAt": "Fri, 04 Dec 2026 10:00:00 +0000",
+          "summary": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab ..."
+        }
+      ],
+      "generatedAt": "2026-12-07T10:22:31.296Z"
+    },
+    {
+      "category": "macro",
+      "label": "Macro & Markets",
+      "color": "#3dd6c8",
+      "items": [
+        {
+          "title": "Wall Street begins 23-hour trading",
+          "url": "https://www.ft.com/content/091cb611-555f-4ff0-b295-cfec7b645651?syn-25a6b1a6=1",
+          "content": "Start of US stock exchange activity moves up to Asia morning",
+          "source": "FT Markets",
+          "publishedAt": "Mon, 07 Dec 2026 08:45:43 GMT",
+          "summary": "Start of US stock exchange activity moves up to Asia morning..."
+        },
+        {
+          "title": "US insurer Brighthouse walks away from $4.1bn sale",
+          "url": "https://www.ft.com/content/ae66c6ae-be07-4620-ad56-aa1618091e99?syn-25a6b1a6=1",
+          "content": "Private credit firm Aquarian failed to provide binding financial commitment as regulators scrutinise insurance takeover boom",
+          "source": "FT Markets",
+          "publishedAt": "Mon, 07 Dec 2026 08:33:11 GMT",
+          "summary": "Private credit firm Aquarian failed to provide binding financial commitment as regulators scrutinise insurance takeover boom..."
+        },
+        {
+          "title": "\n        The stock market has become impossible to value\n      ",
+          "url": "https://www.economist.com/finance-and-economics/2026/12/06/the-stock-market-has-become-impossible-to-value",
+          "content": "Soaring earnings are confounding the usual gauges",
+          "source": "The Economist",
+          "publishedAt": "Sun, 06 Dec 2026 18:19:02 +0000",
+          "summary": "Soaring earnings are confounding the usual gauges..."
+        },
+        {
+          "title": "\n        Is AI to blame for the graduate recession?\n      ",
+          "url": "https://www.economist.com/finance-and-economics/2026/12/03/is-ai-to-blame-for-the-graduate-recession",
+          "content": "Trouble may have started with Zoom, not ChatGPT",
+          "source": "The Economist",
+          "publishedAt": "Thu, 03 Dec 2026 12:15:43 +0000",
+          "summary": "Trouble may have started with Zoom, not ChatGPT..."
+        },
+        {
+          "title": "Cathie Wood's Ark Invest weekly recap: Coinbase and Circle bought; Illumina, BYD Co., and Kaspi.kz liquidated",
+          "url": "https://seekingalpha.com/news/4679827-cathie-woods-ark-invest-weekly-recap-coinbase-and-circle-bought-illumina-byd-co-and-kaspikz-liquidated?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "content": "",
+          "source": "Seeking Alpha",
+          "publishedAt": "Mon, 07 Dec 2026 05:11:01 -0500",
+          "summary": "..."
+        },
+        {
+          "title": "Euro Area GDP grows 1.3% year-on-year in Q3",
+          "url": "https://seekingalpha.com/news/4679877-eurozone-gdp-grows-04-in-third-quarter?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "content": "",
+          "source": "Seeking Alpha",
+          "publishedAt": "Mon, 07 Dec 2026 05:02:10 -0500",
+          "summary": "..."
+        },
+        {
+          "title": "ONGC, Coal India among top 10 dividend-yield stocks. Do you own any? ",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/ongc-coal-india-among-top-10-dividend-yield-stocks-do-you-own-any/slideshow/136521276.cms",
+          "content": "​ONGC, Coal India and eight other fundamentally strong companies feature among the top dividend-yield stocks, based on prices as of December 4, 2026.",
+          "source": "ET Markets",
+          "publishedAt": "Mon, 07 Dec 2026 14:00:26 +0530",
+          "summary": "​ONGC, Coal India and eight other fundamentally strong companies feature among the top dividend-yield stocks, based on prices as of December 4, 2026...."
+        },
+        {
+          "title": "India bonds steady as traders await Fed decision ",
+          "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-steady-as-traders-await-fed-decision/articleshow/136518768.cms",
+          "content": "Indian government bonds maintained stability as traders anticipated the Federal Reserve's policy decisions. Weaker economic indicators decreased expectations for significant rate shifts, influencing US yields. A substantial bond supply of approximately 320 billion rupees is expected in the domestic market. The Reserve Bank of India raised its repo rate significantly in response to inflation concerns. Traders are divided on future interest rates, indicating uncertainty in the financial outlook.",
+          "source": "ET Markets",
+          "publishedAt": "Mon, 07 Dec 2026 12:58:49 +0530",
+          "summary": "Indian government bonds maintained stability as traders anticipated the Federal Reserve's policy decisions. Weaker economic indicators decreased expectations for significant rate shifts, influencing U..."
+        }
+      ],
+      "generatedAt": "2026-12-07T10:22:32.508Z"
+    },
+    {
+      "category": "breakthroughs",
+      "label": "Science Breakthroughs",
+      "color": "#ff6b6b",
+      "items": [
+        {
+          "title": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
+          "url": "https://www.nature.com/articles/d41586-026-03994-0",
+          "content": "",
+          "source": "Nature",
+          "publishedAt": "2026-12-05T00:00:00.000Z",
+          "summary": "..."
+        },
+        {
+          "title": "Author Correction: Delayed electron–hole recombination in a pseudo-direct semiconductor",
+          "url": "https://www.nature.com/articles/s41586-026-11503-6",
+          "content": "",
+          "source": "Nature",
+          "publishedAt": "2026-12-04T00:00:00.000Z",
+          "summary": "..."
+        },
+        {
+          "title": "Diabetes study reveals the hidden cost of keeping blood sugar too steady",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261203012936.htm",
+          "content": "People with diabetes may enjoy a better quality of life when they allow for some natural blood sugar fluctuations while maintaining healthy glucose levels. Researchers suggest that the pressure to achieve perfectly stable blood sugar could create unnecessary stress and limit everyday enjoyment.",
+          "source": "Science Daily",
+          "publishedAt": "Mon, 07 Dec 2026 03:48:28 EST",
+          "summary": "People with diabetes may enjoy a better quality of life when they allow for some natural blood sugar fluctuations while maintaining healthy glucose levels. Researchers suggest that the pressure to ach..."
+        },
+        {
+          "title": "A hidden and potentially curable cause of high blood pressure may affect millions",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261203012630.htm",
+          "content": "Scientists have uncovered hidden nighttime hormone surges that could explain why a common and potentially curable cause of high blood pressure often goes undiagnosed. An innovative wearable device could help doctors detect these abnormalities earlier, potentially preventing heart attacks, strokes, and other serious health problems.",
+          "source": "Science Daily",
+          "publishedAt": "Sat, 05 Dec 2026 18:50:41 EST",
+          "summary": "Scientists have uncovered hidden nighttime hormone surges that could explain why a common and potentially curable cause of high blood pressure often goes undiagnosed. An innovative wearable device cou..."
+        },
+        {
+          "title": "Robot dogs and drones win DARPA's disaster triage challenge",
+          "url": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/",
+          "content": "How a university team mixed people and tech to decide who needs treatment fast.",
+          "source": "Ars Technica",
+          "publishedAt": "Fri, 04 Dec 2026 17:37:42 +0000",
+          "summary": "How a university team mixed people and tech to decide who needs treatment fast...."
+        },
+        {
+          "title": "Research roundup: 6 cool science stories we almost missed",
+          "url": "https://arstechnica.com/science/2026/12/research-roundup-6-cool-science-stories-we-almost-missed-8/",
+          "content": "Plus: a bull and a donkey find forbidden love, Iron Age king was really a queen, and more.",
+          "source": "Ars Technica",
+          "publishedAt": "Fri, 04 Dec 2026 17:10:18 +0000",
+          "summary": "Plus: a bull and a donkey find forbidden love, Iron Age king was really a queen, and more...."
+        }
+      ],
+      "generatedAt": "2026-12-07T10:22:33.389Z"
+    },
+    {
+      "category": "builder",
+      "label": "Builder & Product",
+      "color": "#c084fc",
+      "items": [
+        {
+          "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+          "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+          "content": "Article URL: https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html\nComments URL: https://news.ycombinator.com/item?id=50792109\nPoints: 7\n# Comments: 1",
+          "source": "Hacker News",
+          "publishedAt": "Mon, 07 Dec 2026 07:08:03 +0000",
+          "summary": "Article URL: https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html\nComments URL: https://news.ycombinator.com/item?id=50792109\nPoin..."
+        },
+        {
+          "title": "Quantifying the Mathocalypse",
+          "url": "https://defensesindepth.bio/quantifying-the-mathocalypse/",
+          "content": "Article URL: https://defensesindepth.bio/quantifying-the-mathocalypse/\nComments URL: https://news.ycombinator.com/item?id=50791555\nPoints: 16\n# Comments: 3",
+          "source": "Hacker News",
+          "publishedAt": "Mon, 07 Dec 2026 05:41:56 +0000",
+          "summary": "Article URL: https://defensesindepth.bio/quantifying-the-mathocalypse/\nComments URL: https://news.ycombinator.com/item?id=50791555\nPoints: 16\n# Comments: 3..."
+        }
+      ],
+      "generatedAt": "2026-12-07T10:22:34.025Z"
+    }
+  ]
+}
