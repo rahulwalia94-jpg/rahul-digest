@@ -1,0 +1,222 @@
+{
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T12:13:56.863Z",
+  "categories": [
+    {
+      "category": "credit_risk",
+      "label": "Credit Risk & Regulatory",
+      "color": "#e8c547",
+      "items": [
+        {
+          "title": "A pathway to the UK’s future settlement regime",
+          "url": "https://www.bankofengland.co.uk/payments/payments-innovation/innovation-in-wholesale-markets/a-pathway-to-the-uks-future-settlement-regime",
+          "content": "A timeline from the DSS to a future permanent, technology-neutral settlement regime.",
+          "source": "Bank of England",
+          "publishedAt": "Mon, 07 Dec 2026 08:30:00 Z",
+          "summary": "A timeline from the DSS to a future permanent, technology-neutral settlement regime...."
+        },
+        {
+          "title": "Estimating second-round effects in the UK with the Bernanke-Blanchard model",
+          "url": "https://www.bankofengland.co.uk/macro-technical-paper/2026/estimating-second-round-effects-in-the-uk-with-the-bernanke-blanchard-model",
+          "content": "Part of the Macro Technical Paper series designed to document models, analysis and conceptual frameworks for monetary policy preparation – they are written by Bank staff to encourage feedback and foster continued model development.",
+          "source": "Bank of England",
+          "publishedAt": "Fri, 04 Dec 2026 14:01:00 Z",
+          "summary": "Part of the Macro Technical Paper series designed to document models, analysis and conceptual frameworks for monetary policy preparation – they are written by Bank staff to encourage feedback and fost..."
+        }
+      ],
+      "generatedAt": "2026-12-08T12:13:52.748Z"
+    },
+    {
+      "category": "ai_research",
+      "label": "AI & ML Research",
+      "color": "#5e8aff",
+      "items": [
+        {
+          "title": "Post-quantum SSH on the Hub",
+          "url": "https://huggingface.co/blog/ssh-post-quantum",
+          "content": "",
+          "source": "Hugging Face",
+          "publishedAt": "Tue, 08 Dec 2026 00:00:00 GMT",
+          "summary": "..."
+        },
+        {
+          "title": "Harness Adapters for All, Now!",
+          "url": "https://huggingface.co/blog/harness-adapters-for-all",
+          "content": "",
+          "source": "Hugging Face",
+          "publishedAt": "Mon, 07 Dec 2026 00:00:00 GMT",
+          "summary": "..."
+        },
+        {
+          "title": "Why nostalgia and retro tech went mainstream this year",
+          "url": "https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/",
+          "content": "Kari Lawler isn’t your typical twentysomething. Talk of the latest smartphone is not her vibe. But mention the Commodore Amiga A500, a computer released in 1987, and her eyes light up. Lawler, a YouTuber, has amassed 100,000 followers by tinkering with old technology, from Game Boys to early-1980s speech synthesizers.  As befits a streamer whose…",
+          "source": "MIT Tech Review",
+          "publishedAt": "Tue, 08 Dec 2026 09:40:15 +0000",
+          "summary": "Kari Lawler isn’t your typical twentysomething. Talk of the latest smartphone is not her vibe. But mention the Commodore Amiga A500, a computer released in 1987, and her eyes light up. Lawler, a YouTu..."
+        },
+        {
+          "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+          "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+          "content": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s working properly. But last week, it seemed to be all anyone…",
+          "source": "MIT Tech Review",
+          "publishedAt": "Mon, 07 Dec 2026 18:28:21 +0000",
+          "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information ..."
+        }
+      ],
+      "generatedAt": "2026-12-08T12:13:53.473Z"
+    },
+    {
+      "category": "macro",
+      "label": "Macro & Markets",
+      "color": "#3dd6c8",
+      "items": [
+        {
+          "title": "US tech stocks set to edge higher after Nvidia sparks sell-off",
+          "url": "https://www.ft.com/content/50dc4c18-37f0-4edd-8f92-aa1c8bceb2be?syn-25a6b1a6=1",
+          "content": "Futures point to a modest rebound on Wall Street following latest bout of volatility for AI trade",
+          "source": "FT Markets",
+          "publishedAt": "Tue, 08 Dec 2026 11:12:27 GMT",
+          "summary": "Futures point to a modest rebound on Wall Street following latest bout of volatility for AI trade..."
+        },
+        {
+          "title": "Alphaville LLC releases its 2027 Outlook",
+          "url": "https://www.ft.com/content/f27f4db9-2e28-4cd5-ac78-ee364b0d7e69",
+          "content": "Years for no fears",
+          "source": "FT Markets",
+          "publishedAt": "Tue, 08 Dec 2026 10:24:24 GMT",
+          "summary": "Years for no fears..."
+        },
+        {
+          "title": "\n        Stock markets are tuning out Trump on tariffs\n      ",
+          "url": "https://www.economist.com/finance-and-economics/2026/12/07/stock-markets-are-tuning-out-trump-on-tariffs",
+          "content": "But oil traders still watch the White House",
+          "source": "The Economist",
+          "publishedAt": "Mon, 07 Dec 2026 21:49:59 +0000",
+          "summary": "But oil traders still watch the White House..."
+        },
+        {
+          "title": "\n        The stock market has become impossible to value\n      ",
+          "url": "https://www.economist.com/finance-and-economics/2026/12/06/the-stock-market-has-become-impossible-to-value",
+          "content": "Soaring earnings are confounding the usual gauges",
+          "source": "The Economist",
+          "publishedAt": "Sun, 06 Dec 2026 18:19:02 +0000",
+          "summary": "Soaring earnings are confounding the usual gauges..."
+        },
+        {
+          "title": "SailPoint Non-GAAP EPS of $0.08 in-line, revenue of $328.5M in-line",
+          "url": "https://seekingalpha.com/news/4680276-sailpoint-non-gaap-eps-of-0_08-in-line-revenue-of-328_5m-in-line?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "content": "",
+          "source": "Seeking Alpha",
+          "publishedAt": "Tue, 08 Dec 2026 07:08:15 -0500",
+          "summary": "..."
+        },
+        {
+          "title": "Zentek plans $7M flow-through financing to advance Albany drilling",
+          "url": "https://seekingalpha.com/news/4680267-zentek-plans-7m-flow-through-financing-to-advance-albany-drilling?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "content": "",
+          "source": "Seeking Alpha",
+          "publishedAt": "Tue, 08 Dec 2026 07:08:14 -0500",
+          "summary": "..."
+        },
+        {
+          "title": "GQG Partners likely offloads Adani Power shares worth $1.35 billion: Report ",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/gqg-partners-likely-offloads-adani-power-shares-worth-1-35-billion-report/articleshow/136557400.cms",
+          "content": "In a significant market maneuver, GQG Partners Inc. offloaded close to 694 million shares of Adani Power for $1.35 billion, triggering a 5.5% decline in the stock’s value. This decline follows a remarkable surge of over threefold since GQG's entry in August 2023. Notably, twelve analysts still advocate for purchasing the stock, envisioning a rebound boosted by the anticipated rise in electricity tariffs, which could enhance Adani Power's profitability.",
+          "source": "ET Markets",
+          "publishedAt": "Tue, 08 Dec 2026 16:16:35 +0530",
+          "summary": "In a significant market maneuver, GQG Partners Inc. offloaded close to 694 million shares of Adani Power for $1.35 billion, triggering a 5.5% decline in the stock’s value. This decline follows a remar..."
+        },
+        {
+          "title": "Fed set for another 25-bps rate hike? Inflation worries, Trump pressure and what lies ahead ",
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/fed-set-for-another-25-bps-rate-hike-inflation-worries-trump-pressure-and-what-lies-ahead/slideshow/136557894.cms",
+          "content": "US Fed is likely to hike interest rates by 25 basis points on Wednesday, taking its benchmark rate to around 4.1%.",
+          "source": "ET Markets",
+          "publishedAt": "Tue, 08 Dec 2026 16:11:07 +0530",
+          "summary": "US Fed is likely to hike interest rates by 25 basis points on Wednesday, taking its benchmark rate to around 4.1%...."
+        }
+      ],
+      "generatedAt": "2026-12-08T12:13:54.955Z"
+    },
+    {
+      "category": "breakthroughs",
+      "label": "Science Breakthroughs",
+      "color": "#ff6b6b",
+      "items": [
+        {
+          "title": "Research careers should extend beyond university walls",
+          "url": "https://www.nature.com/articles/d41586-026-04008-9",
+          "content": "",
+          "source": "Nature",
+          "publishedAt": "2026-12-08T00:00:00.000Z",
+          "summary": "..."
+        },
+        {
+          "title": "We should plan for the possibility of AI suffering",
+          "url": "https://www.nature.com/articles/d41586-026-04006-x",
+          "content": "",
+          "source": "Nature",
+          "publishedAt": "2026-12-08T00:00:00.000Z",
+          "summary": "..."
+        },
+        {
+          "title": "Diabetes study reveals the hidden cost of keeping blood sugar too steady",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261203012936.htm",
+          "content": "People with diabetes may enjoy a better quality of life when they allow for some natural blood sugar fluctuations while maintaining healthy glucose levels. Researchers suggest that the pressure to achieve perfectly stable blood sugar could create unnecessary stress and limit everyday enjoyment.",
+          "source": "Science Daily",
+          "publishedAt": "Mon, 07 Dec 2026 03:48:28 EST",
+          "summary": "People with diabetes may enjoy a better quality of life when they allow for some natural blood sugar fluctuations while maintaining healthy glucose levels. Researchers suggest that the pressure to ach..."
+        },
+        {
+          "title": "A hidden and potentially curable cause of high blood pressure may affect millions",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261203012630.htm",
+          "content": "Scientists have uncovered hidden nighttime hormone surges that could explain why a common and potentially curable cause of high blood pressure often goes undiagnosed. An innovative wearable device could help doctors detect these abnormalities earlier, potentially preventing heart attacks, strokes, and other serious health problems.",
+          "source": "Science Daily",
+          "publishedAt": "Sat, 05 Dec 2026 18:50:41 EST",
+          "summary": "Scientists have uncovered hidden nighttime hormone surges that could explain why a common and potentially curable cause of high blood pressure often goes undiagnosed. An innovative wearable device cou..."
+        },
+        {
+          "title": "NASA's Roman telescope opens its eyes to an infinitude of galactic wonders",
+          "url": "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/",
+          "content": "\"I think you'll just be left in a state of wonder at what is out there.\"",
+          "source": "Ars Technica",
+          "publishedAt": "Tue, 08 Dec 2026 02:25:21 +0000",
+          "summary": "\"I think you'll just be left in a state of wonder at what is out there.\"..."
+        },
+        {
+          "title": "Robot dogs and drones win DARPA's disaster triage challenge",
+          "url": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/",
+          "content": "How a university team mixed people and tech to decide who needs treatment fast.",
+          "source": "Ars Technica",
+          "publishedAt": "Fri, 04 Dec 2026 17:37:42 +0000",
+          "summary": "How a university team mixed people and tech to decide who needs treatment fast...."
+        }
+      ],
+      "generatedAt": "2026-12-08T12:13:55.924Z"
+    },
+    {
+      "category": "builder",
+      "label": "Builder & Product",
+      "color": "#c084fc",
+      "items": [
+        {
+          "title": "Ten years ago I asked HN for help",
+          "url": "https://news.ycombinator.com/item?id=50805617",
+          "content": "2016: https://news.ycombinator.com/item?id=13134183\n2018: https://news.ycombinator.com/item?id=17745688\n10 years ago today, I posted on here because I didn't know what else to do. I graduated with a software engineering degree 3 months earlier and was back living with my parents. At first I mostly\napplied to jobs in fields where I wanted to work, and within a couple of months I was applying to anything that would take me. I had a few offers early on, maintenance jobs in Java and PHP paying around 30k€ a year, barely enough to pay rent and eat. I turned them down and was starting to regret it as the as the rejections piled up.\nI asked HN what to do, and most people said roughly the same thing: take any job, and see a doctor. I took the first part seriously. It took +250 applications, but in 2018 I came back to say things had gotten better: a job, my own tiny place, I'd lost weight and was exercising.\nGetting a job and putting my life back on track helped a lot, but it didn't cure the depression. Last year I finally followed the 2nd advice and sought medical help. I was diagnosed with ADHD and mild depression, and I'm being treated for both. I should have done it sooner. I read so much about ADHD overdiagnosis that I convinced myself getting assessed would just be looking for an excuse.\nIt's easy to be nice to someone whose story has already worked out. In 2016 mine hadn't, and people still took the time to write thoughtful replies, some with practical advice and some just offering to listen. A few offered to talk privately, and I took some of them up on it. I think about those conversations more than I expected to.\nToday I'm a staff engineer, and a lot of my time goes into hiring and mentoring junior developers. The junior hiring problem was already there in 2016. Someone in my 2018 thread pointed out that a lot of companies didn't have the bandwidth to train new grads and would rather hire someone with four years of experience. AI has given companies another reason to avoid hiring juniors, but the reluctance itself isn't new.\nI don't buy that junior developers are no longer needed. The juniors I work with get things done with AI tools faster than I ever could at that stage. They can also go the wrong way faster, and catching that is increasingly what mentoring looks like: helping people use the tools without outsourcing the learning that makes them good engineers. If you're hiring and have the room, AI is a reason to get more juniors, not an excuse to stop.\nI ended my 2018 post with \"be kind when you can\", and I still stand by that. I know this is survivorship bias talking, and not everyone's story turns out like mine. I don't have a formula. I just know that talking to people made a difference for me.\nIf you're somewhere tonight feeling stuck and worried about what comes next, reach out to someone. It doesn't have to be a big speech or even a coherent explanation of how you feel. I did it ten years ago, and people answered. Some of them stayed with me for 10 years.\nComments URL: https://news.ycombinator.com/item?id=50805617\nPoints: 456\n# Comments: 64",
+          "source": "Hacker News",
+          "publishedAt": "Tue, 08 Dec 2026 08:17:34 +0000",
+          "summary": "2016: https://news.ycombinator.com/item?id=13134183\n2018: https://news.ycombinator.com/item?id=17745688\n10 years ago today, I posted on here because I didn't know what else to do. I graduated with a s..."
+        },
+        {
+          "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
+          "url": "https://carol-lyh.github.io/Jeveration/",
+          "content": "Article URL: https://carol-lyh.github.io/Jeveration/\nComments URL: https://news.ycombinator.com/item?id=50805459\nPoints: 62\n# Comments: 10",
+          "source": "Hacker News",
+          "publishedAt": "Tue, 08 Dec 2026 07:54:20 +0000",
+          "summary": "Article URL: https://carol-lyh.github.io/Jeveration/\nComments URL: https://news.ycombinator.com/item?id=50805459\nPoints: 62\n# Comments: 10..."
+        }
+      ],
+      "generatedAt": "2026-12-08T12:13:56.863Z"
+    }
+  ]
+}
