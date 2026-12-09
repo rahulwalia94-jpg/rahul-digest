@@ -1,0 +1,222 @@
+{
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T13:23:53.562Z",
+  "categories": [
+    {
+      "category": "credit_risk",
+      "label": "Credit Risk & Regulatory",
+      "color": "#e8c547",
+      "items": [
+        {
+          "title": "A pathway to the UK’s future settlement regime",
+          "url": "https://www.bankofengland.co.uk/payments/payments-innovation/innovation-in-wholesale-markets/a-pathway-to-the-uks-future-settlement-regime",
+          "content": "A timeline from the DSS to a future permanent, technology-neutral settlement regime.",
+          "source": "Bank of England",
+          "publishedAt": "Mon, 07 Dec 2026 08:30:00 Z",
+          "summary": "A timeline from the DSS to a future permanent, technology-neutral settlement regime...."
+        },
+        {
+          "title": "Estimating second-round effects in the UK with the Bernanke-Blanchard model",
+          "url": "https://www.bankofengland.co.uk/macro-technical-paper/2026/estimating-second-round-effects-in-the-uk-with-the-bernanke-blanchard-model",
+          "content": "Part of the Macro Technical Paper series designed to document models, analysis and conceptual frameworks for monetary policy preparation – they are written by Bank staff to encourage feedback and foster continued model development.",
+          "source": "Bank of England",
+          "publishedAt": "Fri, 04 Dec 2026 14:01:00 Z",
+          "summary": "Part of the Macro Technical Paper series designed to document models, analysis and conceptual frameworks for monetary policy preparation – they are written by Bank staff to encourage feedback and fost..."
+        }
+      ],
+      "generatedAt": "2026-12-09T13:23:49.830Z"
+    },
+    {
+      "category": "ai_research",
+      "label": "AI & ML Research",
+      "color": "#5e8aff",
+      "items": [
+        {
+          "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+          "url": "https://huggingface.co/blog/allenai/specter3",
+          "content": "",
+          "source": "Hugging Face",
+          "publishedAt": "Tue, 08 Dec 2026 20:06:21 GMT",
+          "summary": "..."
+        },
+        {
+          "title": "Post-quantum SSH on the Hub",
+          "url": "https://huggingface.co/blog/ssh-post-quantum",
+          "content": "",
+          "source": "Hugging Face",
+          "publishedAt": "Tue, 08 Dec 2026 00:00:00 GMT",
+          "summary": "..."
+        },
+        {
+          "title": "The Download: AI maps the world, and reverse game theory",
+          "url": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/",
+          "content": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The creator of Pokémon Go has built an AI model that mirrors the real world Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into…",
+          "source": "MIT Tech Review",
+          "publishedAt": "Wed, 09 Dec 2026 13:10:00 +0000",
+          "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The creator of Pokémon Go has built an AI model that mirrors t..."
+        },
+        {
+          "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+          "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+          "content": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world. Today’s frontier models…",
+          "source": "MIT Tech Review",
+          "publishedAt": "Tue, 08 Dec 2026 17:00:00 +0000",
+          "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, ..."
+        }
+      ],
+      "generatedAt": "2026-12-09T13:23:50.718Z"
+    },
+    {
+      "category": "macro",
+      "label": "Macro & Markets",
+      "color": "#3dd6c8",
+      "items": [
+        {
+          "title": "US tech stocks under pressure ahead of Fed decision",
+          "url": "https://www.ft.com/content/24157239-3d14-41c1-920e-e845786f4f5c?syn-25a6b1a6=1",
+          "content": "Nasdaq futures fall as investors await deadline for Nvidia’s delayed quarterly report",
+          "source": "FT Markets",
+          "publishedAt": "Wed, 09 Dec 2026 12:53:51 GMT",
+          "summary": "Nasdaq futures fall as investors await deadline for Nvidia’s delayed quarterly report..."
+        },
+        {
+          "title": "Melrose in talks over £8.8bn private equity takeover ",
+          "url": "https://www.ft.com/content/8ad731f6-69cb-4303-882f-8212c6bd884a?syn-25a6b1a6=1",
+          "content": "Shares in FTSE 100 aerospace company surge more than 20% after approach from Advent and Bain",
+          "source": "FT Markets",
+          "publishedAt": "Wed, 09 Dec 2026 12:45:53 GMT",
+          "summary": "Shares in FTSE 100 aerospace company surge more than 20% after approach from Advent and Bain..."
+        },
+        {
+          "title": "\n        Is bitcoin dead, for real this time?\n      ",
+          "url": "https://www.economist.com/finance-and-economics/2026/12/08/is-bitcoin-dead-for-real-this-time",
+          "content": "A cryptography breakthrough would be the final nail in the coffin",
+          "source": "The Economist",
+          "publishedAt": "Tue, 08 Dec 2026 19:02:14 +0000",
+          "summary": "A cryptography breakthrough would be the final nail in the coffin..."
+        },
+        {
+          "title": "\n        Stock markets are tuning out Trump on tariffs\n      ",
+          "url": "https://www.economist.com/finance-and-economics/2026/12/07/stock-markets-are-tuning-out-trump-on-tariffs",
+          "content": "But oil traders still watch the White House",
+          "source": "The Economist",
+          "publishedAt": "Mon, 07 Dec 2026 21:49:59 +0000",
+          "summary": "But oil traders still watch the White House..."
+        },
+        {
+          "title": "Petco shares slump as pet owners pull back on discretionary spending",
+          "url": "https://seekingalpha.com/news/4680714-petco-shares-slump-as-pet-owners-pull-back-on-discretionary-spending?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "content": "",
+          "source": "Seeking Alpha",
+          "publishedAt": "Wed, 09 Dec 2026 08:17:26 -0500",
+          "summary": "..."
+        },
+        {
+          "title": "Megaspeed says executive named in Nvidia chip case was never its employee",
+          "url": "https://seekingalpha.com/news/4680726-megaspeed-says-executive-named-in-nvidia-chip-case-was-never-its-employee?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "content": "",
+          "source": "Seeking Alpha",
+          "publishedAt": "Wed, 09 Dec 2026 08:16:20 -0500",
+          "summary": "..."
+        },
+        {
+          "title": "Eyeing overseas invtestment? These international mutual funds topped the 1-year performance charts ",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/eyeing-overseas-invtestment-these-international-mutual-funds-topped-the-1-year-performance-charts/slideshow/136594180.cms",
+          "content": "Six international mutual funds delivered one-year returns of 26% to nearly 38%, driven by exposure to US technology stocks, Taiwanese equities and global metal and energy companies.​",
+          "source": "ET Markets",
+          "publishedAt": "Wed, 09 Dec 2026 18:16:10 +0530",
+          "summary": "Six international mutual funds delivered one-year returns of 26% to nearly 38%, driven by exposure to US technology stocks, Taiwanese equities and global metal and energy companies.​..."
+        },
+        {
+          "title": "Bank of India among 10 stocks hitting 52-week highs; stock rallies up to 25% in a month ",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/bank-of-india-among-10-stocks-hitting-52-week-highs-stock-rallies-up-to-25-in-a-month/slideshow/136593019.cms",
+          "content": "Ten BSE 200 stocks, including Bank of India, Bosch and Eternal, hit fresh 52-week highs on Wednesday. Bank of India led monthly gains with a nearly 25% rally.",
+          "source": "ET Markets",
+          "publishedAt": "Wed, 09 Dec 2026 17:43:34 +0530",
+          "summary": "Ten BSE 200 stocks, including Bank of India, Bosch and Eternal, hit fresh 52-week highs on Wednesday. Bank of India led monthly gains with a nearly 25% rally...."
+        }
+      ],
+      "generatedAt": "2026-12-09T13:23:51.807Z"
+    },
+    {
+      "category": "breakthroughs",
+      "label": "Science Breakthroughs",
+      "color": "#ff6b6b",
+      "items": [
+        {
+          "title": "Breakthrough ‘metalens’ tech could transform medicine — and your phone",
+          "url": "https://www.nature.com/articles/d41586-026-03962-8",
+          "content": "",
+          "source": "Nature",
+          "publishedAt": "2026-12-09T00:00:00.000Z",
+          "summary": "..."
+        },
+        {
+          "title": "AI’s water use is colossal — scientists are now revealing just how big",
+          "url": "https://www.nature.com/articles/d41586-026-04017-8",
+          "content": "",
+          "source": "Nature",
+          "publishedAt": "2026-12-09T00:00:00.000Z",
+          "summary": "..."
+        },
+        {
+          "title": "Breakthrough drug reverses signs of skin aging and dramatically speeds healing",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261209014531.htm",
+          "content": "Researchers have discovered a promising way to restore the healing power of aging skin by clearing away old, damaged cells that accumulate over time. When applied directly to the skin of older mice, a drug called ABT-263 significantly accelerated wound healing by removing these dysfunctional cells and activating the skin’s natural repair mechanisms. By day 24, 80% of treated mice had fully healed wounds, compared with just 56% of untreated mice.",
+          "source": "Science Daily",
+          "publishedAt": "Wed, 09 Dec 2026 04:46:59 EST",
+          "summary": "Researchers have discovered a promising way to restore the healing power of aging skin by clearing away old, damaged cells that accumulate over time. When applied directly to the skin of older mice, a..."
+        },
+        {
+          "title": "A tiny chip creates new colors of light and cracks a longstanding physics problem",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261208005203.htm",
+          "content": "Researchers have created a tiny chip that reliably transforms a single color of laser light into three entirely new colors. An ingenious arrangement of microscopic rings overcomes a longstanding engineering challenge without requiring active tuning or extra heating. The technology could unlock more powerful and reliable light-based devices for quantum computing, precision measurements, and optical computing.",
+          "source": "Science Daily",
+          "publishedAt": "Wed, 09 Dec 2026 07:04:16 EST",
+          "summary": "Researchers have created a tiny chip that reliably transforms a single color of laser light into three entirely new colors. An ingenious arrangement of microscopic rings overcomes a longstanding engin..."
+        },
+        {
+          "title": "US government loosens block on wind power approvals",
+          "url": "https://arstechnica.com/science/2026/12/us-government-loosens-block-on-wind-power-approvals/",
+          "content": "The recent infrastructure law may be driving the approvals.",
+          "source": "Ars Technica",
+          "publishedAt": "Tue, 08 Dec 2026 20:14:43 +0000",
+          "summary": "The recent infrastructure law may be driving the approvals...."
+        },
+        {
+          "title": "Toba supervolcano has fuel for eruptions, but not as big as its past ones",
+          "url": "https://arstechnica.com/science/2026/12/toba-supervolcano-has-fuel-for-eruptions-but-not-as-big-as-its-past-ones/",
+          "content": "Map of a supervolcano's plumbing spots fresh magma remains of past eruptions.",
+          "source": "Ars Technica",
+          "publishedAt": "Tue, 08 Dec 2026 16:52:35 +0000",
+          "summary": "Map of a supervolcano's plumbing spots fresh magma remains of past eruptions...."
+        }
+      ],
+      "generatedAt": "2026-12-09T13:23:52.665Z"
+    },
+    {
+      "category": "builder",
+      "label": "Builder & Product",
+      "color": "#c084fc",
+      "items": [
+        {
+          "title": "We Are All Playable Characters",
+          "url": "https://asteriskmag.com/issues/16/we-are-all-playable-characters",
+          "content": "Article URL: https://asteriskmag.com/issues/16/we-are-all-playable-characters\nComments URL: https://news.ycombinator.com/item?id=50820041\nPoints: 31\n# Comments: 24",
+          "source": "Hacker News",
+          "publishedAt": "Wed, 09 Dec 2026 08:25:08 +0000",
+          "summary": "Article URL: https://asteriskmag.com/issues/16/we-are-all-playable-characters\nComments URL: https://news.ycombinator.com/item?id=50820041\nPoints: 31\n# Comments: 24..."
+        },
+        {
+          "title": "The Intel 8087 chip: logarithm algorithms",
+          "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
+          "content": "Article URL: http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html\nComments URL: https://news.ycombinator.com/item?id=50819142\nPoints: 90\n# Comments: 20",
+          "source": "Hacker News",
+          "publishedAt": "Wed, 09 Dec 2026 06:28:47 +0000",
+          "summary": "Article URL: http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html\nComments URL: https://news.ycombinator.com/item?id=50819142\nPoints: 90\n# Comments: 20..."
+        }
+      ],
+      "generatedAt": "2026-12-09T13:23:53.562Z"
+    }
+  ]
+}
