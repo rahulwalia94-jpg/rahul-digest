@@ -1,0 +1,238 @@
+{
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T15:51:15.322Z",
+  "categories": [
+    {
+      "category": "credit_risk",
+      "label": "Credit Risk & Regulatory",
+      "color": "#e8c547",
+      "items": [
+        {
+          "title": "Bank of England Weekly Report 9 December 2026",
+          "url": "https://www.bankofengland.co.uk/weekly-report/2026/9-december-2026",
+          "content": "Our weekly report contains the latest data on our assets and liabilities. We publish it every Thursday.",
+          "source": "Bank of England",
+          "publishedAt": "Thu, 10 Dec 2026 15:00:00 Z",
+          "summary": "Our weekly report contains the latest data on our assets and liabilities. We publish it every Thursday...."
+        },
+        {
+          "title": "The Bank of England’s wholesale cash distribution market oversight regime - Annual Report 2026",
+          "url": "https://www.bankofengland.co.uk/banknotes/wholesale-cash-supervision/the-boes-wholesale-cash-distribution-market-oversight-regime-annual-report-2026",
+          "content": "This annual report sets out how the Bank has exercised its responsibilities in respect of supervising the wholesale cash distribution market.",
+          "source": "Bank of England",
+          "publishedAt": "Thu, 10 Dec 2026 14:00:00 Z",
+          "summary": "This annual report sets out how the Bank has exercised its responsibilities in respect of supervising the wholesale cash distribution market...."
+        }
+      ],
+      "generatedAt": "2026-12-10T15:51:12.047Z"
+    },
+    {
+      "category": "ai_research",
+      "label": "AI & ML Research",
+      "color": "#5e8aff",
+      "items": [
+        {
+          "title": "Training the next Olmo with Google Cloud TPUs",
+          "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+          "content": "",
+          "source": "Hugging Face",
+          "publishedAt": "Thu, 10 Dec 2026 15:05:52 GMT",
+          "summary": "..."
+        },
+        {
+          "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+          "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+          "content": "",
+          "source": "Hugging Face",
+          "publishedAt": "Thu, 10 Dec 2026 09:18:08 GMT",
+          "summary": "..."
+        },
+        {
+          "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+          "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+          "content": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+          "source": "DeepMind",
+          "publishedAt": "Thu, 10 Dec 2026 13:59:25 +0000",
+          "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species...."
+        },
+        {
+          "title": "Nano Banana 3 brings precise creative control to your images",
+          "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+          "content": "",
+          "source": "DeepMind",
+          "publishedAt": "Tue, 08 Dec 2026 14:20:38 +0000",
+          "summary": "..."
+        },
+        {
+          "title": "The Download: An AI doomsday forecast and the end of gas stations",
+          "url": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
+          "content": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. A landmark report forecast AI doom by 2030. We checked if it’s on track In April 2025, the AI Futures Project released “AI 2027,” an influential report that attempted to predict,…",
+          "source": "MIT Tech Review",
+          "publishedAt": "Thu, 10 Dec 2026 13:10:00 +0000",
+          "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. A landmark report forecast AI doom by 2030. We checked if it’s..."
+        },
+        {
+          "title": "The EV transition is coming. What happens to gas stations?",
+          "url": "https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/",
+          "content": "Imagine a future where most drivers have switched to EVs and there are just a handful of gas-powered stragglers driving around your city. Those holdouts will still need to fuel up, but they certainly won’t need all the gas stations we have in operation today. As researchers found in a new study, we’ll probably be…",
+          "source": "MIT Tech Review",
+          "publishedAt": "Thu, 10 Dec 2026 11:00:00 +0000",
+          "summary": "Imagine a future where most drivers have switched to EVs and there are just a handful of gas-powered stragglers driving around your city. Those holdouts will still need to fuel up, but they certainly ..."
+        }
+      ],
+      "generatedAt": "2026-12-10T15:51:12.875Z"
+    },
+    {
+      "category": "macro",
+      "label": "Macro & Markets",
+      "color": "#3dd6c8",
+      "items": [
+        {
+          "title": "Stocks slide and dollar surges after Fed signals further rate rises",
+          "url": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1",
+          "content": "Wall Street indices fall after central bank lifts borrowing costs and data confirms stubbornly high US inflation",
+          "source": "FT Markets",
+          "publishedAt": "Thu, 10 Dec 2026 15:25:37 GMT",
+          "summary": "Wall Street indices fall after central bank lifts borrowing costs and data confirms stubbornly high US inflation..."
+        },
+        {
+          "title": "Wall Street banks given $60bn capital boost by final Basel rules",
+          "url": "https://www.ft.com/content/8753b193-18ff-4c83-be89-663ce3b8017c?syn-25a6b1a6=1",
+          "content": "Move marks major victory for lenders, which have lobbied regulators to loosen requirements",
+          "source": "FT Markets",
+          "publishedAt": "Thu, 10 Dec 2026 15:24:23 GMT",
+          "summary": "Move marks major victory for lenders, which have lobbied regulators to loosen requirements..."
+        },
+        {
+          "title": "\n        War or no war, Abu Dhabi wants to be the capital of capital\n      ",
+          "url": "https://www.economist.com/finance-and-economics/2026/12/10/war-or-no-war-abu-dhabi-wants-to-be-the-capital-of-capital",
+          "content": "Its annual financial shindig was a show of ambition",
+          "source": "The Economist",
+          "publishedAt": "Thu, 10 Dec 2026 10:10:45 +0000",
+          "summary": "Its annual financial shindig was a show of ambition..."
+        },
+        {
+          "title": "\n        A research-fraud scandal rattles economics\n      ",
+          "url": "https://www.economist.com/finance-and-economics/2026/12/10/a-research-fraud-scandal-rattles-economics",
+          "content": "It suggests economists are too often blinded by their love of natural experiments",
+          "source": "The Economist",
+          "publishedAt": "Thu, 10 Dec 2026 10:10:30 +0000",
+          "summary": "It suggests economists are too often blinded by their love of natural experiments..."
+        },
+        {
+          "title": "Compass, Rocket Cos. score Outperform ratings in new coverage at William Blair",
+          "url": "https://seekingalpha.com/news/4681213-compass-rocket-cos-score-outperform-ratings-in-new-coverage-at-william-blair?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "content": "",
+          "source": "Seeking Alpha",
+          "publishedAt": "Thu, 10 Dec 2026 10:45:18 -0500",
+          "summary": "..."
+        },
+        {
+          "title": "Stewards Inc. drops 11%, adding to losses after stellar performance",
+          "url": "https://seekingalpha.com/news/4681239-stewards-inc-drops-11-adding-to-losses-after-stelar-performance?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "content": "",
+          "source": "Seeking Alpha",
+          "publishedAt": "Thu, 10 Dec 2026 10:42:50 -0500",
+          "summary": "..."
+        },
+        {
+          "title": "Sebi proposes new ESG rating framework; seeks to lower entry barriers ",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-proposes-new-esg-rating-framework-seeks-to-lower-entry-barriers/articleshow/136629114.cms",
+          "content": "In its consultation paper, the Securities and Exchange Board of India (Sebi) proposed replacing the existing two-category classification of ESG rating providers with a single-category framework and introducing standalone regulations for the sector.",
+          "source": "ET Markets",
+          "publishedAt": "Thu, 10 Dec 2026 20:56:02 +0530",
+          "summary": "In its consultation paper, the Securities and Exchange Board of India (Sebi) proposed replacing the existing two-category classification of ESG rating providers with a single-category framework and in..."
+        },
+        {
+          "title": "Rs 300 lakh crore wealth and a PSU comeback: Motilal Oswal Wealth Creation study sees market shifting again ",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/rs-300-lakh-crore-wealth-and-a-psu-comeback-motilal-oswal-wealth-creation-study-sees-market-shifting-again/articleshow/136625723.cms",
+          "content": "India's top 100 wealth creators added Rs 122 lakh crore between 2021 and 2026, with PSUs contributing nearly a third. Motilal Oswal sees banks, FMCG and IT stocks emerging as potential wealth creators amid market leadership shifts and mean reversion.",
+          "source": "ET Markets",
+          "publishedAt": "Thu, 10 Dec 2026 19:04:35 +0530",
+          "summary": "India's top 100 wealth creators added Rs 122 lakh crore between 2021 and 2026, with PSUs contributing nearly a third. Motilal Oswal sees banks, FMCG and IT stocks emerging as potential wealth creators..."
+        }
+      ],
+      "generatedAt": "2026-12-10T15:51:14.103Z"
+    },
+    {
+      "category": "breakthroughs",
+      "label": "Science Breakthroughs",
+      "color": "#ff6b6b",
+      "items": [
+        {
+          "title": "The maggot makes the Malbec",
+          "url": "https://www.nature.com/articles/d41586-026-03991-3",
+          "content": "",
+          "source": "Nature",
+          "publishedAt": "2026-12-10T00:00:00.000Z",
+          "summary": "..."
+        },
+        {
+          "title": "How to spot a sham scientific society — and protect your reputation",
+          "url": "https://www.nature.com/articles/d41586-026-03758-w",
+          "content": "",
+          "source": "Nature",
+          "publishedAt": "2026-12-10T00:00:00.000Z",
+          "summary": "..."
+        },
+        {
+          "title": "Modern cars emit less pollution, but their exhaust holds a toxic surprise",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261209235651.htm",
+          "content": "Researchers have uncovered a hidden trade-off in cleaner vehicle technology: as overall emissions decline, potentially harmful chemicals can account for a growing share of exhaust. Surprisingly, one tested hybrid produced substantially more of certain toxic pollutants and higher estimated health risks than a comparable conventional car under specific driving conditions.",
+          "source": "Science Daily",
+          "publishedAt": "Thu, 10 Dec 2026 08:30:51 EST",
+          "summary": "Researchers have uncovered a hidden trade-off in cleaner vehicle technology: as overall emissions decline, potentially harmful chemicals can account for a growing share of exhaust. Surprisingly, one t..."
+        },
+        {
+          "title": "NASA’s Jupiter-bound Europa Clipper spacecraft reveals a hidden side of Earth",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261209235641.htm",
+          "content": "NASA’s Europa Clipper captured spectacular infrared and crescent views of Earth during a flyby that accelerated its journey to Jupiter. The encounter provided a valuable test of the spacecraft’s ability to investigate Europa’s icy shell and search for conditions that could support extraterrestrial life.",
+          "source": "Science Daily",
+          "publishedAt": "Thu, 10 Dec 2026 07:01:33 EST",
+          "summary": "NASA’s Europa Clipper captured spectacular infrared and crescent views of Earth during a flyby that accelerated its journey to Jupiter. The encounter provided a valuable test of the spacecraft’s abili..."
+        },
+        {
+          "title": "The US needs rare earth minerals. This startup has a cleaner way to get them.",
+          "url": "https://arstechnica.com/science/2026/12/the-us-needs-rare-earth-minerals-this-startup-has-a-cleaner-way-to-get-them/",
+          "content": "Alta says it's ready to scale up e-waste process for rare earths used in magnets for consumer gadgets, weapons.",
+          "source": "Ars Technica",
+          "publishedAt": "Thu, 10 Dec 2026 15:15:14 +0000",
+          "summary": "Alta says it's ready to scale up e-waste process for rare earths used in magnets for consumer gadgets, weapons...."
+        },
+        {
+          "title": "NASA's Mars Odyssey orbiter runs out of fuel after 25 years",
+          "url": "https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/",
+          "content": "\"There is a time for many words, and there is also a time for sleep.\"",
+          "source": "Ars Technica",
+          "publishedAt": "Wed, 09 Dec 2026 23:04:03 +0000",
+          "summary": "\"There is a time for many words, and there is also a time for sleep.\"..."
+        }
+      ],
+      "generatedAt": "2026-12-10T15:51:14.927Z"
+    },
+    {
+      "category": "builder",
+      "label": "Builder & Product",
+      "color": "#c084fc",
+      "items": [
+        {
+          "title": "Google Translate Engineer Resigns in Protest of AI Recursive Self Improvement",
+          "url": "https://whyileftgoogle.ai/",
+          "content": "Article URL: https://whyileftgoogle.ai/\nComments URL: https://news.ycombinator.com/item?id=50839045\nPoints: 49\n# Comments: 53",
+          "source": "Hacker News",
+          "publishedAt": "Thu, 10 Dec 2026 14:57:43 +0000",
+          "summary": "Article URL: https://whyileftgoogle.ai/\nComments URL: https://news.ycombinator.com/item?id=50839045\nPoints: 49\n# Comments: 53..."
+        },
+        {
+          "title": "FBI hack hit more than 100k people, including judges, White House staff",
+          "url": "https://www.reuters.com/legal/government/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-2026-12-10/",
+          "content": "Article URL: https://www.reuters.com/legal/government/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-2026-12-10/\nComments URL: https://news.ycombinator.com/item?id=50838714\nPoints: 38\n# Comments: 5",
+          "source": "Hacker News",
+          "publishedAt": "Thu, 10 Dec 2026 14:31:13 +0000",
+          "summary": "Article URL: https://www.reuters.com/legal/government/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-2026-12-10/\nComments URL: https://news.ycombinator.com/item?id=5083..."
+        }
+      ],
+      "generatedAt": "2026-12-10T15:51:15.322Z"
+    }
+  ]
+}
