@@ -1,0 +1,222 @@
+{
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T16:58:34.613Z",
+  "categories": [
+    {
+      "category": "credit_risk",
+      "label": "Credit Risk & Regulatory",
+      "color": "#e8c547",
+      "items": [
+        {
+          "title": "Global determinacy according to HANK",
+          "url": "https://www.bankofengland.co.uk/working-paper/2026/global-determinacy-according-to-hank",
+          "content": "Staff working papers set out research in progress by our staff, with the aim of encouraging comments and debate.",
+          "source": "Bank of England",
+          "publishedAt": "Fri, 11 Dec 2026 14:02:00 Z",
+          "summary": "Staff working papers set out research in progress by our staff, with the aim of encouraging comments and debate...."
+        },
+        {
+          "title": "Credit constraints on firms matter for the transmission of household credit shocks",
+          "url": "https://www.bankofengland.co.uk/working-paper/2026/credit-constraints-on-firms-matter-for-the-transmission-of-household-credit-shocks",
+          "content": "Staff working papers set out research in progress by our staff, with the aim of encouraging comments and debate.",
+          "source": "Bank of England",
+          "publishedAt": "Fri, 11 Dec 2026 14:01:00 Z",
+          "summary": "Staff working papers set out research in progress by our staff, with the aim of encouraging comments and debate...."
+        }
+      ],
+      "generatedAt": "2026-12-11T16:58:30.568Z"
+    },
+    {
+      "category": "ai_research",
+      "label": "AI & ML Research",
+      "color": "#5e8aff",
+      "items": [
+        {
+          "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+          "url": "https://huggingface.co/blog/training-swarms-part-2",
+          "content": "",
+          "source": "Hugging Face",
+          "publishedAt": "Fri, 11 Dec 2026 00:00:00 GMT",
+          "summary": "..."
+        },
+        {
+          "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+          "url": "https://huggingface.co/blog/hf-s3ream",
+          "content": "",
+          "source": "Hugging Face",
+          "publishedAt": "Fri, 11 Dec 2026 00:00:00 GMT",
+          "summary": "..."
+        },
+        {
+          "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
+          "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
+          "content": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI is infiltrating IVF. We don’t know if it’s actually helping. Artificial intelligence is rapidly infiltrating medicine—and it might even be able to help people have babies.  That’s the hope of…",
+          "source": "MIT Tech Review",
+          "publishedAt": "Fri, 11 Dec 2026 13:10:00 +0000",
+          "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI is infiltrating IVF. We don’t know if it’s actually helping..."
+        },
+        {
+          "title": "Four not-quite-breakthroughs that will shape 2027",
+          "url": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/",
+          "content": "Every year, our newsroom produces a list of 10 Breakthrough Technologies. It’s one of our favorite projects, and one we put a lot of thought into. We hope it helps our audience know which advances are really worth your attention. This is not that list. Rest assured, the 2027 edition of 10 Breakthrough Technologies will…",
+          "source": "MIT Tech Review",
+          "publishedAt": "Fri, 11 Dec 2026 10:00:00 +0000",
+          "summary": "Every year, our newsroom produces a list of 10 Breakthrough Technologies. It’s one of our favorite projects, and one we put a lot of thought into. We hope it helps our audience know which advances are..."
+        }
+      ],
+      "generatedAt": "2026-12-11T16:58:31.168Z"
+    },
+    {
+      "category": "macro",
+      "label": "Macro & Markets",
+      "color": "#3dd6c8",
+      "items": [
+        {
+          "title": "Dude, where’s my Santa rally?",
+          "url": "https://www.ft.com/content/37fd131b-aa5e-4ce3-923a-0e01fcc0209d?syn-25a6b1a6=1",
+          "content": "Despite AI worries, the real damage to markets now is coming from a more prosaic source — the Fed",
+          "source": "FT Markets",
+          "publishedAt": "Fri, 11 Dec 2026 15:52:09 GMT",
+          "summary": "Despite AI worries, the real damage to markets now is coming from a more prosaic source — the Fed..."
+        },
+        {
+          "title": "UK accounting regulator probes BDO’s audit of Man City",
+          "url": "https://www.ft.com/content/eec53678-c9f3-48f5-af67-23650be14273?syn-25a6b1a6=1",
+          "content": "Investigations launched into accounting firm and four individuals involved in football club’s funding arrangements",
+          "source": "FT Markets",
+          "publishedAt": "Fri, 11 Dec 2026 15:38:34 GMT",
+          "summary": "Investigations launched into accounting firm and four individuals involved in football club’s funding arrangements..."
+        },
+        {
+          "title": "\n        War or no war, Abu Dhabi wants to be the capital of capital\n      ",
+          "url": "https://www.economist.com/finance-and-economics/2026/12/10/war-or-no-war-abu-dhabi-wants-to-be-the-capital-of-capital",
+          "content": "Its annual financial shindig was a show of ambition",
+          "source": "The Economist",
+          "publishedAt": "Thu, 10 Dec 2026 10:10:45 +0000",
+          "summary": "Its annual financial shindig was a show of ambition..."
+        },
+        {
+          "title": "\n        A research-fraud scandal rattles economics\n      ",
+          "url": "https://www.economist.com/finance-and-economics/2026/12/10/a-research-fraud-scandal-rattles-economics",
+          "content": "It suggests economists are too often blinded by their love of natural experiments",
+          "source": "The Economist",
+          "publishedAt": "Thu, 10 Dec 2026 10:10:30 +0000",
+          "summary": "It suggests economists are too often blinded by their love of natural experiments..."
+        },
+        {
+          "title": "Capitol Hill now turns focus on Trump Administration over Nvidia - report",
+          "url": "https://seekingalpha.com/news/4681745-capitol-hill-now-turns-focus-on-trump-administration-over-nvidia---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "content": "",
+          "source": "Seeking Alpha",
+          "publishedAt": "Fri, 11 Dec 2026 11:55:32 -0500",
+          "summary": "..."
+        },
+        {
+          "title": "Sports shocker: Netflix may have the next two Men's World Cups behind a paywall",
+          "url": "https://seekingalpha.com/news/4681743-sports-shocker-netflix-may-have-the-next-two-mens-world-cups-behind-a-paywall?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "content": "",
+          "source": "Seeking Alpha",
+          "publishedAt": "Fri, 11 Dec 2026 11:51:56 -0500",
+          "summary": "..."
+        },
+        {
+          "title": "GQG Partners pares 1% stake in JSW Energy for Rs 713 crore ",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/gqg-partners-pares-1-stake-in-jsw-energy-for-rs-713-crore/articleshow/136659198.cms",
+          "content": "GQG Partners sold a 0.84% stake in JSW Energy for Rs 713 crore, halving its holding to 0.84%. The sale follows a Rs 10,153-crore stake reduction in Adani Power, signalling further portfolio trimming in Indian equities.",
+          "source": "ET Markets",
+          "publishedAt": "Fri, 11 Dec 2026 20:12:25 +0530",
+          "summary": "GQG Partners sold a 0.84% stake in JSW Energy for Rs 713 crore, halving its holding to 0.84%. The sale follows a Rs 10,153-crore stake reduction in Adani Power, signalling further portfolio trimming i..."
+        },
+        {
+          "title": "Agrum Foods plans to raise Rs 180-200 cr via IPO ",
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/agrum-foods-plans-to-raise-rs-180-200-cr-via-ipo/articleshow/136658677.cms",
+          "content": "Agrum Foods India Ltd, a Punjab-based agri-infrastructure and food processing company, plans to raise about Rs 180-200 crore through an IPO to fund its next phase of growth. It intends to file its DRHP in the coming months, with Share India Capital Services and Kunvarji Finstock appointed as lead managers",
+          "source": "ET Markets",
+          "publishedAt": "Fri, 11 Dec 2026 19:51:07 +0530",
+          "summary": "Agrum Foods India Ltd, a Punjab-based agri-infrastructure and food processing company, plans to raise about Rs 180-200 crore through an IPO to fund its next phase of growth. It intends to file its DRH..."
+        }
+      ],
+      "generatedAt": "2026-12-11T16:58:33.141Z"
+    },
+    {
+      "category": "breakthroughs",
+      "label": "Science Breakthroughs",
+      "color": "#ff6b6b",
+      "items": [
+        {
+          "title": "How humpback whales beat the heat in tropical waters",
+          "url": "https://www.nature.com/articles/d41586-026-03995-z",
+          "content": "",
+          "source": "Nature",
+          "publishedAt": "2026-12-11T00:00:00.000Z",
+          "summary": "..."
+        },
+        {
+          "title": "Briefing Chat: Live from the world’s biggest AI conference",
+          "url": "https://www.nature.com/articles/d41586-026-04071-2",
+          "content": "",
+          "source": "Nature",
+          "publishedAt": "2026-12-11T00:00:00.000Z",
+          "summary": "..."
+        },
+        {
+          "title": "Earth may owe its existence to giant magnetic storms on dying stars",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261210215145.htm",
+          "content": "Powerful magnetic storms and a gigantic eruption on the red giant Mira have revealed a previously overlooked mechanism for spreading the building blocks of stars, planets, and life throughout the galaxy. The discovery challenges decades of astronomical thinking and could rewrite part of the story of our own cosmic origins.",
+          "source": "Science Daily",
+          "publishedAt": "Fri, 11 Dec 2026 06:19:31 EST",
+          "summary": "Powerful magnetic storms and a gigantic eruption on the red giant Mira have revealed a previously overlooked mechanism for spreading the building blocks of stars, planets, and life throughout the gala..."
+        },
+        {
+          "title": "The year’s strongest meteor shower peaks this weekend with up to 50 shooting stars an hour",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261210215139.htm",
+          "content": "The Geminid meteor shower is set to light up the night sky on December 13–14, with up to 50 meteors per hour and little interference from the Moon. Unlike most meteor showers, the Geminids originate from a mysterious asteroid rather than a comet. Scientists suspect an ancient cosmic catastrophe may have created the debris that Earth encounters every December. Skywatchers need nothing more than dark skies, patience, and their own eyes.",
+          "source": "Science Daily",
+          "publishedAt": "Fri, 11 Dec 2026 00:25:45 EST",
+          "summary": "The Geminid meteor shower is set to light up the night sky on December 13–14, with up to 50 meteors per hour and little interference from the Moon. Unlike most meteor showers, the Geminids originate f..."
+        },
+        {
+          "title": "We may have spotted the first exomoons",
+          "url": "https://arstechnica.com/science/2026/12/we-may-have-spotted-the-first-exomoons/",
+          "content": "We're not sure if the planet they're orbiting orbits a star.",
+          "source": "Ars Technica",
+          "publishedAt": "Fri, 11 Dec 2026 16:08:58 +0000",
+          "summary": "We're not sure if the planet they're orbiting orbits a star...."
+        },
+        {
+          "title": "The US needs rare earth minerals. This startup has a cleaner way to get them.",
+          "url": "https://arstechnica.com/science/2026/12/the-us-needs-rare-earth-minerals-this-startup-has-a-cleaner-way-to-get-them/",
+          "content": "Alta says it's ready to scale up e-waste process for rare earths used in magnets for consumer gadgets, weapons.",
+          "source": "Ars Technica",
+          "publishedAt": "Thu, 10 Dec 2026 15:15:14 +0000",
+          "summary": "Alta says it's ready to scale up e-waste process for rare earths used in magnets for consumer gadgets, weapons...."
+        }
+      ],
+      "generatedAt": "2026-12-11T16:58:33.965Z"
+    },
+    {
+      "category": "builder",
+      "label": "Builder & Product",
+      "color": "#c084fc",
+      "items": [
+        {
+          "title": "Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
+          "url": "https://twitter.com/jcenters/status/2131159012800626885",
+          "content": "Article URL: https://twitter.com/jcenters/status/2131159012800626885\nComments URL: https://news.ycombinator.com/item?id=50855390\nPoints: 8\n# Comments: 2",
+          "source": "Hacker News",
+          "publishedAt": "Fri, 11 Dec 2026 16:36:22 +0000",
+          "summary": "Article URL: https://twitter.com/jcenters/status/2131159012800626885\nComments URL: https://news.ycombinator.com/item?id=50855390\nPoints: 8\n# Comments: 2..."
+        },
+        {
+          "title": "Gumtree Data Security Incident",
+          "url": "https://www.gumtree.com/info/safety/protecting-users/",
+          "content": "Article URL: https://www.gumtree.com/info/safety/protecting-users/\nComments URL: https://news.ycombinator.com/item?id=50855316\nPoints: 4\n# Comments: 1",
+          "source": "Hacker News",
+          "publishedAt": "Fri, 11 Dec 2026 16:31:13 +0000",
+          "summary": "Article URL: https://www.gumtree.com/info/safety/protecting-users/\nComments URL: https://news.ycombinator.com/item?id=50855316\nPoints: 4\n# Comments: 1..."
+        }
+      ],
+      "generatedAt": "2026-12-11T16:58:34.613Z"
+    }
+  ]
+}
