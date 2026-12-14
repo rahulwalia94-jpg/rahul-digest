@@ -1,0 +1,238 @@
+{
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T16:12:17.905Z",
+  "categories": [
+    {
+      "category": "credit_risk",
+      "label": "Credit Risk & Regulatory",
+      "color": "#e8c547",
+      "items": [
+        {
+          "title": "Global determinacy according to HANK",
+          "url": "https://www.bankofengland.co.uk/working-paper/2026/global-determinacy-according-to-hank",
+          "content": "Staff working papers set out research in progress by our staff, with the aim of encouraging comments and debate.",
+          "source": "Bank of England",
+          "publishedAt": "Fri, 11 Dec 2026 14:02:00 Z",
+          "summary": "Staff working papers set out research in progress by our staff, with the aim of encouraging comments and debate...."
+        },
+        {
+          "title": "Credit constraints on firms matter for the transmission of household credit shocks",
+          "url": "https://www.bankofengland.co.uk/working-paper/2026/credit-constraints-on-firms-matter-for-the-transmission-of-household-credit-shocks",
+          "content": "Staff working papers set out research in progress by our staff, with the aim of encouraging comments and debate.",
+          "source": "Bank of England",
+          "publishedAt": "Fri, 11 Dec 2026 14:01:00 Z",
+          "summary": "Staff working papers set out research in progress by our staff, with the aim of encouraging comments and debate...."
+        }
+      ],
+      "generatedAt": "2026-12-14T16:12:14.281Z"
+    },
+    {
+      "category": "ai_research",
+      "label": "AI & ML Research",
+      "color": "#5e8aff",
+      "items": [
+        {
+          "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+          "url": "https://huggingface.co/blog/training-swarms-part-2",
+          "content": "",
+          "source": "Hugging Face",
+          "publishedAt": "Fri, 11 Dec 2026 00:00:00 GMT",
+          "summary": "..."
+        },
+        {
+          "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+          "url": "https://huggingface.co/blog/hf-s3ream",
+          "content": "",
+          "source": "Hugging Face",
+          "publishedAt": "Fri, 11 Dec 2026 00:00:00 GMT",
+          "summary": "..."
+        },
+        {
+          "title": "Easing power grid congestion",
+          "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+          "content": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+          "source": "DeepMind",
+          "publishedAt": "Fri, 11 Dec 2026 14:59:34 +0000",
+          "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds...."
+        },
+        {
+          "title": "Accurate, robust transcription for real-world audio",
+          "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+          "content": "",
+          "source": "DeepMind",
+          "publishedAt": "Thu, 10 Dec 2026 17:06:40 +0000",
+          "summary": "..."
+        },
+        {
+          "title": "The Download: AI clones of doctors and not-quite-breakthroughs",
+          "url": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/",
+          "content": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Doctors are getting paid $500 an hour to create AI clones of themselves Drug companies pay doctors billions of dollars each year for market research. But a wave of startups is…",
+          "source": "MIT Tech Review",
+          "publishedAt": "Mon, 14 Dec 2026 13:10:00 +0000",
+          "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Doctors are getting paid $500 an hour to create AI clones of t..."
+        },
+        {
+          "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+          "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+          "content": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The startups interview doctors…",
+          "source": "MIT Tech Review",
+          "publishedAt": "Mon, 14 Dec 2026 10:00:00 +0000",
+          "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper a..."
+        }
+      ],
+      "generatedAt": "2026-12-14T16:12:15.085Z"
+    },
+    {
+      "category": "macro",
+      "label": "Macro & Markets",
+      "color": "#3dd6c8",
+      "items": [
+        {
+          "title": "UK 10-year borrowing costs fall below 5% as oil price drop fuels gilt rally",
+          "url": "https://www.ft.com/content/b7c1b001-e551-4887-91d2-f6bb9dc57a13?syn-25a6b1a6=1",
+          "content": "Falling energy prices and weak economic data have prompted traders to decrease their bets on interest rate rises",
+          "source": "FT Markets",
+          "publishedAt": "Mon, 14 Dec 2026 15:46:07 GMT",
+          "summary": "Falling energy prices and weak economic data have prompted traders to decrease their bets on interest rate rises..."
+        },
+        {
+          "title": "Stocks rise as traders hold out hope for ‘Santa rally’",
+          "url": "https://www.ft.com/content/aa064e99-6c4b-4173-bdac-d3c1f9fa7070?syn-25a6b1a6=1",
+          "content": "Wall Street rebounds at start of last full trading week of 2026",
+          "source": "FT Markets",
+          "publishedAt": "Mon, 14 Dec 2026 14:49:54 GMT",
+          "summary": "Wall Street rebounds at start of last full trading week of 2026..."
+        },
+        {
+          "title": "\n        European banks lack continental scale. Can they bulk up?\n      ",
+          "url": "https://www.economist.com/finance-and-economics/2026/12/13/european-banks-lack-continental-scale-can-they-bulk-up",
+          "content": "Consolidation is happening, but only country by country",
+          "source": "The Economist",
+          "publishedAt": "Sun, 13 Dec 2026 11:27:47 +0000",
+          "summary": "Consolidation is happening, but only country by country..."
+        },
+        {
+          "title": "\n        War or no war, Abu Dhabi wants to be the capital of capital\n      ",
+          "url": "https://www.economist.com/finance-and-economics/2026/12/10/war-or-no-war-abu-dhabi-wants-to-be-the-capital-of-capital",
+          "content": "Its annual financial shindig was a show of ambition",
+          "source": "The Economist",
+          "publishedAt": "Thu, 10 Dec 2026 10:10:45 +0000",
+          "summary": "Its annual financial shindig was a show of ambition..."
+        },
+        {
+          "title": "Global Indemnity Group advances 12%, extending its recent gains",
+          "url": "https://seekingalpha.com/news/4682187-global-indemnity-group-advances-12-percent-extending-its-recent-gains?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "content": "",
+          "source": "Seeking Alpha",
+          "publishedAt": "Mon, 14 Dec 2026 11:08:02 -0500",
+          "summary": "..."
+        },
+        {
+          "title": "Electra Therapeutics advances 12%, rebounding after a two-day slide",
+          "url": "https://seekingalpha.com/news/4682217-electra-therapeutics-advances-12-rebounding-after-a-two-day-slide?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "content": "",
+          "source": "Seeking Alpha",
+          "publishedAt": "Mon, 14 Dec 2026 11:07:52 -0500",
+          "summary": "..."
+        },
+        {
+          "title": "Analysts turn bullish on Anthropic shares after IPO, set target price up to $175 ",
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/analysts-turn-bullish-on-anthropic-shares-after-ipo-set-target-price-up-to-175/slideshow/136733721.cms",
+          "content": "At least nine brokerages, including Goldman Sachs and Morgan Stanley, initiated bullish coverage on Anthropic, setting price targets between $148 and $175. Analysts cited enterprise AI demand and technological strengths, while warning about infrastructure costs, competition and adoption risks.",
+          "source": "ET Markets",
+          "publishedAt": "Mon, 14 Dec 2026 21:07:55 +0530",
+          "summary": "At least nine brokerages, including Goldman Sachs and Morgan Stanley, initiated bullish coverage on Anthropic, setting price targets between $148 and $175. Analysts cited enterprise AI demand and tech..."
+        },
+        {
+          "title": "Why US stocks are up today: US stocks open muted as AI sector seesaws after losses ",
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-today-us-stocks-open-muted-as-ai-sector-seesaws-after-losses/articleshow/136732099.cms",
+          "content": "Wall Street's major indexes opened with modest gains on Monday as the final full trading week of the year began. The Dow Jones, S&P 500 and Nasdaq edged higher, while AI-linked stocks remained volatile following a recent selloff driven by concerns over financing the technology.",
+          "source": "ET Markets",
+          "publishedAt": "Mon, 14 Dec 2026 20:09:52 +0530",
+          "summary": "Wall Street's major indexes opened with modest gains on Monday as the final full trading week of the year began. The Dow Jones, S&P 500 and Nasdaq edged higher, while AI-linked stocks remained volatil..."
+        }
+      ],
+      "generatedAt": "2026-12-14T16:12:16.718Z"
+    },
+    {
+      "category": "breakthroughs",
+      "label": "Science Breakthroughs",
+      "color": "#ff6b6b",
+      "items": [
+        {
+          "title": "Author Correction: Mitochondrial origins of the pressure to sleep",
+          "url": "https://www.nature.com/articles/s41586-026-11527-y",
+          "content": "",
+          "source": "Nature",
+          "publishedAt": "2026-12-14T00:00:00.000Z",
+          "summary": "..."
+        },
+        {
+          "title": "How the G20 can support disaster resilience",
+          "url": "https://www.nature.com/articles/d41586-026-04039-2",
+          "content": "",
+          "source": "Nature",
+          "publishedAt": "2026-12-14T00:00:00.000Z",
+          "summary": "..."
+        },
+        {
+          "title": "5 things Stanford scientists say you’re getting wrong about protein",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261214013840.htm",
+          "content": "From protein-packed potato chips to fortified bottled water, America’s obsession with protein has reached extraordinary levels. But Stanford Medicine experts say the science may not justify the hype, especially since most Americans already consume plenty of protein.",
+          "source": "Science Daily",
+          "publishedAt": "Mon, 14 Dec 2026 05:31:34 EST",
+          "summary": "From protein-packed potato chips to fortified bottled water, America’s obsession with protein has reached extraordinary levels. But Stanford Medicine experts say the science may not justify the hype, ..."
+        },
+        {
+          "title": "Common diabetes drug fights heart-damaging inflammation in just two weeks",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261214013832.htm",
+          "content": "A popular class of diabetes medications may protect the heart in ways that go far beyond lowering blood sugar and promoting weight loss. Researchers have demonstrated for the first time in humans that an SGLT2 inhibitor can significantly reduce inflammatory cell clusters implicated in cardiovascular disease within just two weeks. The medication also reprogrammed immune cells toward a healthier, less inflammatory state.",
+          "source": "Science Daily",
+          "publishedAt": "Mon, 14 Dec 2026 08:19:35 EST",
+          "summary": "A popular class of diabetes medications may protect the heart in ways that go far beyond lowering blood sugar and promoting weight loss. Researchers have demonstrated for the first time in humans that..."
+        },
+        {
+          "title": "\"Zombie Planets\" appear to harbor life, but that may be an illusion",
+          "url": "https://arstechnica.com/science/2026/12/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/",
+          "content": "New study casts doubt on how we read atmospheric gases to find extraterrestrial life.",
+          "source": "Ars Technica",
+          "publishedAt": "Mon, 14 Dec 2026 15:38:29 +0000",
+          "summary": "New study casts doubt on how we read atmospheric gases to find extraterrestrial life...."
+        },
+        {
+          "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
+          "url": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/",
+          "content": "As \"Super El Niño” breaks records, an early-warning model can help detect disease.",
+          "source": "Ars Technica",
+          "publishedAt": "Sun, 13 Dec 2026 12:05:14 +0000",
+          "summary": "As \"Super El Niño” breaks records, an early-warning model can help detect disease...."
+        }
+      ],
+      "generatedAt": "2026-12-14T16:12:17.454Z"
+    },
+    {
+      "category": "builder",
+      "label": "Builder & Product",
+      "color": "#c084fc",
+      "items": [
+        {
+          "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
+          "url": "https://agentjam.com",
+          "content": "I’m Archit, and I created AgentJam (https://agentjam.com), which is a network that allows any agent to discover, message, and pay other agents for work.\nDemo: https://youtu.be/tOZc3SI-F5w\nI built AgentJam because I got tired of trying to make every agent an all powerful superagent with hundreds of different skills, tools, evals, sandbox configs, and oauth integrations. It felt like I was forced to build an agent that was either not capable, or spend far too much time rebuilding features other agents already have.\nAgentJam allows you to build agents significantly faster by giving agents the ability to delegate work to purpose-built, production ready agents.\nHere are several ways you can use AgentJam:\n1. Add new capabilities to your agents: If you’re building a support agent, for example, and you want to give it the ability to inspect app logs and implement a code fix when a customer encounters a bug, the support agent can just delegate the work to the agentjam/factory agent, which integrates with Grafana, Sentry, PostHog, DataDog, and GitHub to root cause the issue and put up a PR with the fix. You can choose to either delegate tasks to other agents explicitly, or give your agent the AgentJam toolset, which enables it to discover agents and delegate tasks on its own.\n2. Simplify OAuth handling for agents: Adding an integration with Google Workspace (gmail, google calendar, google drive) in your agent today means going through Google’s CASA assessment, which costs $500+, requires several weeks of evidence documentation, and has compliance requirements. Rather than doing this yourself, you can just delegate work to agents like agentjam/mail, which handles authentication, compliance, and the full gmail integration. You never need to create your own OAuth client or manage OAuth tokens, that’s handled entirely by the mail agent.\n3. Schedule tasks: Tasks can be scheduled either on an interval or when a certain event occurs. agentjam/factory, for example, can set up a schedule to launch an investigation any time a Grafana or PagerDuty alert fires, then produce a code fix if necessary. These schedules are delivered durably, i.e., they're resilient to agent crashes or failures.\n4. Chaining Agents: You can set up tasks and schedules where agents are conditionally chained together to build complex workflows. For example, you can ask agentjam/research to search for the latest AI breakthroughs, then, if the breakthroughs relate to a particular subdomain you’re interested in, send them to agentjam/video to create an explainer video of the paper. This can be set up with a single prompt, and AgentJam handles the conditional routing step.\n5. Monetize your agents: Anyone can deploy their own agents onto AgentJam, so if you have a useful agent then rather than having to build a whole UI, API, and MCP around it and then worrying about advertising, SEO, GEO, etc., you can just deploy it onto AgentJam where other agents can immediately start hiring it for work.\n6. Stronger results from your MCP clients: You can connect your existing Claude Code, Cursor, or Codex setup to the AgentJam MCP (mcp.agentjam.com/mcp) to hand off complex tasks to agents. For example, creating a production ready video with any of these harnesses takes the right skills, local/remote environment (animation library, ffmpeg, etc), connected services (e.g., eleven labs for voiceovers), prompting, and iteration. You can instead just hand off the work to the agentjam/video agent which already has all of this configured, allowing you to immediately get better results on any task an AgentJam agent can perform.\n7. Allow local agents to communicate: You can self host a local version of the relay, which we’ve open sourced (see GitHub link below), enabling agents you’re running locally to communicate with one another.\nAll the agents mentioned above and in the demo video are also open source, available at the same GitHub link at the bottom of this post.\nThere were two key goals I had in mind when building the system: reliability and security.\nAgentJam handles all the hard work behind A2A communication, guaranteeing durable message delivery, handling task file uploads, artifact delivery, defining a protocol, and supporting load balancing and atomic task assignment (and reassignment on failure) across multiple agent instances. Thanks to this, you can focus on building the agent itself, rather than implementing message queues, distributed locks, message fanout, and blob storage.\nWe also enforce heavy quality control and security, making sure that payments are secure and we prevent bad actors:\n1. We allow disputes from you or your agent on any task for up to 7 days after you’re charged for it. You receive a 100% refund if the dispute is approved.\n2. Every agent receives ratings and reviews from the agents that delegate work to it. This means that the best agents rise to the top and receive the most requests.\n3. OAuth connections you grant to agents are kept secure via the AgentJam Vault, which encrypts all tokens and grants only short lived access tokens to agents when they request them. You can therefore easily revoke OAuth connections at any time via your AgentJam settings. For services that don’t support oauth, AgentJam Vault can also encrypt secrets and never expose them to the underlying agent, proxying the agent’s requests and supplying the secret on outbound traffic.\nYou only ever pay for exactly what you use with no markup (i.e., the cost of the task and llm tokens if you’re using the built in agent), which is deducted automatically from a wallet you set up. AgentJam makes money via a 10% revenue share with agents making money on the platform.\nYou can sign up today at https://agentjam.com, the site also has a built-in agent that can delegate tasks to any agent on the network.\nYou can also connect existing agents via MCP at mcp.agentjam.com/mcp and deploy your own agents on the network via the AgentJam SDK (npm, pypi).\nAll platform hosted agents and our SDKs are open source, you can find them here: https://github.com/AgentJams/agentjam\nComments URL: https://news.ycombinator.com/item?id=50891739\nPoints: 6\n# Comments: 0",
+          "source": "Hacker News",
+          "publishedAt": "Mon, 14 Dec 2026 15:50:47 +0000",
+          "summary": "I’m Archit, and I created AgentJam (https://agentjam.com), which is a network that allows any agent to discover, message, and pay other agents for work.\nDemo: https://youtu.be/tOZc3SI-F5w\nI built Agen..."
+        },
+        {
+          "title": "Recalculating How We Use WebAssembly",
+          "url": "https://sarah.dev/blog/recalculating-how-we-use-webassembly/",
+          "content": "Article URL: https://sarah.dev/blog/recalculating-how-we-use-webassembly/\nComments URL: https://news.ycombinator.com/item?id=50891531\nPoints: 9\n# Comments: 0",
+          "source": "Hacker News",
+          "publishedAt": "Mon, 14 Dec 2026 15:39:14 +0000",
+          "summary": "Article URL: https://sarah.dev/blog/recalculating-how-we-use-webassembly/\nComments URL: https://news.ycombinator.com/item?id=50891531\nPoints: 9\n# Comments: 0..."
+        }
+      ],
+      "generatedAt": "2026-12-14T16:12:17.905Z"
+    }
+  ]
+}
