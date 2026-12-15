@@ -1,0 +1,238 @@
+{
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15T20:46:28.757Z",
+  "categories": [
+    {
+      "category": "credit_risk",
+      "label": "Credit Risk & Regulatory",
+      "color": "#e8c547",
+      "items": [
+        {
+          "title": "The Bank of England’s response to the Independent Evaluation Office’s evaluation of the Bank’s approach to FMIs",
+          "url": "https://www.bankofengland.co.uk/independent-evaluation-office/evaluation-of-the-banks-approach-to-supervising-fmis/boes-response-to-the-ieos-evaluation-of-the-banks-approach-to-fmis",
+          "content": "The Bank of England's response and commitments following an independent evaluation of its approach to financial market infrastructures.",
+          "source": "Bank of England",
+          "publishedAt": "Tue, 15 Dec 2026 10:30:00 Z",
+          "summary": "The Bank of England's response and commitments following an independent evaluation of its approach to financial market infrastructures...."
+        },
+        {
+          "title": "Evaluation of the Bank’s approach to supervising Financial Market Infrastructure ",
+          "url": "https://www.bankofengland.co.uk/independent-evaluation-office/evaluation-of-the-banks-approach-to-supervising-fmis",
+          "content": "In 2024, the Bank’s Court of Directors commissioned its Independent Evaluation Office (IEO) to evaluate the Bank’s approach to Financial Market Infrastructure (FMI) supervision.",
+          "source": "Bank of England",
+          "publishedAt": "Tue, 15 Dec 2026 10:30:00 Z",
+          "summary": "In 2024, the Bank’s Court of Directors commissioned its Independent Evaluation Office (IEO) to evaluate the Bank’s approach to Financial Market Infrastructure (FMI) supervision...."
+        }
+      ],
+      "generatedAt": "2026-12-15T20:46:24.980Z"
+    },
+    {
+      "category": "ai_research",
+      "label": "AI & ML Research",
+      "color": "#5e8aff",
+      "items": [
+        {
+          "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+          "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+          "content": "",
+          "source": "Hugging Face",
+          "publishedAt": "Tue, 15 Dec 2026 18:00:53 GMT",
+          "summary": "..."
+        },
+        {
+          "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+          "content": "",
+          "source": "Hugging Face",
+          "publishedAt": "Tue, 15 Dec 2026 15:47:52 GMT",
+          "summary": "..."
+        },
+        {
+          "title": "Lyria 4: Evolving music generation into co-production",
+          "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+          "content": "",
+          "source": "DeepMind",
+          "publishedAt": "Tue, 15 Dec 2026 18:01:30 +0000",
+          "summary": "..."
+        },
+        {
+          "title": "How Gemini 4 is helping scientists accelerate their research",
+          "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+          "content": "",
+          "source": "DeepMind",
+          "publishedAt": "Tue, 15 Dec 2026 17:53:30 +0000",
+          "summary": "..."
+        },
+        {
+          "title": "The Download: Teaching robots to move and the AI clone economy",
+          "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
+          "content": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI taught robots to think. Now they need to learn to move. —Pulkit Agrawal, director of the Improbable AI Lab at MIT CSAIL and cofounder of Eka Robotics Today’s robots are…",
+          "source": "MIT Tech Review",
+          "publishedAt": "Tue, 15 Dec 2026 13:10:00 +0000",
+          "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI taught robots to think. Now they need to learn to move. —Pu..."
+        },
+        {
+          "title": "AI taught robots to think. Now they need to learn to move.",
+          "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+          "content": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To understand why, look at…",
+          "source": "MIT Tech Review",
+          "publishedAt": "Tue, 15 Dec 2026 08:24:23 +0000",
+          "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that,..."
+        }
+      ],
+      "generatedAt": "2026-12-15T20:46:25.732Z"
+    },
+    {
+      "category": "macro",
+      "label": "Macro & Markets",
+      "color": "#3dd6c8",
+      "items": [
+        {
+          "title": "Mercuria loses court claim against ‘Dow Jones of shipping’ over Hormuz losses ",
+          "url": "https://www.ft.com/content/0dfa0c53-0383-49e6-823b-84b350960e45?syn-25a6b1a6=1",
+          "content": "High Court judge dismisses trading house’s case against Baltic Exchange but says there is ‘realistically arguable’ room for appeal",
+          "source": "FT Markets",
+          "publishedAt": "Tue, 15 Dec 2026 17:00:25 GMT",
+          "summary": "High Court judge dismisses trading house’s case against Baltic Exchange but says there is ‘realistically arguable’ room for appeal..."
+        },
+        {
+          "title": "BP to shrink oil output in chief O’Neill’s strategy overhaul",
+          "url": "https://www.ft.com/content/37fa2e9c-9074-439f-bc87-785448890f1d?syn-25a6b1a6=1",
+          "content": "CEO lays out plans for restoring investor confidence in UK oil major",
+          "source": "FT Markets",
+          "publishedAt": "Tue, 15 Dec 2026 16:54:25 GMT",
+          "summary": "CEO lays out plans for restoring investor confidence in UK oil major..."
+        },
+        {
+          "title": "\n        Europe’s banks measure up to America’s better than you might think\n      ",
+          "url": "https://www.economist.com/finance-and-economics/2026/12/15/europes-banks-measure-up-to-americas-better-than-you-might-think",
+          "content": "Their Wall St envy is misplaced",
+          "source": "The Economist",
+          "publishedAt": "Tue, 15 Dec 2026 19:20:17 +0000",
+          "summary": "Their Wall St envy is misplaced..."
+        },
+        {
+          "title": "\n        European banks lack continental scale. Can they bulk up?\n      ",
+          "url": "https://www.economist.com/finance-and-economics/2026/12/13/european-banks-lack-continental-scale-can-they-bulk-up",
+          "content": "Consolidation is happening, but only country by country",
+          "source": "The Economist",
+          "publishedAt": "Sun, 13 Dec 2026 11:27:47 +0000",
+          "summary": "Consolidation is happening, but only country by country..."
+        },
+        {
+          "title": "Refiner HF Sinclair earns Buy-equivalent ratings at J.P. Morgan, RBC",
+          "url": "https://seekingalpha.com/news/4682972-refiner-hf-sinclair-earns-buy-equivalent-ratings-at-jp-morgan-rbc?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "content": "",
+          "source": "Seeking Alpha",
+          "publishedAt": "Tue, 15 Dec 2026 15:41:23 -0500",
+          "summary": "..."
+        },
+        {
+          "title": "Mitek Systems climbs 11%, rebounding from recent weakness",
+          "url": "https://seekingalpha.com/news/4682988-mitek-systems-climbs-11-rebounding-from-recent-weakness?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "content": "",
+          "source": "Seeking Alpha",
+          "publishedAt": "Tue, 15 Dec 2026 15:41:02 -0500",
+          "summary": "..."
+        },
+        {
+          "title": "JP Morgan, Jefferies cut S&amp;P 500 targets as AI risks and Fed uncertainty cloud outlook ",
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/j-p-morgan-jefferies-cut-sp-500-targets-as-ai-risks-and-fed-uncertainty-cloud-outlook/articleshow/136767535.cms",
+          "content": "J.P. Morgan and Jefferies have lowered their 2027 year end S&P 500 targets amid growing concerns over Federal Reserve policy, AI investment risks and market valuations. While both brokerages continue to expect earnings growth, their revised forecasts signal a more cautious outlook for US equities as the market rally loses momentum.",
+          "source": "ET Markets",
+          "publishedAt": "Tue, 15 Dec 2026 23:07:25 +0530",
+          "summary": "J.P. Morgan and Jefferies have lowered their 2027 year end S&P 500 targets amid growing concerns over Federal Reserve policy, AI investment risks and market valuations. While both brokerages continue ..."
+        },
+        {
+          "title": "Sebi demands Rs 10.3 cr from Avadhut Sathe, academy over unregistered advisory services ",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-demands-rs-10-3-cr-from-avadhut-sathe-academy-over-unregistered-advisory-services/articleshow/136763214.cms",
+          "content": "Sebi issued recovery notices demanding Rs 10.3 crore from Avadhut Sathe Academy and its founder for unpaid penalties and interest imposed in October. It warned that failure to pay within 15 days could prompt asset sales, bank account attachment, or arrest and detention. Separately, a Mumbai special court took cognisance of alleged non-compliance with Sebi’s earlier order for Rs 546.17 crore in refunds, plus interest, and a two-year market ban.",
+          "source": "ET Markets",
+          "publishedAt": "Tue, 15 Dec 2026 20:21:50 +0530",
+          "summary": "Sebi issued recovery notices demanding Rs 10.3 crore from Avadhut Sathe Academy and its founder for unpaid penalties and interest imposed in October. It warned that failure to pay within 15 days could..."
+        }
+      ],
+      "generatedAt": "2026-12-15T20:46:27.085Z"
+    },
+    {
+      "category": "breakthroughs",
+      "label": "Science Breakthroughs",
+      "color": "#ff6b6b",
+      "items": [
+        {
+          "title": "Power to the PhDs: early-career researchers must organize for greater research autonomy",
+          "url": "https://www.nature.com/articles/d41586-026-04088-7",
+          "content": "",
+          "source": "Nature",
+          "publishedAt": "2026-12-15T00:00:00.000Z",
+          "summary": "..."
+        },
+        {
+          "title": "Who gets trusted access to frontier AI during a disease outbreak?",
+          "url": "https://www.nature.com/articles/d41586-026-04086-9",
+          "content": "",
+          "source": "Nature",
+          "publishedAt": "2026-12-15T00:00:00.000Z",
+          "summary": "..."
+        },
+        {
+          "title": "A scorpion the size of a coffee table roamed Earth before trees existed",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm",
+          "content": "Scientists have confirmed that a meter-long prehistoric predator was the largest scorpion ever known to exist, solving a fossil mystery that lasted more than 150 years. The enormous creature lived 415 million years ago, before trees had even evolved. Fossil evidence suggests it may have moved between water and land. Its remarkable size challenges long-standing assumptions about what allowed prehistoric creatures to become giants.",
+          "source": "Science Daily",
+          "publishedAt": "Tue, 15 Dec 2026 07:52:46 EST",
+          "summary": "Scientists have confirmed that a meter-long prehistoric predator was the largest scorpion ever known to exist, solving a fossil mystery that lasted more than 150 years. The enormous creature lived 415..."
+        },
+        {
+          "title": "Chemistry textbooks may need rewriting after scientists challenge a century-old concept",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261214203256.htm",
+          "content": "A fundamental concept taught in chemistry classrooms around the world for nearly a century may be flawed. Using modern computer modeling, an Australian–U.K. research team discovered that the traditional explanation of how electrons behave inside molecules, known as the inductive effect, fails to match current evidence in important cases. The researchers propose a simpler and more consistent explanation that could reshape how students learn chemistry and how scientists understand chemical reactions.",
+          "source": "Science Daily",
+          "publishedAt": "Mon, 14 Dec 2026 21:53:57 EST",
+          "summary": "A fundamental concept taught in chemistry classrooms around the world for nearly a century may be flawed. Using modern computer modeling, an Australian–U.K. research team discovered that the tradition..."
+        },
+        {
+          "title": "Neanderthals used ocher to work reindeer hides during the last Ice Age",
+          "url": "https://arstechnica.com/science/2026/12/neanderthals-used-ocher-to-work-reindeer-hides-during-the-last-ice-age/",
+          "content": "Neanderthal hunters wanted reindeer not just for meat, but for warm hides.",
+          "source": "Ars Technica",
+          "publishedAt": "Tue, 15 Dec 2026 17:03:32 +0000",
+          "summary": "Neanderthal hunters wanted reindeer not just for meat, but for warm hides...."
+        },
+        {
+          "title": "Arctic saw record greening, worsening ocean acidification in 2026",
+          "url": "https://arstechnica.com/science/2026/12/arctic-saw-record-greening-worsening-ocean-acidification-in-2026/",
+          "content": "Arctic’s Pacific Basin is now the first ocean basin with extensive corrosive conditions.",
+          "source": "Ars Technica",
+          "publishedAt": "Tue, 15 Dec 2026 15:33:28 +0000",
+          "summary": "Arctic’s Pacific Basin is now the first ocean basin with extensive corrosive conditions...."
+        }
+      ],
+      "generatedAt": "2026-12-15T20:46:27.964Z"
+    },
+    {
+      "category": "builder",
+      "label": "Builder & Product",
+      "color": "#c084fc",
+      "items": [
+        {
+          "title": "Show HN: Ocelot – Compiled programming language for modelling programs with FSP",
+          "url": "https://github.com/ocelotlang/ocelot",
+          "content": "Article URL: https://github.com/ocelotlang/ocelot\nComments URL: https://news.ycombinator.com/item?id=50910147\nPoints: 3\n# Comments: 0",
+          "source": "Hacker News",
+          "publishedAt": "Tue, 15 Dec 2026 20:18:04 +0000",
+          "summary": "Article URL: https://github.com/ocelotlang/ocelot\nComments URL: https://news.ycombinator.com/item?id=50910147\nPoints: 3\n# Comments: 0..."
+        },
+        {
+          "title": "Pwned Rewind",
+          "url": "https://rewind.haveibeenpwned.com/",
+          "content": "Article URL: https://rewind.haveibeenpwned.com/\nComments URL: https://news.ycombinator.com/item?id=50909809\nPoints: 7\n# Comments: 0",
+          "source": "Hacker News",
+          "publishedAt": "Tue, 15 Dec 2026 19:52:27 +0000",
+          "summary": "Article URL: https://rewind.haveibeenpwned.com/\nComments URL: https://news.ycombinator.com/item?id=50909809\nPoints: 7\n# Comments: 0..."
+        }
+      ],
+      "generatedAt": "2026-12-15T20:46:28.757Z"
+    }
+  ]
+}
