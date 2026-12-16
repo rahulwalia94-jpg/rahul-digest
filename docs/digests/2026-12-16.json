@@ -1,0 +1,222 @@
+{
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T12:47:06.029Z",
+  "categories": [
+    {
+      "category": "credit_risk",
+      "label": "Credit Risk & Regulatory",
+      "color": "#e8c547",
+      "items": [
+        {
+          "title": "The Bank of England’s response to the Independent Evaluation Office’s evaluation of the Bank’s approach to FMIs",
+          "url": "https://www.bankofengland.co.uk/independent-evaluation-office/evaluation-of-the-banks-approach-to-supervising-fmis/boes-response-to-the-ieos-evaluation-of-the-banks-approach-to-fmis",
+          "content": "The Bank of England's response and commitments following an independent evaluation of its approach to financial market infrastructures.",
+          "source": "Bank of England",
+          "publishedAt": "Tue, 15 Dec 2026 10:30:00 Z",
+          "summary": "The Bank of England's response and commitments following an independent evaluation of its approach to financial market infrastructures...."
+        },
+        {
+          "title": "Evaluation of the Bank’s approach to supervising Financial Market Infrastructure ",
+          "url": "https://www.bankofengland.co.uk/independent-evaluation-office/evaluation-of-the-banks-approach-to-supervising-fmis",
+          "content": "In 2024, the Bank’s Court of Directors commissioned its Independent Evaluation Office (IEO) to evaluate the Bank’s approach to Financial Market Infrastructure (FMI) supervision.",
+          "source": "Bank of England",
+          "publishedAt": "Tue, 15 Dec 2026 10:30:00 Z",
+          "summary": "In 2024, the Bank’s Court of Directors commissioned its Independent Evaluation Office (IEO) to evaluate the Bank’s approach to Financial Market Infrastructure (FMI) supervision...."
+        }
+      ],
+      "generatedAt": "2026-12-16T12:47:00.566Z"
+    },
+    {
+      "category": "ai_research",
+      "label": "AI & ML Research",
+      "color": "#5e8aff",
+      "items": [
+        {
+          "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+          "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+          "content": "",
+          "source": "Hugging Face",
+          "publishedAt": "Tue, 15 Dec 2026 18:00:53 GMT",
+          "summary": "..."
+        },
+        {
+          "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+          "content": "",
+          "source": "Hugging Face",
+          "publishedAt": "Tue, 15 Dec 2026 15:47:52 GMT",
+          "summary": "..."
+        },
+        {
+          "title": "Lyria 4: Evolving music generation into co-production",
+          "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+          "content": "",
+          "source": "DeepMind",
+          "publishedAt": "Tue, 15 Dec 2026 18:01:30 +0000",
+          "summary": "..."
+        },
+        {
+          "title": "How Gemini 4 is helping scientists accelerate their research",
+          "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+          "content": "",
+          "source": "DeepMind",
+          "publishedAt": "Tue, 15 Dec 2026 17:53:30 +0000",
+          "summary": "..."
+        },
+        {
+          "title": "Introducing AI @ Work",
+          "url": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
+          "content": "For more than 125 years, we’ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI. Our journalism has dug into how the technology is being developed, who is building it, how it works, and what effects it is having…",
+          "source": "MIT Tech Review",
+          "publishedAt": "Wed, 16 Dec 2026 10:00:00 +0000",
+          "summary": "For more than 125 years, we’ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI. Our journalism has dug int..."
+        },
+        {
+          "title": "The Download: Teaching robots to move and the AI clone economy",
+          "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
+          "content": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI taught robots to think. Now they need to learn to move. —Pulkit Agrawal, director of the Improbable AI Lab at MIT CSAIL and cofounder of Eka Robotics Today’s robots are…",
+          "source": "MIT Tech Review",
+          "publishedAt": "Tue, 15 Dec 2026 13:10:00 +0000",
+          "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI taught robots to think. Now they need to learn to move. —Pu..."
+        }
+      ],
+      "generatedAt": "2026-12-16T12:47:01.432Z"
+    },
+    {
+      "category": "macro",
+      "label": "Macro & Markets",
+      "color": "#3dd6c8",
+      "items": [
+        {
+          "title": "Pound sinks after inflation data casts doubt on UK rate rises",
+          "url": "https://www.ft.com/content/555446e9-b171-45e0-9788-4eaa1b84a55e?syn-25a6b1a6=1",
+          "content": "Figure of 3.6% for November comes ahead of Bank of England decision this week",
+          "source": "FT Markets",
+          "publishedAt": "Wed, 16 Dec 2026 12:02:12 GMT",
+          "summary": "Figure of 3.6% for November comes ahead of Bank of England decision this week..."
+        },
+        {
+          "title": "The world should tell China to strengthen its currency ",
+          "url": "https://www.ft.com/content/805a508b-e611-4828-8f6d-f88eb74dea27",
+          "content": "The G20 summit was a missed opportunity to address the rising distortions caused by the country’s economic model",
+          "source": "FT Markets",
+          "publishedAt": "Wed, 16 Dec 2026 11:44:07 GMT",
+          "summary": "The G20 summit was a missed opportunity to address the rising distortions caused by the country’s economic model..."
+        },
+        {
+          "title": "\n        Europe’s banks measure up to America’s better than you might think\n      ",
+          "url": "https://www.economist.com/finance-and-economics/2026/12/15/europes-banks-measure-up-to-americas-better-than-you-might-think",
+          "content": "Their Wall St envy is misplaced",
+          "source": "The Economist",
+          "publishedAt": "Tue, 15 Dec 2026 19:20:17 +0000",
+          "summary": "Their Wall St envy is misplaced..."
+        },
+        {
+          "title": "\n        European banks lack continental scale. Can they bulk up?\n      ",
+          "url": "https://www.economist.com/finance-and-economics/2026/12/13/european-banks-lack-continental-scale-can-they-bulk-up",
+          "content": "Consolidation is happening, but only country by country",
+          "source": "The Economist",
+          "publishedAt": "Sun, 13 Dec 2026 11:27:47 +0000",
+          "summary": "Consolidation is happening, but only country by country..."
+        },
+        {
+          "title": "YieldMax™ NVDA Option Income Strategy ETF declares $0.0698 dividend",
+          "url": "https://seekingalpha.com/news/4683260-yieldmax-nvda-option-income-strategy-etf-declares-0_0698-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "content": "",
+          "source": "Seeking Alpha",
+          "publishedAt": "Wed, 16 Dec 2026 07:45:07 -0500",
+          "summary": "..."
+        },
+        {
+          "title": "YieldMax Innovation Option Income Strategy ETF declares $0.1509 dividend",
+          "url": "https://seekingalpha.com/news/4683259-yieldmax-innovation-option-income-strategy-etf-declares-0_1509-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "content": "",
+          "source": "Seeking Alpha",
+          "publishedAt": "Wed, 16 Dec 2026 07:44:49 -0500",
+          "summary": "..."
+        },
+        {
+          "title": "Gold, silver prices tank 30% from all-time peak in 2026, but Indian gold ETFs buck the global trend. Here’s why ",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/gold-silver-prices-tank-30-from-all-time-peak-in-2026-but-indian-gold-etfs-buck-the-global-trend-heres-why/slideshow/136791230.cms",
+          "content": "Indian gold ETFs attracted over $1 billion in November inflows, outperforming global peers as lower bullion prices encouraged bargain buying. Gold and silver ETFs together received over Rs 18,000 crore, amid rising fund manager interest and investor demand for precious metals.",
+          "source": "ET Markets",
+          "publishedAt": "Wed, 16 Dec 2026 18:07:05 +0530",
+          "summary": "Indian gold ETFs attracted over $1 billion in November inflows, outperforming global peers as lower bullion prices encouraged bargain buying. Gold and silver ETFs together received over Rs 18,000 cror..."
+        },
+        {
+          "title": "Vishal Mega Mart among 5 stocks hitting 52-week low; slipped up to 17% in a month ",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/vishal-mega-mart-among-5-stocks-hitting-52-week-low-slipped-up-to-17-in-a-month/slideshow/136790402.cms",
+          "content": "Five BSE 200 stocks, including Vishal Mega Mart, Jio Platforms and ONGC, hit fresh 52-week lows as the Sensex tumbled 922 points. Vishal Mega Mart plunged 17% in a month.",
+          "source": "ET Markets",
+          "publishedAt": "Wed, 16 Dec 2026 17:38:47 +0530",
+          "summary": "Five BSE 200 stocks, including Vishal Mega Mart, Jio Platforms and ONGC, hit fresh 52-week lows as the Sensex tumbled 922 points. Vishal Mega Mart plunged 17% in a month...."
+        }
+      ],
+      "generatedAt": "2026-12-16T12:47:02.766Z"
+    },
+    {
+      "category": "breakthroughs",
+      "label": "Science Breakthroughs",
+      "color": "#ff6b6b",
+      "items": [
+        {
+          "title": "Fish, chicken, or beef? One is linked to a 17% lower risk of depression",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261215010427.htm",
+          "content": "Could the type of meat you eat influence your risk of depression and anxiety? A review of 22 studies found that fish consumption had the most consistent links to better mental health, while poultry generally showed favorable or neutral associations. Red and processed meats presented a more complicated picture.",
+          "source": "Science Daily",
+          "publishedAt": "Tue, 15 Dec 2026 23:25:00 EST",
+          "summary": "Could the type of meat you eat influence your risk of depression and anxiety? A review of 22 studies found that fish consumption had the most consistent links to better mental health, while poultry ge..."
+        },
+        {
+          "title": "A scorpion the size of a coffee table roamed Earth before trees existed",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm",
+          "content": "Scientists have confirmed that a meter-long prehistoric predator was the largest scorpion ever known to exist, solving a fossil mystery that lasted more than 150 years. The enormous creature lived 415 million years ago, before trees had even evolved. Fossil evidence suggests it may have moved between water and land. Its remarkable size challenges long-standing assumptions about what allowed prehistoric creatures to become giants.",
+          "source": "Science Daily",
+          "publishedAt": "Tue, 15 Dec 2026 07:52:46 EST",
+          "summary": "Scientists have confirmed that a meter-long prehistoric predator was the largest scorpion ever known to exist, solving a fossil mystery that lasted more than 150 years. The enormous creature lived 415..."
+        },
+        {
+          "title": "Neanderthals used ocher to work reindeer hides during the last Ice Age",
+          "url": "https://arstechnica.com/science/2026/12/neanderthals-used-ocher-to-work-reindeer-hides-during-the-last-ice-age/",
+          "content": "Neanderthal hunters wanted reindeer not just for meat, but for warm hides.",
+          "source": "Ars Technica",
+          "publishedAt": "Tue, 15 Dec 2026 17:03:32 +0000",
+          "summary": "Neanderthal hunters wanted reindeer not just for meat, but for warm hides...."
+        },
+        {
+          "title": "Arctic saw record greening, worsening ocean acidification in 2026",
+          "url": "https://arstechnica.com/science/2026/12/arctic-saw-record-greening-worsening-ocean-acidification-in-2026/",
+          "content": "Arctic’s Pacific Basin is now the first ocean basin with extensive corrosive conditions.",
+          "source": "Ars Technica",
+          "publishedAt": "Tue, 15 Dec 2026 15:33:28 +0000",
+          "summary": "Arctic’s Pacific Basin is now the first ocean basin with extensive corrosive conditions...."
+        }
+      ],
+      "generatedAt": "2026-12-16T12:47:04.466Z"
+    },
+    {
+      "category": "builder",
+      "label": "Builder & Product",
+      "color": "#c084fc",
+      "items": [
+        {
+          "title": "Lutnick Demanded a 15% Stake in Samsung Before Last Year's U.S.-S.Korea Summit",
+          "url": "https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b",
+          "content": "Article URL: https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b\nComments URL: https://news.ycombinator.com/item?id=50918608\nPoints: 27\n# Comments: 3",
+          "source": "Hacker News",
+          "publishedAt": "Wed, 16 Dec 2026 12:26:54 +0000",
+          "summary": "Article URL: https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b\nComments URL: https://news.ycombinator.com/item?id=50918608\nPoints: 27\n# Comments: 3..."
+        },
+        {
+          "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
+          "url": "https://blog.ui.com/article/introducing-unifi-remote",
+          "content": "Article URL: https://blog.ui.com/article/introducing-unifi-remote\nComments URL: https://news.ycombinator.com/item?id=50918356\nPoints: 11\n# Comments: 4",
+          "source": "Hacker News",
+          "publishedAt": "Wed, 16 Dec 2026 12:02:30 +0000",
+          "summary": "Article URL: https://blog.ui.com/article/introducing-unifi-remote\nComments URL: https://news.ycombinator.com/item?id=50918356\nPoints: 11\n# Comments: 4..."
+        }
+      ],
+      "generatedAt": "2026-12-16T12:47:06.029Z"
+    }
+  ]
+}
