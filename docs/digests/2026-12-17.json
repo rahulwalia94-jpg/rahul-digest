@@ -1,0 +1,238 @@
+{
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T07:39:35.515Z",
+  "categories": [
+    {
+      "category": "credit_risk",
+      "label": "Credit Risk & Regulatory",
+      "color": "#e8c547",
+      "items": [
+        {
+          "title": "The Bank of England’s response to the Independent Evaluation Office’s evaluation of the Bank’s approach to FMIs",
+          "url": "https://www.bankofengland.co.uk/independent-evaluation-office/evaluation-of-the-banks-approach-to-supervising-fmis/boes-response-to-the-ieos-evaluation-of-the-banks-approach-to-fmis",
+          "content": "The Bank of England's response and commitments following an independent evaluation of its approach to financial market infrastructures.",
+          "source": "Bank of England",
+          "publishedAt": "Tue, 15 Dec 2026 10:30:00 Z",
+          "summary": "The Bank of England's response and commitments following an independent evaluation of its approach to financial market infrastructures...."
+        },
+        {
+          "title": "Evaluation of the Bank’s approach to supervising Financial Market Infrastructure ",
+          "url": "https://www.bankofengland.co.uk/independent-evaluation-office/evaluation-of-the-banks-approach-to-supervising-fmis",
+          "content": "In 2024, the Bank’s Court of Directors commissioned its Independent Evaluation Office (IEO) to evaluate the Bank’s approach to Financial Market Infrastructure (FMI) supervision.",
+          "source": "Bank of England",
+          "publishedAt": "Tue, 15 Dec 2026 10:30:00 Z",
+          "summary": "In 2024, the Bank’s Court of Directors commissioned its Independent Evaluation Office (IEO) to evaluate the Bank’s approach to Financial Market Infrastructure (FMI) supervision...."
+        }
+      ],
+      "generatedAt": "2026-12-17T07:39:31.599Z"
+    },
+    {
+      "category": "ai_research",
+      "label": "AI & ML Research",
+      "color": "#5e8aff",
+      "items": [
+        {
+          "title": "Hugging Face Memo Series",
+          "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+          "content": "",
+          "source": "Hugging Face",
+          "publishedAt": "Wed, 16 Dec 2026 12:20:44 GMT",
+          "summary": "..."
+        },
+        {
+          "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+          "url": "https://huggingface.co/blog/tokenizers-v1-release",
+          "content": "",
+          "source": "Hugging Face",
+          "publishedAt": "Wed, 16 Dec 2026 00:00:00 GMT",
+          "summary": "..."
+        },
+        {
+          "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+          "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+          "content": "",
+          "source": "DeepMind",
+          "publishedAt": "Wed, 16 Dec 2026 20:03:38 +0000",
+          "summary": "..."
+        },
+        {
+          "title": "Advancing frontier cyber defense with Gemini Titanium",
+          "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+          "content": "",
+          "source": "DeepMind",
+          "publishedAt": "Wed, 16 Dec 2026 16:00:35 +0000",
+          "summary": "..."
+        },
+        {
+          "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
+          "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
+          "content": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Bots have taken over the internet. The data confirms it.  The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because…",
+          "source": "MIT Tech Review",
+          "publishedAt": "Wed, 16 Dec 2026 14:10:00 +0000",
+          "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Bots have taken over the internet. The data confirms it.  The ..."
+        },
+        {
+          "title": "Bots have taken over the internet. The data confirms it",
+          "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+          "content": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time.  That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for the entire world’s…",
+          "source": "MIT Tech Review",
+          "publishedAt": "Wed, 16 Dec 2026 14:00:00 +0000",
+          "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time.  That’s the headline finding from the la..."
+        }
+      ],
+      "generatedAt": "2026-12-17T07:39:32.415Z"
+    },
+    {
+      "category": "macro",
+      "label": "Macro & Markets",
+      "color": "#3dd6c8",
+      "items": [
+        {
+          "title": "Europe’s monetary plumbing",
+          "url": "https://www.ft.com/content/d7d65b4f-bce8-44ab-89ef-91538baa852c?syn-25a6b1a6=1",
+          "content": "Plus, the tightening US job market",
+          "source": "FT Markets",
+          "publishedAt": "Thu, 17 Dec 2026 06:30:06 GMT",
+          "summary": "Plus, the tightening US job market..."
+        },
+        {
+          "title": "Reliance and Repsol join forces to drill Venezuelan oil ",
+          "url": "https://www.ft.com/content/efbbbf96-8920-428d-8816-324e23da71a5?syn-25a6b1a6=1",
+          "content": "India’s state-owned group ONGC will be part of the venture to develop crude reserves",
+          "source": "FT Markets",
+          "publishedAt": "Thu, 17 Dec 2026 06:26:43 GMT",
+          "summary": "India’s state-owned group ONGC will be part of the venture to develop crude reserves..."
+        },
+        {
+          "title": "\n        How the Grinch stole China’s consumer spending\n      ",
+          "url": "https://www.economist.com/finance-and-economics/2026/12/16/how-the-grinch-stole-chinas-consumer-spending",
+          "content": "A crackdown on fun is hurting the economy",
+          "source": "The Economist",
+          "publishedAt": "Wed, 16 Dec 2026 15:57:25 +0000",
+          "summary": "A crackdown on fun is hurting the economy..."
+        },
+        {
+          "title": "\n        Europe’s banks measure up to America’s better than you might think\n      ",
+          "url": "https://www.economist.com/finance-and-economics/2026/12/15/europes-banks-measure-up-to-americas-better-than-you-might-think",
+          "content": "Their Wall St envy is misplaced",
+          "source": "The Economist",
+          "publishedAt": "Tue, 15 Dec 2026 19:20:17 +0000",
+          "summary": "Their Wall St envy is misplaced..."
+        },
+        {
+          "title": "Barnwell GAAP EPS of -$0.01, revenue of $3.01M",
+          "url": "https://seekingalpha.com/news/4683660-barnwell-gaap-eps-of--001-revenue-of-301m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "content": "",
+          "source": "Seeking Alpha",
+          "publishedAt": "Thu, 17 Dec 2026 02:25:43 -0500",
+          "summary": "..."
+        },
+        {
+          "title": "Value Line GAAP EPS of $0.41",
+          "url": "https://seekingalpha.com/news/4683659-value-line-gaap-eps-of-041?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "content": "",
+          "source": "Seeking Alpha",
+          "publishedAt": "Thu, 17 Dec 2026 02:23:23 -0500",
+          "summary": "..."
+        },
+        {
+          "title": "SanDisk stock jumps 12%: What's driving the rally and where could shares be headed next? ",
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/sandisk-stock-jumps-12-whats-driving-the-rally-and-where-could-shares-be-headed-next/slideshow/136812295.cms",
+          "content": "SanDisk shares surged nearly 12% as memory and semiconductor stocks rebounded on Wall Street ahead of Micron's quarterly earnings. Optimism over AI-driven memory demand, potential US-China semiconductor cooperation and bargain buying after recent losses supported the rally, while NAND pricing trends remained a key factor for the stock's outlook.",
+          "source": "ET Markets",
+          "publishedAt": "Thu, 17 Dec 2026 12:07:09 +0530",
+          "summary": "SanDisk shares surged nearly 12% as memory and semiconductor stocks rebounded on Wall Street ahead of Micron's quarterly earnings. Optimism over AI-driven memory demand, potential US-China semiconduct..."
+        },
+        {
+          "title": "India bonds slip as Brent surges 5.5% in two sessions, fans inflation worries ",
+          "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-slip-as-brent-surges-5-5-in-two-sessions-fans-inflation-worries/articleshow/136810686.cms",
+          "content": "Indian government bonds weakened Thursday as Middle East tensions lifted oil prices and unsettled markets. The 2036 bond yield rose to 7.2355%, while Brent crude hit $88 a barrel. Higher oil could expand India’s import bill, pressure the rupee and fuel inflation. November inflation was 6.17%, above the RBI’s tolerance band for a second month. Swap trading was subdued, and the five-year rate rose four basis points to 6.4350%.",
+          "source": "ET Markets",
+          "publishedAt": "Thu, 17 Dec 2026 11:17:44 +0530",
+          "summary": "Indian government bonds weakened Thursday as Middle East tensions lifted oil prices and unsettled markets. The 2036 bond yield rose to 7.2355%, while Brent crude hit $88 a barrel. Higher oil could exp..."
+        }
+      ],
+      "generatedAt": "2026-12-17T07:39:34.016Z"
+    },
+    {
+      "category": "breakthroughs",
+      "label": "Science Breakthroughs",
+      "color": "#ff6b6b",
+      "items": [
+        {
+          "title": "Peptide cuts weight and appetite — without side effects of GLP-1 drugs",
+          "url": "https://www.nature.com/articles/d41586-026-04072-1",
+          "content": "",
+          "source": "Nature",
+          "publishedAt": "2026-12-17T00:00:00.000Z",
+          "summary": "..."
+        },
+        {
+          "title": "Gene-editing animal study retracted following death of child",
+          "url": "https://www.nature.com/articles/d41586-026-04134-4",
+          "content": "",
+          "source": "Nature",
+          "publishedAt": "2026-12-17T00:00:00.000Z",
+          "summary": "..."
+        },
+        {
+          "title": "146,000-year-old discovery reveals the hidden genius of ancient humans",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm",
+          "content": "Scientists have discovered that sophisticated stone tools in central China date back 146,000 years, revealing unexpectedly advanced technological abilities among ancient humans during a brutal ice age. The findings challenge long-held assumptions about early human innovation and suggest that difficult conditions may have sparked remarkable bursts of creativity.",
+          "source": "Science Daily",
+          "publishedAt": "Wed, 16 Dec 2026 07:38:32 EST",
+          "summary": "Scientists have discovered that sophisticated stone tools in central China date back 146,000 years, revealing unexpectedly advanced technological abilities among ancient humans during a brutal ice age..."
+        },
+        {
+          "title": "Henry VIII’s trusted enforcer may have secretly saved a book he was meant to destroy",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261215075924.htm",
+          "content": "Researchers have uncovered evidence that Sir John Gage, a powerful enforcer of Henry VIII’s religious reforms, secretly safeguarded a dangerous Catholic manuscript. The discovery of six missing pages reveals his conflicting loyalties and offers a fascinating glimpse into clandestine efforts to preserve religious knowledge during the Tudor era.",
+          "source": "Science Daily",
+          "publishedAt": "Wed, 16 Dec 2026 06:41:05 EST",
+          "summary": "Researchers have uncovered evidence that Sir John Gage, a powerful enforcer of Henry VIII’s religious reforms, secretly safeguarded a dangerous Catholic manuscript. The discovery of six missing pages ..."
+        },
+        {
+          "title": "Neanderthals used ocher to work reindeer hides during the last Ice Age",
+          "url": "https://arstechnica.com/science/2026/12/neanderthals-used-ocher-to-work-reindeer-hides-during-the-last-ice-age/",
+          "content": "Neanderthal hunters wanted reindeer not just for meat, but for warm hides.",
+          "source": "Ars Technica",
+          "publishedAt": "Tue, 15 Dec 2026 17:03:32 +0000",
+          "summary": "Neanderthal hunters wanted reindeer not just for meat, but for warm hides...."
+        },
+        {
+          "title": "Arctic saw record greening, worsening ocean acidification in 2026",
+          "url": "https://arstechnica.com/science/2026/12/arctic-saw-record-greening-worsening-ocean-acidification-in-2026/",
+          "content": "Arctic’s Pacific Basin is now the first ocean basin with extensive corrosive conditions.",
+          "source": "Ars Technica",
+          "publishedAt": "Tue, 15 Dec 2026 15:33:28 +0000",
+          "summary": "Arctic’s Pacific Basin is now the first ocean basin with extensive corrosive conditions...."
+        }
+      ],
+      "generatedAt": "2026-12-17T07:39:34.932Z"
+    },
+    {
+      "category": "builder",
+      "label": "Builder & Product",
+      "color": "#c084fc",
+      "items": [
+        {
+          "title": "Reflections on Xkcd's \"Internet Friends\"",
+          "url": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/",
+          "content": "Article URL: https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/\nComments URL: https://news.ycombinator.com/item?id=50931374\nPoints: 28\n# Comments: 3",
+          "source": "Hacker News",
+          "publishedAt": "Thu, 17 Dec 2026 05:55:27 +0000",
+          "summary": "Article URL: https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/\nComments URL: https://news.ycombinator.com/item?id=50931374\nPoints: 28\n# Comments: 3..."
+        },
+        {
+          "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
+          "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
+          "content": "Article URL: https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/\nComments URL: https://news.ycombinator.com/item?id=50930674\nPoints: 218\n# Comments: 182",
+          "source": "Hacker News",
+          "publishedAt": "Thu, 17 Dec 2026 04:20:49 +0000",
+          "summary": "Article URL: https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/\nComments URL: https://news.ycombinator.com/item?id=50930674\nPoints: 218\n# Comments: 182..."
+        }
+      ],
+      "generatedAt": "2026-12-17T07:39:35.515Z"
+    }
+  ]
+}
