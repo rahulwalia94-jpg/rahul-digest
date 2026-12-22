@@ -1,0 +1,222 @@
+{
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T07:50:49.271Z",
+  "categories": [
+    {
+      "category": "credit_risk",
+      "label": "Credit Risk & Regulatory",
+      "color": "#e8c547",
+      "items": [
+        {
+          "title": "Sector-specific household inflation uncertainty and monetary policy",
+          "url": "https://www.bankofengland.co.uk/working-paper/2026/sector-specific-household-inflation-uncertainty-and-monetary-policy",
+          "content": "Staff working papers set out research in progress by our staff, with the aim of encouraging comments and debate.",
+          "source": "Bank of England",
+          "publishedAt": "Fri, 18 Dec 2026 14:02:00 Z",
+          "summary": "Staff working papers set out research in progress by our staff, with the aim of encouraging comments and debate...."
+        },
+        {
+          "title": "Unpacking firm wage-setting using open-text data",
+          "url": "https://www.bankofengland.co.uk/working-paper/2026/unpacking-firm-wage-setting-using-open-text-data",
+          "content": "Staff working papers set out research in progress by our staff, with the aim of encouraging comments and debate.",
+          "source": "Bank of England",
+          "publishedAt": "Fri, 18 Dec 2026 14:01:00 Z",
+          "summary": "Staff working papers set out research in progress by our staff, with the aim of encouraging comments and debate...."
+        }
+      ],
+      "generatedAt": "2026-12-22T07:50:44.298Z"
+    },
+    {
+      "category": "ai_research",
+      "label": "AI & ML Research",
+      "color": "#5e8aff",
+      "items": [
+        {
+          "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+          "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+          "content": "",
+          "source": "Hugging Face",
+          "publishedAt": "Mon, 21 Dec 2026 18:12:39 GMT",
+          "summary": "..."
+        },
+        {
+          "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+          "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+          "content": "",
+          "source": "Hugging Face",
+          "publishedAt": "Mon, 21 Dec 2026 17:08:49 GMT",
+          "summary": "..."
+        },
+        {
+          "title": "Why biologists sense an AI reckoning ahead",
+          "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+          "content": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that…",
+          "source": "MIT Tech Review",
+          "publishedAt": "Mon, 21 Dec 2026 19:26:41 +0000",
+          "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific con..."
+        },
+        {
+          "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
+          "url": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/",
+          "content": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The shocking methane math of the data center boom In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that…",
+          "source": "MIT Tech Review",
+          "publishedAt": "Mon, 21 Dec 2026 13:10:00 +0000",
+          "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The shocking methane math of the data center boom In the race ..."
+        }
+      ],
+      "generatedAt": "2026-12-22T07:50:44.917Z"
+    },
+    {
+      "category": "macro",
+      "label": "Macro & Markets",
+      "color": "#3dd6c8",
+      "items": [
+        {
+          "title": "The sell-off in bank stocks",
+          "url": "https://www.ft.com/content/2ce42294-ed17-47d3-8ca2-0f1abd4f2c45?syn-25a6b1a6=1",
+          "content": "Plus, more on the chip-dollar",
+          "source": "FT Markets",
+          "publishedAt": "Tue, 22 Dec 2026 06:30:03 GMT",
+          "summary": "Plus, more on the chip-dollar..."
+        },
+        {
+          "title": "Italian agribusiness group explores London IPO of international division",
+          "url": "https://www.ft.com/content/1f036a60-fe7d-4dc8-ac7d-47b6ec0fe20e?syn-25a6b1a6=1",
+          "content": "Parent company of Bonifiche Ferraresi is seeking capital to fund expansion in Africa and South America",
+          "source": "FT Markets",
+          "publishedAt": "Tue, 22 Dec 2026 05:00:23 GMT",
+          "summary": "Parent company of Bonifiche Ferraresi is seeking capital to fund expansion in Africa and South America..."
+        },
+        {
+          "title": "\n        How private credit toughed out its annus horribilis\n      ",
+          "url": "https://www.economist.com/finance-and-economics/2026/12/21/how-private-credit-toughed-out-its-annus-horribilis",
+          "content": "Rising defaults threaten a sequel",
+          "source": "The Economist",
+          "publishedAt": "Mon, 21 Dec 2026 13:45:56 +0000",
+          "summary": "Rising defaults threaten a sequel..."
+        },
+        {
+          "title": "\n        Which economy did best in 2026?\n      ",
+          "url": "https://www.economist.com/finance-and-economics/2026/12/20/which-economy-did-best-in-2026",
+          "content": "Our coveted gong considers GDP, stock-market returns, inflation and jobs",
+          "source": "The Economist",
+          "publishedAt": "Sun, 20 Dec 2026 15:56:00 +0000",
+          "summary": "Our coveted gong considers GDP, stock-market returns, inflation and jobs..."
+        },
+        {
+          "title": "Skanska invests SEK730M in central Stockholm office development",
+          "url": "https://seekingalpha.com/news/4685572-skanska-invests-sek730m-in-central-stockholm-office-development?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "content": "",
+          "source": "Seeking Alpha",
+          "publishedAt": "Tue, 22 Dec 2026 02:47:00 -0500",
+          "summary": "..."
+        },
+        {
+          "title": "SAP enters exclusive talks to acquire AI planning software firm Pigment",
+          "url": "https://seekingalpha.com/news/4685574-sap-enters-exclusive-talks-to-acquire-ai-planning-software-firm-pigment?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "content": "",
+          "source": "Seeking Alpha",
+          "publishedAt": "Tue, 22 Dec 2026 02:34:42 -0500",
+          "summary": "..."
+        },
+        {
+          "title": "India bonds find footing after supply fears trigger selloff ",
+          "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-find-footing-after-supply-fears-trigger-selloff/articleshow/136941776.cms",
+          "content": "Indian government bonds steadied on Tuesday after fiscal concerns drove a selloff in the previous session, though investors remained wary of further borrowing. The government sought parliamentary approval for 1.1 trillion rupees in additional spending before the fiscal year ends in March. Rising rates, oil prices and US yields heightened funding concerns. The 2036 benchmark yield eased to 7.",
+          "source": "ET Markets",
+          "publishedAt": "Tue, 22 Dec 2026 12:05:06 +0530",
+          "summary": "Indian government bonds steadied on Tuesday after fiscal concerns drove a selloff in the previous session, though investors remained wary of further borrowing. The government sought parliamentary appr..."
+        },
+        {
+          "title": "Alphabet shares rally: How Google's Gemini Helium AI model is changing the game ",
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/alphabet-shares-rally-how-googles-gemini-helium-ai-model-is-changing-the-game/slideshow/136942485.cms",
+          "content": "Google's Gemini Helium scores 55 on Artificial Analysis' Intelligence Index, matching Anthropic's Claude Opus 5.5. However, the cost per task is just $3.80, compared with $11.99 for Claude.",
+          "source": "ET Markets",
+          "publishedAt": "Tue, 22 Dec 2026 11:53:14 +0530",
+          "summary": "Google's Gemini Helium scores 55 on Artificial Analysis' Intelligence Index, matching Anthropic's Claude Opus 5.5. However, the cost per task is just $3.80, compared with $11.99 for Claude...."
+        }
+      ],
+      "generatedAt": "2026-12-22T07:50:46.616Z"
+    },
+    {
+      "category": "breakthroughs",
+      "label": "Science Breakthroughs",
+      "color": "#ff6b6b",
+      "items": [
+        {
+          "title": "Author Correction: Persistent neuronal stress signalling underlies Angelman syndrome phenotypes",
+          "url": "https://www.nature.com/articles/s41586-026-11555-8",
+          "content": "",
+          "source": "Nature",
+          "publishedAt": "2026-12-21T00:00:00.000Z",
+          "summary": "..."
+        },
+        {
+          "title": "Rest Ye Merry, Scientists: a song for this year's science news",
+          "url": "https://www.nature.com/articles/d41586-026-04166-w",
+          "content": "",
+          "source": "Nature",
+          "publishedAt": "2026-12-21T00:00:00.000Z",
+          "summary": "..."
+        },
+        {
+          "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+          "content": "Researchers discovered that supplying missing pollen nutrients enabled honeybee colonies to raise up to 15 times as many developing young to the pupal stage. More recent field trials of a related feed nearly halved winter colony losses, revealing the remarkable potential of improved bee nutrition.",
+          "source": "Science Daily",
+          "publishedAt": "Mon, 21 Dec 2026 03:45:11 EST",
+          "summary": "Researchers discovered that supplying missing pollen nutrients enabled honeybee colonies to raise up to 15 times as many developing young to the pupal stage. More recent field trials of a related feed..."
+        },
+        {
+          "title": "These 3 common sleep habits may be quietly aging your brain",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261220024145.htm",
+          "content": "Scientists have linked three common sleep habits to brain damage associated with aging and an increased risk of dementia. Getting too little sleep, frequently napping during the day, and struggling to sleep may be important warning signs for long-term brain health.",
+          "source": "Science Daily",
+          "publishedAt": "Sun, 20 Dec 2026 20:24:24 EST",
+          "summary": "Scientists have linked three common sleep habits to brain damage associated with aging and an increased risk of dementia. Getting too little sleep, frequently napping during the day, and struggling to..."
+        },
+        {
+          "title": "We may have spotted a cluster of the Universe's first stars",
+          "url": "https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars/",
+          "content": "The earliest stars were built with little beyond hydrogen and helium.",
+          "source": "Ars Technica",
+          "publishedAt": "Mon, 21 Dec 2026 16:54:31 +0000",
+          "summary": "The earliest stars were built with little beyond hydrogen and helium...."
+        },
+        {
+          "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
+          "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
+          "content": "Average global surface air temperature for an entire month was more than 2° Celsius warmer than in the preindustrial era.",
+          "source": "Ars Technica",
+          "publishedAt": "Sun, 20 Dec 2026 12:05:36 +0000",
+          "summary": "Average global surface air temperature for an entire month was more than 2° Celsius warmer than in the preindustrial era...."
+        }
+      ],
+      "generatedAt": "2026-12-22T07:50:47.775Z"
+    },
+    {
+      "category": "builder",
+      "label": "Builder & Product",
+      "color": "#c084fc",
+      "items": [
+        {
+          "title": "Ask HN: Where did you move to from Claude Code",
+          "url": "https://news.ycombinator.com/item?id=51002896",
+          "content": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results.\nWith the recent guardrails changes, I no longer trust the model to write secure code.\nWhere did you move your agentic coding to? Do you pay subscription or per token? What harness do you use?\nThanks!\nComments URL: https://news.ycombinator.com/item?id=51002896\nPoints: 9\n# Comments: 1",
+          "source": "Hacker News",
+          "publishedAt": "Tue, 22 Dec 2026 07:21:28 +0000",
+          "summary": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results.\nWith the recent guardrails changes, I no longer trust the model to write secure code.\nWhere di..."
+        },
+        {
+          "title": "Claude won't finish an XSS audit on my own website without \"Defense Access\"",
+          "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+          "content": "Article URL: https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27\nComments URL: https://news.ycombinator.com/item?id=51002442\nPoints: 227\n# Comments: 64",
+          "source": "Hacker News",
+          "publishedAt": "Tue, 22 Dec 2026 06:05:14 +0000",
+          "summary": "Article URL: https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27\nComments URL: https://news.ycombinator.com/item?id=51002442\nPoints: 227\n# Comments: 64..."
+        }
+      ],
+      "generatedAt": "2026-12-22T07:50:49.271Z"
+    }
+  ]
+}
