@@ -1,0 +1,238 @@
+{
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T07:42:31.034Z",
+  "categories": [
+    {
+      "category": "credit_risk",
+      "label": "Credit Risk & Regulatory",
+      "color": "#e8c547",
+      "items": [
+        {
+          "title": "Sector-specific household inflation uncertainty and monetary policy",
+          "url": "https://www.bankofengland.co.uk/working-paper/2026/sector-specific-household-inflation-uncertainty-and-monetary-policy",
+          "content": "Staff working papers set out research in progress by our staff, with the aim of encouraging comments and debate.",
+          "source": "Bank of England",
+          "publishedAt": "Fri, 18 Dec 2026 14:02:00 Z",
+          "summary": "Staff working papers set out research in progress by our staff, with the aim of encouraging comments and debate...."
+        },
+        {
+          "title": "Unpacking firm wage-setting using open-text data",
+          "url": "https://www.bankofengland.co.uk/working-paper/2026/unpacking-firm-wage-setting-using-open-text-data",
+          "content": "Staff working papers set out research in progress by our staff, with the aim of encouraging comments and debate.",
+          "source": "Bank of England",
+          "publishedAt": "Fri, 18 Dec 2026 14:01:00 Z",
+          "summary": "Staff working papers set out research in progress by our staff, with the aim of encouraging comments and debate...."
+        }
+      ],
+      "generatedAt": "2026-12-23T07:42:26.015Z"
+    },
+    {
+      "category": "ai_research",
+      "label": "AI & ML Research",
+      "color": "#5e8aff",
+      "items": [
+        {
+          "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+          "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+          "content": "",
+          "source": "Hugging Face",
+          "publishedAt": "Mon, 21 Dec 2026 18:12:39 GMT",
+          "summary": "..."
+        },
+        {
+          "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+          "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+          "content": "",
+          "source": "Hugging Face",
+          "publishedAt": "Mon, 21 Dec 2026 17:08:49 GMT",
+          "summary": "..."
+        },
+        {
+          "title": "Bringing real-time security oversight to AI agents",
+          "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+          "content": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+          "source": "DeepMind",
+          "publishedAt": "Tue, 22 Dec 2026 14:02:46 +0000",
+          "summary": "An early assessment of Google DeepMind’s built-in security oversight agent...."
+        },
+        {
+          "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+          "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+          "content": "",
+          "source": "DeepMind",
+          "publishedAt": "Wed, 16 Dec 2026 20:03:38 +0000",
+          "summary": "..."
+        },
+        {
+          "title": "The Download: The year’s worst tech and biology’s AI reckoning",
+          "url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
+          "content": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026.  The point of our annual “worst” list is…",
+          "source": "MIT Tech Review",
+          "publishedAt": "Tue, 22 Dec 2026 13:10:00 +0000",
+          "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technolog..."
+        },
+        {
+          "title": "AI in science: 5 existential questions, answered",
+          "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+          "content": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated…",
+          "source": "MIT Tech Review",
+          "publishedAt": "Tue, 22 Dec 2026 10:00:00 +0000",
+          "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with ..."
+        }
+      ],
+      "generatedAt": "2026-12-23T07:42:26.966Z"
+    },
+    {
+      "category": "macro",
+      "label": "Macro & Markets",
+      "color": "#3dd6c8",
+      "items": [
+        {
+          "title": "The stock market winners and losers of 2026",
+          "url": "https://www.ft.com/content/9c5caedc-cac6-44b8-bd66-176f82ecbafd?syn-25a6b1a6=1",
+          "content": "Memory stocks, US refiners and Moderna thrived, while European luxury and carmakers struggled",
+          "source": "FT Markets",
+          "publishedAt": "Wed, 23 Dec 2026 05:00:13 GMT",
+          "summary": "Memory stocks, US refiners and Moderna thrived, while European luxury and carmakers struggled..."
+        },
+        {
+          "title": "Energy supply shock from Iran war will cast ‘dark and long shadow’, warns IEA",
+          "url": "https://www.ft.com/content/26a14a5e-391c-460f-9630-49f12b07bd8d?syn-25a6b1a6=1",
+          "content": "Agency chief says a ‘new world’ now exists where countries prioritise secure supplies even if they have to pay a premium",
+          "source": "FT Markets",
+          "publishedAt": "Wed, 23 Dec 2026 05:00:12 GMT",
+          "summary": "Agency chief says a ‘new world’ now exists where countries prioritise secure supplies even if they have to pay a premium..."
+        },
+        {
+          "title": "\n        How private credit toughed out its annus horribilis\n      ",
+          "url": "https://www.economist.com/finance-and-economics/2026/12/21/how-private-credit-toughed-out-its-annus-horribilis",
+          "content": "Rising defaults threaten a sequel",
+          "source": "The Economist",
+          "publishedAt": "Mon, 21 Dec 2026 13:45:56 +0000",
+          "summary": "Rising defaults threaten a sequel..."
+        },
+        {
+          "title": "\n        Which economy did best in 2026?\n      ",
+          "url": "https://www.economist.com/finance-and-economics/2026/12/20/which-economy-did-best-in-2026",
+          "content": "Our coveted gong considers GDP, stock-market returns, inflation and jobs",
+          "source": "The Economist",
+          "publishedAt": "Sun, 20 Dec 2026 15:56:00 +0000",
+          "summary": "Our coveted gong considers GDP, stock-market returns, inflation and jobs..."
+        },
+        {
+          "title": "Keysight Technologies secures $40.25M Air Force contract for diagnostic test station kits",
+          "url": "https://seekingalpha.com/news/4685991-keysight-technologies-secures-4025m-air-force-contract-for-diagnostic-test-station-kits?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "content": "",
+          "source": "Seeking Alpha",
+          "publishedAt": "Wed, 23 Dec 2026 02:34:37 -0500",
+          "summary": "..."
+        },
+        {
+          "title": "GE Aerospace secures ~$20.1M Navy contract for T408 propulsion component improvements",
+          "url": "https://seekingalpha.com/news/4685994-ge-aerospace-secures-201m-navy-contract-for-t408-propulsion-component-improvements?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "content": "",
+          "source": "Seeking Alpha",
+          "publishedAt": "Wed, 23 Dec 2026 02:30:38 -0500",
+          "summary": "..."
+        },
+        {
+          "title": "Gold, silver ETFs draw big money despite correction. What's in store for 2027? ",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/gold-silver-etfs-draw-big-money-despite-correction-whats-in-store-for-2027/videoshow/136973462.cms",
+          "content": " ",
+          "source": "ET Markets",
+          "publishedAt": "Wed, 23 Dec 2026 12:38:02 +0530",
+          "summary": " ..."
+        },
+        {
+          "title": "Intel, AMD shares tumble up to 8%: What's behind the sell-off? ",
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/intel-amd-shares-tumble-up-to-8-whats-behind-the-sell-off/slideshow/136973794.cms",
+          "content": "Intel and AMD shares fell sharply as fresh US curbs on chip exports to China triggered a wider sell-off in technology stocks.",
+          "source": "ET Markets",
+          "publishedAt": "Wed, 23 Dec 2026 11:53:42 +0530",
+          "summary": "Intel and AMD shares fell sharply as fresh US curbs on chip exports to China triggered a wider sell-off in technology stocks...."
+        }
+      ],
+      "generatedAt": "2026-12-23T07:42:28.557Z"
+    },
+    {
+      "category": "breakthroughs",
+      "label": "Science Breakthroughs",
+      "color": "#ff6b6b",
+      "items": [
+        {
+          "title": "Job satisfaction trends need a closer look",
+          "url": "https://www.nature.com/articles/d41586-026-04182-w",
+          "content": "",
+          "source": "Nature",
+          "publishedAt": "2026-12-22T00:00:00.000Z",
+          "summary": "..."
+        },
+        {
+          "title": "What is the function of consciousness? The answer could shape AI",
+          "url": "https://www.nature.com/articles/d41586-026-04185-7",
+          "content": "",
+          "source": "Nature",
+          "publishedAt": "2026-12-22T00:00:00.000Z",
+          "summary": "..."
+        },
+        {
+          "title": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm",
+          "content": "Scientists analyzing Apollo 17 samples discovered a mysterious sulfur signature unlike anything found on Earth. It could reveal evidence of the Moon’s ancient atmosphere or preserve chemical traces of the planetary collision that created it.",
+          "source": "Science Daily",
+          "publishedAt": "Tue, 22 Dec 2026 08:59:40 EST",
+          "summary": "Scientists analyzing Apollo 17 samples discovered a mysterious sulfur signature unlike anything found on Earth. It could reveal evidence of the Moon’s ancient atmosphere or preserve chemical traces of..."
+        },
+        {
+          "title": "Boosting one protein helps the brain clear its own Alzheimer’s plaques",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm",
+          "content": "Scientists have unlocked a natural brain cleanup mechanism that removes existing Alzheimer’s-related plaques and preserves cognitive function in mice. The discovery could pave the way for therapies that harness the remarkable abilities of the brain’s own support cells.",
+          "source": "Science Daily",
+          "publishedAt": "Mon, 21 Dec 2026 07:31:27 EST",
+          "summary": "Scientists have unlocked a natural brain cleanup mechanism that removes existing Alzheimer’s-related plaques and preserves cognitive function in mice. The discovery could pave the way for therapies th..."
+        },
+        {
+          "title": "We may have spotted a cluster of the Universe's first stars",
+          "url": "https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars/",
+          "content": "The earliest stars were built with little beyond hydrogen and helium.",
+          "source": "Ars Technica",
+          "publishedAt": "Mon, 21 Dec 2026 16:54:31 +0000",
+          "summary": "The earliest stars were built with little beyond hydrogen and helium...."
+        },
+        {
+          "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
+          "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
+          "content": "Average global surface air temperature for an entire month was more than 2° Celsius warmer than in the preindustrial era.",
+          "source": "Ars Technica",
+          "publishedAt": "Sun, 20 Dec 2026 12:05:36 +0000",
+          "summary": "Average global surface air temperature for an entire month was more than 2° Celsius warmer than in the preindustrial era...."
+        }
+      ],
+      "generatedAt": "2026-12-23T07:42:29.519Z"
+    },
+    {
+      "category": "builder",
+      "label": "Builder & Product",
+      "color": "#c084fc",
+      "items": [
+        {
+          "title": "Using GitHub from IPv6-only hosts",
+          "url": "https://bitblueten.de/posts/2026-01-24-github-ipv6/",
+          "content": "Article URL: https://bitblueten.de/posts/2026-01-24-github-ipv6/\nComments URL: https://news.ycombinator.com/item?id=51019417\nPoints: 4\n# Comments: 2",
+          "source": "Hacker News",
+          "publishedAt": "Wed, 23 Dec 2026 07:02:00 +0000",
+          "summary": "Article URL: https://bitblueten.de/posts/2026-01-24-github-ipv6/\nComments URL: https://news.ycombinator.com/item?id=51019417\nPoints: 4\n# Comments: 2..."
+        },
+        {
+          "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+          "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+          "content": "Article URL: https://metr.org/blog/2026-12-22-anthropic-control-assessment/\nComments URL: https://news.ycombinator.com/item?id=51019266\nPoints: 35\n# Comments: 6",
+          "source": "Hacker News",
+          "publishedAt": "Wed, 23 Dec 2026 06:40:37 +0000",
+          "summary": "Article URL: https://metr.org/blog/2026-12-22-anthropic-control-assessment/\nComments URL: https://news.ycombinator.com/item?id=51019266\nPoints: 35\n# Comments: 6..."
+        }
+      ],
+      "generatedAt": "2026-12-23T07:42:31.034Z"
+    }
+  ]
+}
