@@ -1,0 +1,238 @@
+{
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T07:46:02.885Z",
+  "categories": [
+    {
+      "category": "credit_risk",
+      "label": "Credit Risk & Regulatory",
+      "color": "#e8c547",
+      "items": [
+        {
+          "title": "Sector-specific household inflation uncertainty and monetary policy",
+          "url": "https://www.bankofengland.co.uk/working-paper/2026/sector-specific-household-inflation-uncertainty-and-monetary-policy",
+          "content": "Staff working papers set out research in progress by our staff, with the aim of encouraging comments and debate.",
+          "source": "Bank of England",
+          "publishedAt": "Fri, 18 Dec 2026 14:02:00 Z",
+          "summary": "Staff working papers set out research in progress by our staff, with the aim of encouraging comments and debate...."
+        },
+        {
+          "title": "Unpacking firm wage-setting using open-text data",
+          "url": "https://www.bankofengland.co.uk/working-paper/2026/unpacking-firm-wage-setting-using-open-text-data",
+          "content": "Staff working papers set out research in progress by our staff, with the aim of encouraging comments and debate.",
+          "source": "Bank of England",
+          "publishedAt": "Fri, 18 Dec 2026 14:01:00 Z",
+          "summary": "Staff working papers set out research in progress by our staff, with the aim of encouraging comments and debate...."
+        }
+      ],
+      "generatedAt": "2026-12-24T07:45:56.236Z"
+    },
+    {
+      "category": "ai_research",
+      "label": "AI & ML Research",
+      "color": "#5e8aff",
+      "items": [
+        {
+          "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+          "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+          "content": "",
+          "source": "Hugging Face",
+          "publishedAt": "Mon, 21 Dec 2026 18:12:39 GMT",
+          "summary": "..."
+        },
+        {
+          "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+          "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+          "content": "",
+          "source": "Hugging Face",
+          "publishedAt": "Mon, 21 Dec 2026 17:08:49 GMT",
+          "summary": "..."
+        },
+        {
+          "title": "Bringing real-time security oversight to AI agents",
+          "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+          "content": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+          "source": "DeepMind",
+          "publishedAt": "Tue, 22 Dec 2026 14:02:46 +0000",
+          "summary": "An early assessment of Google DeepMind’s built-in security oversight agent...."
+        },
+        {
+          "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+          "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+          "content": "",
+          "source": "DeepMind",
+          "publishedAt": "Wed, 16 Dec 2026 20:03:38 +0000",
+          "summary": "..."
+        },
+        {
+          "title": "The problem with crop-based jet fuel",
+          "url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
+          "content": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes?  That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem eco-friendly because they’re…",
+          "source": "MIT Tech Review",
+          "publishedAt": "Wed, 23 Dec 2026 17:00:00 +0000",
+          "summary": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes?  That’s the promise of some sustainable aviation fuels, or SAFs, ..."
+        },
+        {
+          "title": "See the data behind our investigation of deaths at the border",
+          "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+          "content": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon.  We believe this information could be broadly useful to a variety of…",
+          "source": "MIT Tech Review",
+          "publishedAt": "Wed, 23 Dec 2026 17:00:00 +0000",
+          "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review..."
+        }
+      ],
+      "generatedAt": "2026-12-24T07:45:57.192Z"
+    },
+    {
+      "category": "macro",
+      "label": "Macro & Markets",
+      "color": "#3dd6c8",
+      "items": [
+        {
+          "title": "Carlsberg and Pernod chase growth in India with stock market listings",
+          "url": "https://www.ft.com/content/d65ad505-c790-424c-9769-9a9c6ffa8fc4?syn-25a6b1a6=1",
+          "content": "Shares in Danish brewer’s local unit soar on their debut in Mumbai after near-$400mn IPO",
+          "source": "FT Markets",
+          "publishedAt": "Thu, 24 Dec 2026 06:07:06 GMT",
+          "summary": "Shares in Danish brewer’s local unit soar on their debut in Mumbai after near-$400mn IPO..."
+        },
+        {
+          "title": "The SpaceX moonshot | FT Film",
+          "url": "https://www.ft.com/content/1e85e63f-dc8c-40a4-b47d-76f3ce231ca1",
+          "content": "SpaceX’s $1.8tn IPO: can Musk deliver?",
+          "source": "FT Markets",
+          "publishedAt": "Thu, 24 Dec 2026 05:01:35 GMT",
+          "summary": "SpaceX’s $1.8tn IPO: can Musk deliver?..."
+        },
+        {
+          "title": "\n        How private credit toughed out its annus horribilis\n      ",
+          "url": "https://www.economist.com/finance-and-economics/2026/12/21/how-private-credit-toughed-out-its-annus-horribilis",
+          "content": "Rising defaults threaten a sequel",
+          "source": "The Economist",
+          "publishedAt": "Mon, 21 Dec 2026 13:45:56 +0000",
+          "summary": "Rising defaults threaten a sequel..."
+        },
+        {
+          "title": "\n        Which economy did best in 2026?\n      ",
+          "url": "https://www.economist.com/finance-and-economics/2026/12/20/which-economy-did-best-in-2026",
+          "content": "Our coveted gong considers GDP, stock-market returns, inflation and jobs",
+          "source": "The Economist",
+          "publishedAt": "Sun, 20 Dec 2026 15:56:00 +0000",
+          "summary": "Our coveted gong considers GDP, stock-market returns, inflation and jobs..."
+        },
+        {
+          "title": "China accuses U.S. of abusing trade remedies and export controls in 2026 WTO report",
+          "url": "https://seekingalpha.com/news/4686520-china-accuses-us-of-abusing-trade-remedies-and-export-controls-in-2026-wto-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "content": "",
+          "source": "Seeking Alpha",
+          "publishedAt": "Thu, 24 Dec 2026 02:39:45 -0500",
+          "summary": "..."
+        },
+        {
+          "title": "Waton Financial files to sell up to 10M units at $0.55 per share",
+          "url": "https://seekingalpha.com/news/4686536-waton-financial-files-to-sell-up-to-10m-units-at-0_55-per-share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "content": "",
+          "source": "Seeking Alpha",
+          "publishedAt": "Thu, 24 Dec 2026 02:16:15 -0500",
+          "summary": "..."
+        },
+        {
+          "title": "Sebi's big rule reset! FPI relief, SME IPO overhaul and tighter market rules explained ",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/sebis-big-rule-reset-fpi-relief-sme-ipo-overhaul-and-tighter-market-rules-explained/videoshow/137006526.cms",
+          "content": " ",
+          "source": "ET Markets",
+          "publishedAt": "Thu, 24 Dec 2026 12:34:03 +0530",
+          "summary": " ..."
+        },
+        {
+          "title": "Japan bond yields steady as government plans unchanged debt issuance ",
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/japan-bond-yields-steady-as-government-plans-unchanged-debt-issuance/articleshow/137004106.cms",
+          "content": "Japanese government bond yields remained stable after the government announced plans to maintain bond issuance at 168.5 trillion yen next fiscal year. The decision eased supply concerns, while BOJ Governor Kazuo Ueda's comments on AI-driven inflation had limited immediate market impact.",
+          "source": "ET Markets",
+          "publishedAt": "Thu, 24 Dec 2026 11:07:38 +0530",
+          "summary": "Japanese government bond yields remained stable after the government announced plans to maintain bond issuance at 168.5 trillion yen next fiscal year. The decision eased supply concerns, while BOJ Gov..."
+        }
+      ],
+      "generatedAt": "2026-12-24T07:45:58.599Z"
+    },
+    {
+      "category": "breakthroughs",
+      "label": "Science Breakthroughs",
+      "color": "#ff6b6b",
+      "items": [
+        {
+          "title": "Squeaky sneakers and a big Schrödinger’s cat — the <i>Nature Podcast</i> highlights of 2026",
+          "url": "https://www.nature.com/articles/d41586-026-03924-0",
+          "content": "",
+          "source": "Nature",
+          "publishedAt": "2026-12-23T00:00:00.000Z",
+          "summary": "..."
+        },
+        {
+          "title": "Stabilizing low work function by basic phenoxides for organic photovoltaics",
+          "url": "https://www.nature.com/articles/s41586-026-11569-2",
+          "content": "",
+          "source": "Nature",
+          "publishedAt": "2026-12-23T00:00:00.000Z",
+          "summary": "..."
+        },
+        {
+          "title": "Are we starting statins too late? A study of nearly 20,000 young adults offers clues",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261223070714.htm",
+          "content": "A study of nearly 20,000 high-risk adults under 40 linked regular statin use to a lower risk of major cardiovascular events over five years. The findings suggest that starting cholesterol-lowering treatment earlier in life could offer meaningful heart protection.",
+          "source": "Science Daily",
+          "publishedAt": "Wed, 23 Dec 2026 12:09:57 EST",
+          "summary": "A study of nearly 20,000 high-risk adults under 40 linked regular statin use to a lower risk of major cardiovascular events over five years. The findings suggest that starting cholesterol-lowering tre..."
+        },
+        {
+          "title": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm",
+          "content": "Scientists analyzing Apollo 17 samples discovered a mysterious sulfur signature unlike anything found on Earth. It could reveal evidence of the Moon’s ancient atmosphere or preserve chemical traces of the planetary collision that created it.",
+          "source": "Science Daily",
+          "publishedAt": "Tue, 22 Dec 2026 08:59:40 EST",
+          "summary": "Scientists analyzing Apollo 17 samples discovered a mysterious sulfur signature unlike anything found on Earth. It could reveal evidence of the Moon’s ancient atmosphere or preserve chemical traces of..."
+        },
+        {
+          "title": "One of the most intricate planetary missions ever stung by its own complexity",
+          "url": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
+          "content": "BepiColombo's failure to ditch its sunshield could have limited impacts on scientific return.",
+          "source": "Ars Technica",
+          "publishedAt": "Wed, 23 Dec 2026 19:00:10 +0000",
+          "summary": "BepiColombo's failure to ditch its sunshield could have limited impacts on scientific return...."
+        },
+        {
+          "title": "Hundreds of papers include randomly generated data",
+          "url": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
+          "content": "Only a subset of cases present the random data as genuine, though.",
+          "source": "Ars Technica",
+          "publishedAt": "Wed, 23 Dec 2026 17:50:51 +0000",
+          "summary": "Only a subset of cases present the random data as genuine, though...."
+        }
+      ],
+      "generatedAt": "2026-12-24T07:45:59.701Z"
+    },
+    {
+      "category": "builder",
+      "label": "Builder & Product",
+      "color": "#c084fc",
+      "items": [
+        {
+          "title": "OneText (YC W23) Is Hiring an Engineering Leader (Remote or SF Bay Area)",
+          "url": "https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c",
+          "content": "Article URL: https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c\nComments URL: https://news.ycombinator.com/item?id=51034329\nPoints: 0\n# Comments: 0",
+          "source": "Hacker News",
+          "publishedAt": "Thu, 24 Dec 2026 07:01:01 +0000",
+          "summary": "Article URL: https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c\nComments URL: https://news.ycombinator.com/item?id=51034329\nPoints: 0\n# Comments: 0..."
+        },
+        {
+          "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+          "url": "https://www.fermionresearch.com/research/neutrino-2/",
+          "content": "Article URL: https://www.fermionresearch.com/research/neutrino-2/\nComments URL: https://news.ycombinator.com/item?id=51033885\nPoints: 107\n# Comments: 13",
+          "source": "Hacker News",
+          "publishedAt": "Thu, 24 Dec 2026 06:01:58 +0000",
+          "summary": "Article URL: https://www.fermionresearch.com/research/neutrino-2/\nComments URL: https://news.ycombinator.com/item?id=51033885\nPoints: 107\n# Comments: 13..."
+        }
+      ],
+      "generatedAt": "2026-12-24T07:46:02.885Z"
+    }
+  ]
+}
