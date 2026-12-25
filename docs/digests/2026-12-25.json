@@ -1,0 +1,238 @@
+{
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T07:57:58.295Z",
+  "categories": [
+    {
+      "category": "credit_risk",
+      "label": "Credit Risk & Regulatory",
+      "color": "#e8c547",
+      "items": [
+        {
+          "title": "Sector-specific household inflation uncertainty and monetary policy",
+          "url": "https://www.bankofengland.co.uk/working-paper/2026/sector-specific-household-inflation-uncertainty-and-monetary-policy",
+          "content": "Staff working papers set out research in progress by our staff, with the aim of encouraging comments and debate.",
+          "source": "Bank of England",
+          "publishedAt": "Fri, 18 Dec 2026 14:02:00 Z",
+          "summary": "Staff working papers set out research in progress by our staff, with the aim of encouraging comments and debate...."
+        },
+        {
+          "title": "Unpacking firm wage-setting using open-text data",
+          "url": "https://www.bankofengland.co.uk/working-paper/2026/unpacking-firm-wage-setting-using-open-text-data",
+          "content": "Staff working papers set out research in progress by our staff, with the aim of encouraging comments and debate.",
+          "source": "Bank of England",
+          "publishedAt": "Fri, 18 Dec 2026 14:01:00 Z",
+          "summary": "Staff working papers set out research in progress by our staff, with the aim of encouraging comments and debate...."
+        }
+      ],
+      "generatedAt": "2026-12-25T07:57:43.051Z"
+    },
+    {
+      "category": "ai_research",
+      "label": "AI & ML Research",
+      "color": "#5e8aff",
+      "items": [
+        {
+          "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+          "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+          "content": "",
+          "source": "Hugging Face",
+          "publishedAt": "Mon, 21 Dec 2026 18:12:39 GMT",
+          "summary": "..."
+        },
+        {
+          "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+          "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+          "content": "",
+          "source": "Hugging Face",
+          "publishedAt": "Mon, 21 Dec 2026 17:08:49 GMT",
+          "summary": "..."
+        },
+        {
+          "title": "Bringing real-time security oversight to AI agents",
+          "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+          "content": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+          "source": "DeepMind",
+          "publishedAt": "Tue, 22 Dec 2026 14:02:46 +0000",
+          "summary": "An early assessment of Google DeepMind’s built-in security oversight agent...."
+        },
+        {
+          "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+          "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+          "content": "",
+          "source": "DeepMind",
+          "publishedAt": "Wed, 16 Dec 2026 20:03:38 +0000",
+          "summary": "..."
+        },
+        {
+          "title": "AI is giving people an extreme case of future shock",
+          "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+          "content": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the…",
+          "source": "MIT Tech Review",
+          "publishedAt": "Thu, 24 Dec 2026 10:00:00 +0000",
+          "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropi..."
+        },
+        {
+          "title": "The problem with crop-based jet fuel",
+          "url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
+          "content": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes?  That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem eco-friendly because they’re…",
+          "source": "MIT Tech Review",
+          "publishedAt": "Wed, 23 Dec 2026 17:00:00 +0000",
+          "summary": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes?  That’s the promise of some sustainable aviation fuels, or SAFs, ..."
+        }
+      ],
+      "generatedAt": "2026-12-25T07:57:43.927Z"
+    },
+    {
+      "category": "macro",
+      "label": "Macro & Markets",
+      "color": "#3dd6c8",
+      "items": [
+        {
+          "title": "Wine investors toast gains after three years in the red",
+          "url": "https://www.ft.com/content/2d1b119a-1bb0-496f-bd37-99b7246084e0?syn-25a6b1a6=1",
+          "content": "Michael Burry’s endorsement helps restore confidence in market for vintage champagne and burgundy",
+          "source": "FT Markets",
+          "publishedAt": "Fri, 25 Dec 2026 05:00:18 GMT",
+          "summary": "Michael Burry’s endorsement helps restore confidence in market for vintage champagne and burgundy..."
+        },
+        {
+          "title": "Energy-importing countries paid $680bn extra for fuel in 2026",
+          "url": "https://www.ft.com/content/b86bd5f9-5c82-4830-8ddb-cb3d2fc12723?syn-25a6b1a6=1",
+          "content": "Iran war and Ukrainian attacks on Russian oil infrastructure pushed up costs",
+          "source": "FT Markets",
+          "publishedAt": "Fri, 25 Dec 2026 05:00:18 GMT",
+          "summary": "Iran war and Ukrainian attacks on Russian oil infrastructure pushed up costs..."
+        },
+        {
+          "title": "\n        How private credit toughed out its annus horribilis\n      ",
+          "url": "https://www.economist.com/finance-and-economics/2026/12/21/how-private-credit-toughed-out-its-annus-horribilis",
+          "content": "Rising defaults threaten a sequel",
+          "source": "The Economist",
+          "publishedAt": "Mon, 21 Dec 2026 13:45:56 +0000",
+          "summary": "Rising defaults threaten a sequel..."
+        },
+        {
+          "title": "\n        Which economy did best in 2026?\n      ",
+          "url": "https://www.economist.com/finance-and-economics/2026/12/20/which-economy-did-best-in-2026",
+          "content": "Our coveted gong considers GDP, stock-market returns, inflation and jobs",
+          "source": "The Economist",
+          "publishedAt": "Sun, 20 Dec 2026 15:56:00 +0000",
+          "summary": "Our coveted gong considers GDP, stock-market returns, inflation and jobs..."
+        },
+        {
+          "title": "Japan, China slip as most Asian and European markets remain closed for Christmas",
+          "url": "https://seekingalpha.com/news/4686702-japan-china-slip-as-most-asian-and-european-markets-remain-close-for-christmas?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "content": "",
+          "source": "Seeking Alpha",
+          "publishedAt": "Fri, 25 Dec 2026 01:13:00 -0500",
+          "summary": "..."
+        },
+        {
+          "title": "Western Gold raises C$1.56M; increases private placement to C$2.7M",
+          "url": "https://seekingalpha.com/news/4686703-western-gold-raises-c156m-increases-private-placement-to-c27m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "content": "",
+          "source": "Seeking Alpha",
+          "publishedAt": "Fri, 25 Dec 2026 00:51:56 -0500",
+          "summary": "..."
+        },
+        {
+          "title": "Up to 72% gains in 1 month! Cyberattack wave puts these 7 cybersecurity stocks on a tear. Own any? ",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/up-to-72-gains-in-1-month-cyberattack-wave-puts-these-7-cybersecurity-stocks-on-a-tear-own-any/slideshow/137033825.cms",
+          "content": "Investor interest in cybersecurity stocks has picked up amid concerns that increasingly advanced AI models could expose weaknesses in existing security systems.",
+          "source": "ET Markets",
+          "publishedAt": "Fri, 25 Dec 2026 11:22:47 +0530",
+          "summary": "Investor interest in cybersecurity stocks has picked up amid concerns that increasingly advanced AI models could expose weaknesses in existing security systems...."
+        },
+        {
+          "title": "Top 5 wealth destroyers of 2026 plunge up to 96% YoY: Check details ",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/top-5-wealth-destroyers-of-2026-plunge-up-to-96-yoy-check-details/slideshow/137032677.cms",
+          "content": "The following companies have been identified as the biggest wealth destroyers based on the percentage decline in their average market capitalisation between November 2025 and November 2026.",
+          "source": "ET Markets",
+          "publishedAt": "Fri, 25 Dec 2026 10:00:21 +0530",
+          "summary": "The following companies have been identified as the biggest wealth destroyers based on the percentage decline in their average market capitalisation between November 2025 and November 2026...."
+        }
+      ],
+      "generatedAt": "2026-12-25T07:57:45.193Z"
+    },
+    {
+      "category": "breakthroughs",
+      "label": "Science Breakthroughs",
+      "color": "#ff6b6b",
+      "items": [
+        {
+          "title": "Squeaky sneakers and a big Schrödinger’s cat — the <i>Nature Podcast</i> highlights of 2026",
+          "url": "https://www.nature.com/articles/d41586-026-03924-0",
+          "content": "",
+          "source": "Nature",
+          "publishedAt": "2026-12-23T00:00:00.000Z",
+          "summary": "..."
+        },
+        {
+          "title": "Stabilizing low work function by basic phenoxides for organic photovoltaics",
+          "url": "https://www.nature.com/articles/s41586-026-11569-2",
+          "content": "",
+          "source": "Nature",
+          "publishedAt": "2026-12-23T00:00:00.000Z",
+          "summary": "..."
+        },
+        {
+          "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+          "content": "A five-minute conversation with an AI chatbot convinced nearly one in three participants to abandon a false belief. Surprisingly, the chatbot was most persuasive when people thought they were speaking with a human expert.",
+          "source": "Science Daily",
+          "publishedAt": "Thu, 24 Dec 2026 06:11:57 EST",
+          "summary": "A five-minute conversation with an AI chatbot convinced nearly one in three participants to abandon a false belief. Surprisingly, the chatbot was most persuasive when people thought they were speaking..."
+        },
+        {
+          "title": "Are we starting statins too late? A study of nearly 20,000 young adults offers clues",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261223070714.htm",
+          "content": "A study of nearly 20,000 high-risk adults under 40 linked regular statin use to a lower risk of major cardiovascular events over five years. The findings suggest that starting cholesterol-lowering treatment earlier in life could offer meaningful heart protection.",
+          "source": "Science Daily",
+          "publishedAt": "Wed, 23 Dec 2026 12:09:57 EST",
+          "summary": "A study of nearly 20,000 high-risk adults under 40 linked regular statin use to a lower risk of major cardiovascular events over five years. The findings suggest that starting cholesterol-lowering tre..."
+        },
+        {
+          "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+          "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
+          "content": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
+          "source": "Ars Technica",
+          "publishedAt": "Thu, 24 Dec 2026 18:44:38 +0000",
+          "summary": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs..."
+        },
+        {
+          "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
+          "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
+          "content": "Watching Earth from spacecraft to understand what living planets look like.",
+          "source": "Ars Technica",
+          "publishedAt": "Thu, 24 Dec 2026 15:00:23 +0000",
+          "summary": "Watching Earth from spacecraft to understand what living planets look like...."
+        }
+      ],
+      "generatedAt": "2026-12-25T07:57:45.957Z"
+    },
+    {
+      "category": "builder",
+      "label": "Builder & Product",
+      "color": "#c084fc",
+      "items": [
+        {
+          "title": "CollectWise (YC F24) Is Hiring",
+          "url": "https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure",
+          "content": "Article URL: https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure\nComments URL: https://news.ycombinator.com/item?id=51046929\nPoints: 0\n# Comments: 0",
+          "source": "Hacker News",
+          "publishedAt": "Fri, 25 Dec 2026 07:01:20 +0000",
+          "summary": "Article URL: https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure\nComments URL: https://news.ycombinator.com/item?id=51046929\nPoints:..."
+        },
+        {
+          "title": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
+          "url": "https://regolith-desktop.com/",
+          "content": "Article URL: https://regolith-desktop.com/\nComments URL: https://news.ycombinator.com/item?id=51046821\nPoints: 5\n# Comments: 0",
+          "source": "Hacker News",
+          "publishedAt": "Fri, 25 Dec 2026 06:44:12 +0000",
+          "summary": "Article URL: https://regolith-desktop.com/\nComments URL: https://news.ycombinator.com/item?id=51046821\nPoints: 5\n# Comments: 0..."
+        }
+      ],
+      "generatedAt": "2026-12-25T07:57:58.295Z"
+    }
+  ]
+}
