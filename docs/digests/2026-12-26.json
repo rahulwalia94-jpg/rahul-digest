@@ -1,0 +1,206 @@
+{
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T07:41:01.027Z",
+  "categories": [
+    {
+      "category": "credit_risk",
+      "label": "Credit Risk & Regulatory",
+      "color": "#e8c547",
+      "items": [
+        {
+          "title": "Sector-specific household inflation uncertainty and monetary policy",
+          "url": "https://www.bankofengland.co.uk/working-paper/2026/sector-specific-household-inflation-uncertainty-and-monetary-policy",
+          "content": "Staff working papers set out research in progress by our staff, with the aim of encouraging comments and debate.",
+          "source": "Bank of England",
+          "publishedAt": "Fri, 18 Dec 2026 14:02:00 Z",
+          "summary": "Staff working papers set out research in progress by our staff, with the aim of encouraging comments and debate...."
+        },
+        {
+          "title": "Unpacking firm wage-setting using open-text data",
+          "url": "https://www.bankofengland.co.uk/working-paper/2026/unpacking-firm-wage-setting-using-open-text-data",
+          "content": "Staff working papers set out research in progress by our staff, with the aim of encouraging comments and debate.",
+          "source": "Bank of England",
+          "publishedAt": "Fri, 18 Dec 2026 14:01:00 Z",
+          "summary": "Staff working papers set out research in progress by our staff, with the aim of encouraging comments and debate...."
+        }
+      ],
+      "generatedAt": "2026-12-26T07:40:57.390Z"
+    },
+    {
+      "category": "ai_research",
+      "label": "AI & ML Research",
+      "color": "#5e8aff",
+      "items": [
+        {
+          "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+          "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+          "content": "",
+          "source": "Hugging Face",
+          "publishedAt": "Mon, 21 Dec 2026 18:12:39 GMT",
+          "summary": "..."
+        },
+        {
+          "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+          "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+          "content": "",
+          "source": "Hugging Face",
+          "publishedAt": "Mon, 21 Dec 2026 17:08:49 GMT",
+          "summary": "..."
+        },
+        {
+          "title": "Tiny trackers are unlocking the lives of insects",
+          "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+          "content": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching a single monarch butterfly migrate north,…",
+          "source": "MIT Tech Review",
+          "publishedAt": "Fri, 25 Dec 2026 10:00:00 +0000",
+          "summary": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, an..."
+        },
+        {
+          "title": "AI is giving people an extreme case of future shock",
+          "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+          "content": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the…",
+          "source": "MIT Tech Review",
+          "publishedAt": "Thu, 24 Dec 2026 10:00:00 +0000",
+          "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropi..."
+        }
+      ],
+      "generatedAt": "2026-12-26T07:40:57.857Z"
+    },
+    {
+      "category": "macro",
+      "label": "Macro & Markets",
+      "color": "#3dd6c8",
+      "items": [
+        {
+          "title": "Revolut and Monzo account for a quarter of UK bank fraud complaints",
+          "url": "https://www.ft.com/content/c2d34edd-4e66-4bd5-a8b4-ac89245af20b?syn-25a6b1a6=1",
+          "content": "Fintechs have been battling to combat financial crime after winning millions of customers",
+          "source": "FT Markets",
+          "publishedAt": "Sat, 26 Dec 2026 05:00:20 GMT",
+          "summary": "Fintechs have been battling to combat financial crime after winning millions of customers..."
+        },
+        {
+          "title": "China dominates DR Congo mining despite US drive for share of spoils",
+          "url": "https://www.ft.com/content/394c81c5-5f26-4f86-a682-5a9c3c519cee?syn-25a6b1a6=1",
+          "content": "A year after a deal was reached by Trump, America has made scant progress in securing minerals from central Africa",
+          "source": "FT Markets",
+          "publishedAt": "Sat, 26 Dec 2026 05:00:19 GMT",
+          "summary": "A year after a deal was reached by Trump, America has made scant progress in securing minerals from central Africa..."
+        },
+        {
+          "title": "\n        How private credit toughed out its annus horribilis\n      ",
+          "url": "https://www.economist.com/finance-and-economics/2026/12/21/how-private-credit-toughed-out-its-annus-horribilis",
+          "content": "Rising defaults threaten a sequel",
+          "source": "The Economist",
+          "publishedAt": "Mon, 21 Dec 2026 13:45:56 +0000",
+          "summary": "Rising defaults threaten a sequel..."
+        },
+        {
+          "title": "\n        Which economy did best in 2026?\n      ",
+          "url": "https://www.economist.com/finance-and-economics/2026/12/20/which-economy-did-best-in-2026",
+          "content": "Our coveted gong considers GDP, stock-market returns, inflation and jobs",
+          "source": "The Economist",
+          "publishedAt": "Sun, 20 Dec 2026 15:56:00 +0000",
+          "summary": "Our coveted gong considers GDP, stock-market returns, inflation and jobs..."
+        },
+        {
+          "title": "Corgi 0-3 Month T-Bill ETF declares $0.1072 dividend",
+          "url": "https://seekingalpha.com/news/4686740-corgi-0minus-3-month-t-bill-etf-declares-0_1072-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "content": "",
+          "source": "Seeking Alpha",
+          "publishedAt": "Fri, 25 Dec 2026 12:46:19 -0500",
+          "summary": "..."
+        },
+        {
+          "title": "Corgi 1-5 Year Investment Grade Corporate Bond ETF declares $0.1303 dividend",
+          "url": "https://seekingalpha.com/news/4686739-corgi-1minus-5-year-investment-grade-corporate-bond-etf-declares-0_1303-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "content": "",
+          "source": "Seeking Alpha",
+          "publishedAt": "Fri, 25 Dec 2026 12:45:57 -0500",
+          "summary": "..."
+        },
+        {
+          "title": "Concurrent Gainers: 4 stocks gain for 5 days in a row ",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/concurrent-gainers-4-stocks-gain-for-5-days-in-a-row/slideshow/137056066.cms",
+          "content": "4 stocks from the BSE 500 index advanced in all five consecutive sessions from  December 17 to December 24, delivering cumulative returns ranging from 3% to 13%.",
+          "source": "ET Markets",
+          "publishedAt": "Sat, 26 Dec 2026 12:30:41 +0530",
+          "summary": "4 stocks from the BSE 500 index advanced in all five consecutive sessions from  December 17 to December 24, delivering cumulative returns ranging from 3% to 13%...."
+        },
+        {
+          "title": "Worst Nifty losers of 2026: Infosys, HDFC Bank, 8 others that dragged the benchmark lower. See full list ",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/worst-nifty-losers-of-2026-infosys-hdfc-bank-8-others-that-dragged-the-benchmark-lower-see-full-list/slideshow/137053980.cms",
+          "content": "Here are the biggest laggards that have dragged the index down this year.",
+          "source": "ET Markets",
+          "publishedAt": "Sat, 26 Dec 2026 10:22:06 +0530",
+          "summary": "Here are the biggest laggards that have dragged the index down this year...."
+        }
+      ],
+      "generatedAt": "2026-12-26T07:40:58.899Z"
+    },
+    {
+      "category": "breakthroughs",
+      "label": "Science Breakthroughs",
+      "color": "#ff6b6b",
+      "items": [
+        {
+          "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+          "content": "A five-minute conversation with an AI chatbot convinced nearly one in three participants to abandon a false belief. Surprisingly, the chatbot was most persuasive when people thought they were speaking with a human expert.",
+          "source": "Science Daily",
+          "publishedAt": "Thu, 24 Dec 2026 06:11:57 EST",
+          "summary": "A five-minute conversation with an AI chatbot convinced nearly one in three participants to abandon a false belief. Surprisingly, the chatbot was most persuasive when people thought they were speaking..."
+        },
+        {
+          "title": "Are we starting statins too late? A study of nearly 20,000 young adults offers clues",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261223070714.htm",
+          "content": "A study of nearly 20,000 high-risk adults under 40 linked regular statin use to a lower risk of major cardiovascular events over five years. The findings suggest that starting cholesterol-lowering treatment earlier in life could offer meaningful heart protection.",
+          "source": "Science Daily",
+          "publishedAt": "Wed, 23 Dec 2026 12:09:57 EST",
+          "summary": "A study of nearly 20,000 high-risk adults under 40 linked regular statin use to a lower risk of major cardiovascular events over five years. The findings suggest that starting cholesterol-lowering tre..."
+        },
+        {
+          "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+          "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
+          "content": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
+          "source": "Ars Technica",
+          "publishedAt": "Thu, 24 Dec 2026 18:44:38 +0000",
+          "summary": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs..."
+        },
+        {
+          "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
+          "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
+          "content": "Watching Earth from spacecraft to understand what living planets look like.",
+          "source": "Ars Technica",
+          "publishedAt": "Thu, 24 Dec 2026 15:00:23 +0000",
+          "summary": "Watching Earth from spacecraft to understand what living planets look like...."
+        }
+      ],
+      "generatedAt": "2026-12-26T07:40:59.388Z"
+    },
+    {
+      "category": "builder",
+      "label": "Builder & Product",
+      "color": "#c084fc",
+      "items": [
+        {
+          "title": "You Are Not Google",
+          "url": "https://thiesen.dev/posts/you-are-not-google/",
+          "content": "Article URL: https://thiesen.dev/posts/you-are-not-google/\nComments URL: https://news.ycombinator.com/item?id=51057654\nPoints: 33\n# Comments: 6",
+          "source": "Hacker News",
+          "publishedAt": "Sat, 26 Dec 2026 05:10:08 +0000",
+          "summary": "Article URL: https://thiesen.dev/posts/you-are-not-google/\nComments URL: https://news.ycombinator.com/item?id=51057654\nPoints: 33\n# Comments: 6..."
+        },
+        {
+          "title": "FTLC is a _fast_ C and C++ compiler",
+          "url": "https://github.com/rysana-os/ftlc",
+          "content": "Article URL: https://github.com/rysana-os/ftlc\nComments URL: https://news.ycombinator.com/item?id=51056627\nPoints: 32\n# Comments: 20",
+          "source": "Hacker News",
+          "publishedAt": "Sat, 26 Dec 2026 02:35:56 +0000",
+          "summary": "Article URL: https://github.com/rysana-os/ftlc\nComments URL: https://news.ycombinator.com/item?id=51056627\nPoints: 32\n# Comments: 20..."
+        }
+      ],
+      "generatedAt": "2026-12-26T07:41:01.027Z"
+    }
+  ]
+}
