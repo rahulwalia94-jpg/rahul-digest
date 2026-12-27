@@ -1,0 +1,222 @@
+{
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T07:39:23.878Z",
+  "categories": [
+    {
+      "category": "credit_risk",
+      "label": "Credit Risk & Regulatory",
+      "color": "#e8c547",
+      "items": [
+        {
+          "title": "Sector-specific household inflation uncertainty and monetary policy",
+          "url": "https://www.bankofengland.co.uk/working-paper/2026/sector-specific-household-inflation-uncertainty-and-monetary-policy",
+          "content": "Staff working papers set out research in progress by our staff, with the aim of encouraging comments and debate.",
+          "source": "Bank of England",
+          "publishedAt": "Fri, 18 Dec 2026 14:02:00 Z",
+          "summary": "Staff working papers set out research in progress by our staff, with the aim of encouraging comments and debate...."
+        },
+        {
+          "title": "Unpacking firm wage-setting using open-text data",
+          "url": "https://www.bankofengland.co.uk/working-paper/2026/unpacking-firm-wage-setting-using-open-text-data",
+          "content": "Staff working papers set out research in progress by our staff, with the aim of encouraging comments and debate.",
+          "source": "Bank of England",
+          "publishedAt": "Fri, 18 Dec 2026 14:01:00 Z",
+          "summary": "Staff working papers set out research in progress by our staff, with the aim of encouraging comments and debate...."
+        }
+      ],
+      "generatedAt": "2026-12-27T07:39:20.761Z"
+    },
+    {
+      "category": "ai_research",
+      "label": "AI & ML Research",
+      "color": "#5e8aff",
+      "items": [
+        {
+          "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+          "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+          "content": "",
+          "source": "Hugging Face",
+          "publishedAt": "Mon, 21 Dec 2026 18:12:39 GMT",
+          "summary": "..."
+        },
+        {
+          "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+          "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+          "content": "",
+          "source": "Hugging Face",
+          "publishedAt": "Mon, 21 Dec 2026 17:08:49 GMT",
+          "summary": "..."
+        },
+        {
+          "title": "Bringing real-time security oversight to AI agents",
+          "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+          "content": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+          "source": "DeepMind",
+          "publishedAt": "Tue, 22 Dec 2026 14:02:46 +0000",
+          "summary": "An early assessment of Google DeepMind’s built-in security oversight agent...."
+        },
+        {
+          "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+          "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+          "content": "",
+          "source": "DeepMind",
+          "publishedAt": "Wed, 16 Dec 2026 20:03:38 +0000",
+          "summary": "..."
+        },
+        {
+          "title": "Tiny trackers are unlocking the lives of insects",
+          "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+          "content": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching a single monarch butterfly migrate north,…",
+          "source": "MIT Tech Review",
+          "publishedAt": "Fri, 25 Dec 2026 10:00:00 +0000",
+          "summary": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, an..."
+        },
+        {
+          "title": "AI is giving people an extreme case of future shock",
+          "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+          "content": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the…",
+          "source": "MIT Tech Review",
+          "publishedAt": "Thu, 24 Dec 2026 10:00:00 +0000",
+          "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropi..."
+        }
+      ],
+      "generatedAt": "2026-12-27T07:39:21.494Z"
+    },
+    {
+      "category": "macro",
+      "label": "Macro & Markets",
+      "color": "#3dd6c8",
+      "items": [
+        {
+          "title": "Wall Street’s value stocks beat growth by widest margin in decades",
+          "url": "https://www.ft.com/content/688da54d-66e7-4abe-8309-915ecbc58cbc?syn-25a6b1a6=1",
+          "content": "Stocks seen as protection against downturns have soared as AI rally has unwound",
+          "source": "FT Markets",
+          "publishedAt": "Sun, 27 Dec 2026 05:00:20 GMT",
+          "summary": "Stocks seen as protection against downturns have soared as AI rally has unwound..."
+        },
+        {
+          "title": "Private equity deal with corporate climate data group causes investor disquiet",
+          "url": "https://www.ft.com/content/c2084863-c2c0-41ab-b0be-40e166a62491?syn-25a6b1a6=1",
+          "content": "Critics say Permira’s agreement with CDP introduces a profit-driven business structure that will affect the flow of information",
+          "source": "FT Markets",
+          "publishedAt": "Sun, 27 Dec 2026 05:00:11 GMT",
+          "summary": "Critics say Permira’s agreement with CDP introduces a profit-driven business structure that will affect the flow of information..."
+        },
+        {
+          "title": "\n        How private credit toughed out its annus horribilis\n      ",
+          "url": "https://www.economist.com/finance-and-economics/2026/12/21/how-private-credit-toughed-out-its-annus-horribilis",
+          "content": "Rising defaults threaten a sequel",
+          "source": "The Economist",
+          "publishedAt": "Mon, 21 Dec 2026 13:45:56 +0000",
+          "summary": "Rising defaults threaten a sequel..."
+        },
+        {
+          "title": "\n        Which economy did best in 2026?\n      ",
+          "url": "https://www.economist.com/finance-and-economics/2026/12/20/which-economy-did-best-in-2026",
+          "content": "Our coveted gong considers GDP, stock-market returns, inflation and jobs",
+          "source": "The Economist",
+          "publishedAt": "Sun, 20 Dec 2026 15:56:00 +0000",
+          "summary": "Our coveted gong considers GDP, stock-market returns, inflation and jobs..."
+        },
+        {
+          "title": "Gold to bounce back in 2027 after record selloff: FT survey",
+          "url": "https://seekingalpha.com/news/4686749-gold-to-bounce-back-in-2027-after-record-selloff?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "content": "",
+          "source": "Seeking Alpha",
+          "publishedAt": "Sat, 26 Dec 2026 14:25:10 -0500",
+          "summary": "..."
+        },
+        {
+          "title": "Renault says no driving of certain Alpine A390s due to fire risk",
+          "url": "https://seekingalpha.com/news/4686748-renault-grounds-certain-alpine-a390s-over-fire-risk?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "content": "",
+          "source": "Seeking Alpha",
+          "publishedAt": "Sat, 26 Dec 2026 12:46:31 -0500",
+          "summary": "..."
+        },
+        {
+          "title": "Flat market, wild year: The lesson 2026 offers for 2027 ",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/flat-market-wild-year-the-lesson-2026-offers-for-2027/articleshow/137074927.cms",
+          "content": "The Nifty is down just 2.3% in 2026, but investors have endured war, an oil shock, inflation and a sharp market recovery. SAMCO Group founder Jimeet Modi outlines four key signals for 2027, the sectors with catch-up potential and strategies investors can use to navigate volatility.",
+          "source": "ET Markets",
+          "publishedAt": "Sun, 27 Dec 2026 10:00:00 +0530",
+          "summary": "The Nifty is down just 2.3% in 2026, but investors have endured war, an oil shock, inflation and a sharp market recovery. SAMCO Group founder Jimeet Modi outlines four key signals for 2027, the sector..."
+        },
+        {
+          "title": "4 penny stocks plunge up to 71% in six months. Do you own any? ",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/4-penny-stocks-plunge-up-to-71-in-six-months-do-you-own-any/slideshow/137074900.cms",
+          "content": "Four penny stocks from the BSE Smallcap index have plunged 34% to 71% over the past six months. Kalind, Motisons Jewellers, Pashupati Cotspin and Sadhana Nitro Chem feature among the worst performers in a screen of low-priced stocks with market capitalisation below Rs 1,000 crore.",
+          "source": "ET Markets",
+          "publishedAt": "Sun, 27 Dec 2026 09:50:35 +0530",
+          "summary": "Four penny stocks from the BSE Smallcap index have plunged 34% to 71% over the past six months. Kalind, Motisons Jewellers, Pashupati Cotspin and Sadhana Nitro Chem feature among the worst performers ..."
+        }
+      ],
+      "generatedAt": "2026-12-27T07:39:22.752Z"
+    },
+    {
+      "category": "breakthroughs",
+      "label": "Science Breakthroughs",
+      "color": "#ff6b6b",
+      "items": [
+        {
+          "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+          "content": "A five-minute conversation with an AI chatbot convinced nearly one in three participants to abandon a false belief. Surprisingly, the chatbot was most persuasive when people thought they were speaking with a human expert.",
+          "source": "Science Daily",
+          "publishedAt": "Thu, 24 Dec 2026 06:11:57 EST",
+          "summary": "A five-minute conversation with an AI chatbot convinced nearly one in three participants to abandon a false belief. Surprisingly, the chatbot was most persuasive when people thought they were speaking..."
+        },
+        {
+          "title": "Are we starting statins too late? A study of nearly 20,000 young adults offers clues",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261223070714.htm",
+          "content": "A study of nearly 20,000 high-risk adults under 40 linked regular statin use to a lower risk of major cardiovascular events over five years. The findings suggest that starting cholesterol-lowering treatment earlier in life could offer meaningful heart protection.",
+          "source": "Science Daily",
+          "publishedAt": "Wed, 23 Dec 2026 12:09:57 EST",
+          "summary": "A study of nearly 20,000 high-risk adults under 40 linked regular statin use to a lower risk of major cardiovascular events over five years. The findings suggest that starting cholesterol-lowering tre..."
+        },
+        {
+          "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+          "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
+          "content": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
+          "source": "Ars Technica",
+          "publishedAt": "Thu, 24 Dec 2026 18:44:38 +0000",
+          "summary": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs..."
+        },
+        {
+          "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
+          "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
+          "content": "Watching Earth from spacecraft to understand what living planets look like.",
+          "source": "Ars Technica",
+          "publishedAt": "Thu, 24 Dec 2026 15:00:23 +0000",
+          "summary": "Watching Earth from spacecraft to understand what living planets look like...."
+        }
+      ],
+      "generatedAt": "2026-12-27T07:39:23.414Z"
+    },
+    {
+      "category": "builder",
+      "label": "Builder & Product",
+      "color": "#c084fc",
+      "items": [
+        {
+          "title": "Dav1d 1.6.0 Concorde",
+          "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+          "content": "Article URL: https://jbkempf.com/blog/2026/dav1d-1.6.0/\nComments URL: https://news.ycombinator.com/item?id=51071146\nPoints: 10\n# Comments: 1",
+          "source": "Hacker News",
+          "publishedAt": "Sun, 27 Dec 2026 06:48:48 +0000",
+          "summary": "Article URL: https://jbkempf.com/blog/2026/dav1d-1.6.0/\nComments URL: https://news.ycombinator.com/item?id=51071146\nPoints: 10\n# Comments: 1..."
+        },
+        {
+          "title": "Stryker – What is mutation testing?",
+          "url": "https://stryker-mutator.io/docs/",
+          "content": "Article URL: https://stryker-mutator.io/docs/\nComments URL: https://news.ycombinator.com/item?id=51071138\nPoints: 10\n# Comments: 0",
+          "source": "Hacker News",
+          "publishedAt": "Sun, 27 Dec 2026 06:47:44 +0000",
+          "summary": "Article URL: https://stryker-mutator.io/docs/\nComments URL: https://news.ycombinator.com/item?id=51071138\nPoints: 10\n# Comments: 0..."
+        }
+      ],
+      "generatedAt": "2026-12-27T07:39:23.878Z"
+    }
+  ]
+}
