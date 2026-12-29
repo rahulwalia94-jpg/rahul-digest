@@ -1,0 +1,222 @@
+{
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T08:44:01.812Z",
+  "categories": [
+    {
+      "category": "credit_risk",
+      "label": "Credit Risk & Regulatory",
+      "color": "#e8c547",
+      "items": [
+        {
+          "title": "Sector-specific household inflation uncertainty and monetary policy",
+          "url": "https://www.bankofengland.co.uk/working-paper/2026/sector-specific-household-inflation-uncertainty-and-monetary-policy",
+          "content": "Staff working papers set out research in progress by our staff, with the aim of encouraging comments and debate.",
+          "source": "Bank of England",
+          "publishedAt": "Fri, 18 Dec 2026 14:02:00 Z",
+          "summary": "Staff working papers set out research in progress by our staff, with the aim of encouraging comments and debate...."
+        },
+        {
+          "title": "Unpacking firm wage-setting using open-text data",
+          "url": "https://www.bankofengland.co.uk/working-paper/2026/unpacking-firm-wage-setting-using-open-text-data",
+          "content": "Staff working papers set out research in progress by our staff, with the aim of encouraging comments and debate.",
+          "source": "Bank of England",
+          "publishedAt": "Fri, 18 Dec 2026 14:01:00 Z",
+          "summary": "Staff working papers set out research in progress by our staff, with the aim of encouraging comments and debate...."
+        }
+      ],
+      "generatedAt": "2026-12-29T08:43:56.395Z"
+    },
+    {
+      "category": "ai_research",
+      "label": "AI & ML Research",
+      "color": "#5e8aff",
+      "items": [
+        {
+          "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+          "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+          "content": "",
+          "source": "Hugging Face",
+          "publishedAt": "Mon, 21 Dec 2026 18:12:39 GMT",
+          "summary": "..."
+        },
+        {
+          "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+          "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+          "content": "",
+          "source": "Hugging Face",
+          "publishedAt": "Mon, 21 Dec 2026 17:08:49 GMT",
+          "summary": "..."
+        },
+        {
+          "title": "Dedicated cryptanalysis safeguards for Gemini",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+          "content": "",
+          "source": "DeepMind",
+          "publishedAt": "Sun, 27 Dec 2026 14:50:31 +0000",
+          "summary": "..."
+        },
+        {
+          "title": "Bringing real-time security oversight to AI agents",
+          "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+          "content": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+          "source": "DeepMind",
+          "publishedAt": "Tue, 22 Dec 2026 14:02:46 +0000",
+          "summary": "An early assessment of Google DeepMind’s built-in security oversight agent...."
+        },
+        {
+          "title": "This invisible light could make indoor air safer",
+          "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+          "content": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, or—if new disease-zapping lamps catch on—a beam of invisible ultraviolet light could kill it. These lamps, which use a light called…",
+          "source": "MIT Tech Review",
+          "publishedAt": "Mon, 28 Dec 2026 10:00:00 +0000",
+          "summary": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might..."
+        },
+        {
+          "title": "What’s next in space for 2027",
+          "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+          "content": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated satellite in lieu of the simple, beachball-size Sputnik, which survived in Earth’s orbit for only…",
+          "source": "MIT Tech Review",
+          "publishedAt": "Mon, 28 Dec 2026 10:00:00 +0000",
+          "summary": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a m..."
+        }
+      ],
+      "generatedAt": "2026-12-29T08:43:57.270Z"
+    },
+    {
+      "category": "macro",
+      "label": "Macro & Markets",
+      "color": "#3dd6c8",
+      "items": [
+        {
+          "title": "European IPOs buck global trend to shrink in 2026 ",
+          "url": "https://www.ft.com/content/5325fdfe-333f-47cc-89df-28e8b371a901?syn-25a6b1a6=1",
+          "content": "Many candidates shifted plans due to volatile geopolitics and turmoil in key sectors such as software and defence",
+          "source": "FT Markets",
+          "publishedAt": "Tue, 29 Dec 2026 05:00:12 GMT",
+          "summary": "Many candidates shifted plans due to volatile geopolitics and turmoil in key sectors such as software and defence..."
+        },
+        {
+          "title": "10 ‘grey swans’ for markets in 2027",
+          "url": "https://www.ft.com/content/2ec0916f-3e6b-42b9-9f41-86987fb46fc2?syn-25a6b1a6=1",
+          "content": "Some scenarios that might be underpriced by investors in the year ahead",
+          "source": "FT Markets",
+          "publishedAt": "Tue, 29 Dec 2026 05:00:12 GMT",
+          "summary": "Some scenarios that might be underpriced by investors in the year ahead..."
+        },
+        {
+          "title": "\n        AI is making recruiters return to old talent-hunting ways\n      ",
+          "url": "https://www.economist.com/finance-and-economics/2026/12/28/ai-is-making-recruiters-return-to-old-talent-hunting-ways",
+          "content": "Bot-generated CVs are eroding the value of digital applications",
+          "source": "The Economist",
+          "publishedAt": "Mon, 28 Dec 2026 18:44:36 +0000",
+          "summary": "Bot-generated CVs are eroding the value of digital applications..."
+        },
+        {
+          "title": "\n        How private credit toughed out its annus horribilis\n      ",
+          "url": "https://www.economist.com/finance-and-economics/2026/12/21/how-private-credit-toughed-out-its-annus-horribilis",
+          "content": "Rising defaults threaten a sequel",
+          "source": "The Economist",
+          "publishedAt": "Mon, 21 Dec 2026 13:45:56 +0000",
+          "summary": "Rising defaults threaten a sequel..."
+        },
+        {
+          "title": "Michael Burry says AI bubble is busted, questions Nvidia's reliance on Jensen Huang",
+          "url": "https://seekingalpha.com/news/4687083-michael-burry-says-ai-bubble-is-busted-questions-nvidias-reliance-on-jensen-huang?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "content": "",
+          "source": "Seeking Alpha",
+          "publishedAt": "Tue, 29 Dec 2026 03:27:42 -0500",
+          "summary": "..."
+        },
+        {
+          "title": "VanEck Technology TruSector ETF declares quarterly distribution of $0.0313",
+          "url": "https://seekingalpha.com/news/4687117-vaneck-technology-trusector-etf-declares-quarterly-distribution-of-00313?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "content": "",
+          "source": "Seeking Alpha",
+          "publishedAt": "Tue, 29 Dec 2026 03:27:17 -0500",
+          "summary": "..."
+        },
+        {
+          "title": "Motilal Oswal spots the next big winners for 2027! 10 stocks across 4 themes to buy ",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/motilal-oswal-spots-the-next-big-winners-for-2027-10-stocks-across-4-themes-to-buy/slideshow/137130928.cms",
+          "content": "Motilal Oswal expects the Nifty to rise in 2027, with earnings per share forecast to grow 17%. Valuations stand at 18.6 times forward earnings, below the decade average, as the brokerage names ten stocks across four themes. BSE and RBL Bank represent financialisation, with target prices suggesting gains of 21% and 18%, respectively, from Monday's closes.",
+          "source": "ET Markets",
+          "publishedAt": "Tue, 29 Dec 2026 12:15:11 +0530",
+          "summary": "Motilal Oswal expects the Nifty to rise in 2027, with earnings per share forecast to grow 17%. Valuations stand at 18.6 times forward earnings, below the decade average, as the brokerage names ten sto..."
+        },
+        {
+          "title": "NSE, Jio Platforms among 50 stocks to see lock-in expiries in January. Do you own any? ",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/nse-jio-platforms-among-50-stocks-to-see-lock-in-expiries-in-january-do-you-own-any/slideshow/137130271.cms",
+          "content": "Nuvama estimates about 50 Indian stocks will see pre-listing shareholder lock-ins expire in January 2027. Through March, 149 stocks are projected to unlock shares worth more than $100 billion. January names include SBI Funds Management, HDB Financial Services, Anthem Biosciences, Jio Platforms and NSE, alongside Oravel Stays, Atomberg Technologies and Carlsberg India. Eligibility permits sales but does not signal that shareholders will sell; SBI’s January tranche totals 143.63 crore shares.",
+          "source": "ET Markets",
+          "publishedAt": "Tue, 29 Dec 2026 11:48:56 +0530",
+          "summary": "Nuvama estimates about 50 Indian stocks will see pre-listing shareholder lock-ins expire in January 2027. Through March, 149 stocks are projected to unlock shares worth more than $100 billion. January..."
+        }
+      ],
+      "generatedAt": "2026-12-29T08:43:58.510Z"
+    },
+    {
+      "category": "breakthroughs",
+      "label": "Science Breakthroughs",
+      "color": "#ff6b6b",
+      "items": [
+        {
+          "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+          "content": "A five-minute conversation with an AI chatbot convinced nearly one in three participants to abandon a false belief. Surprisingly, the chatbot was most persuasive when people thought they were speaking with a human expert.",
+          "source": "Science Daily",
+          "publishedAt": "Thu, 24 Dec 2026 06:11:57 EST",
+          "summary": "A five-minute conversation with an AI chatbot convinced nearly one in three participants to abandon a false belief. Surprisingly, the chatbot was most persuasive when people thought they were speaking..."
+        },
+        {
+          "title": "Are we starting statins too late? A study of nearly 20,000 young adults offers clues",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261223070714.htm",
+          "content": "A study of nearly 20,000 high-risk adults under 40 linked regular statin use to a lower risk of major cardiovascular events over five years. The findings suggest that starting cholesterol-lowering treatment earlier in life could offer meaningful heart protection.",
+          "source": "Science Daily",
+          "publishedAt": "Wed, 23 Dec 2026 12:09:57 EST",
+          "summary": "A study of nearly 20,000 high-risk adults under 40 linked regular statin use to a lower risk of major cardiovascular events over five years. The findings suggest that starting cholesterol-lowering tre..."
+        },
+        {
+          "title": "Trump's attempts to prop up coal aren't working",
+          "url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
+          "content": "Coal is down over 6% from a year ago, with wind and solar still expanding.",
+          "source": "Ars Technica",
+          "publishedAt": "Mon, 28 Dec 2026 21:06:04 +0000",
+          "summary": "Coal is down over 6% from a year ago, with wind and solar still expanding...."
+        },
+        {
+          "title": "Scientists turned fish cells into lasers",
+          "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
+          "content": "No word on whether the fish were ill-tempered, before or after the lasers.",
+          "source": "Ars Technica",
+          "publishedAt": "Mon, 28 Dec 2026 19:35:02 +0000",
+          "summary": "No word on whether the fish were ill-tempered, before or after the lasers...."
+        }
+      ],
+      "generatedAt": "2026-12-29T08:43:59.214Z"
+    },
+    {
+      "category": "builder",
+      "label": "Builder & Product",
+      "color": "#c084fc",
+      "items": [
+        {
+          "title": "Building a joyful and extensive font-testing machine",
+          "url": "https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/",
+          "content": "Article URL: https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/\nComments URL: https://news.ycombinator.com/item?id=51100388\nPoints: 7\n# Comments: 0",
+          "source": "Hacker News",
+          "publishedAt": "Tue, 29 Dec 2026 07:39:35 +0000",
+          "summary": "Article URL: https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/\nComments URL: https://news.ycombinator.com/item?id=51100388\nPoints: 7\n# Comments: 0..."
+        },
+        {
+          "title": "Ask HN: Did Anthropic succeed in their quest to become the most hated company?",
+          "url": "https://news.ycombinator.com/item?id=51100230",
+          "content": "Did Anthropic succeed in their quest to become the most hated company in the tech community?\nMicrosoft, Oracle, Tesla, Google got their fair share of hate and protests.\nBut judging by the online outrage and backlash against Anthropic not just on HN but all over the Internet, it seems we have a new champion of wrong doing.\nAnthropic justified its existence by fighting against the evil things OpenAI was doing, but they pushed evil to a new level.\nAlso, they seem to not care if users, scientists, researchers and competition are disliking them. They think they are intangible and that corporations will be happy to hand them the cash no questions asked. They also seem to think they have the politicians on their side.\nThey picture themselves as well invincible Goliaths not being bothered by protests of the small Davids of this world.\nComments URL: https://news.ycombinator.com/item?id=51100230\nPoints: 27\n# Comments: 8",
+          "source": "Hacker News",
+          "publishedAt": "Tue, 29 Dec 2026 07:17:37 +0000",
+          "summary": "Did Anthropic succeed in their quest to become the most hated company in the tech community?\nMicrosoft, Oracle, Tesla, Google got their fair share of hate and protests.\nBut judging by the online outra..."
+        }
+      ],
+      "generatedAt": "2026-12-29T08:44:01.812Z"
+    }
+  ]
+}
