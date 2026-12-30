@@ -1,0 +1,222 @@
+{
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T08:23:48.320Z",
+  "categories": [
+    {
+      "category": "credit_risk",
+      "label": "Credit Risk & Regulatory",
+      "color": "#e8c547",
+      "items": [
+        {
+          "title": "Sector-specific household inflation uncertainty and monetary policy",
+          "url": "https://www.bankofengland.co.uk/working-paper/2026/sector-specific-household-inflation-uncertainty-and-monetary-policy",
+          "content": "Staff working papers set out research in progress by our staff, with the aim of encouraging comments and debate.",
+          "source": "Bank of England",
+          "publishedAt": "Fri, 18 Dec 2026 14:02:00 Z",
+          "summary": "Staff working papers set out research in progress by our staff, with the aim of encouraging comments and debate...."
+        },
+        {
+          "title": "Unpacking firm wage-setting using open-text data",
+          "url": "https://www.bankofengland.co.uk/working-paper/2026/unpacking-firm-wage-setting-using-open-text-data",
+          "content": "Staff working papers set out research in progress by our staff, with the aim of encouraging comments and debate.",
+          "source": "Bank of England",
+          "publishedAt": "Fri, 18 Dec 2026 14:01:00 Z",
+          "summary": "Staff working papers set out research in progress by our staff, with the aim of encouraging comments and debate...."
+        }
+      ],
+      "generatedAt": "2026-12-30T08:23:41.511Z"
+    },
+    {
+      "category": "ai_research",
+      "label": "AI & ML Research",
+      "color": "#5e8aff",
+      "items": [
+        {
+          "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+          "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+          "content": "",
+          "source": "Hugging Face",
+          "publishedAt": "Mon, 21 Dec 2026 18:12:39 GMT",
+          "summary": "..."
+        },
+        {
+          "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+          "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+          "content": "",
+          "source": "Hugging Face",
+          "publishedAt": "Mon, 21 Dec 2026 17:08:49 GMT",
+          "summary": "..."
+        },
+        {
+          "title": "How will we know when we’ve found life beyond Earth?",
+          "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+          "content": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. Fifty years ago, an ungainly robot stood alone on the cold dry plains of Mars’s Chryse Planitia, extended its sampler arm, and scooped up a…",
+          "source": "MIT Tech Review",
+          "publishedAt": "Tue, 29 Dec 2026 10:00:00 +0000",
+          "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. Fifty yea..."
+        },
+        {
+          "title": "Four predictions for cybersecurity in 2027",
+          "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+          "content": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week in November, outages related to software updates—some rushed out to fix AI-discovered flaws—hit Microsoft, Amazon Web Services, JPMorgan Chase, Apple,…",
+          "source": "MIT Tech Review",
+          "publishedAt": "Tue, 29 Dec 2026 10:00:00 +0000",
+          "summary": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune...."
+        }
+      ],
+      "generatedAt": "2026-12-30T08:23:42.204Z"
+    },
+    {
+      "category": "macro",
+      "label": "Macro & Markets",
+      "color": "#3dd6c8",
+      "items": [
+        {
+          "title": "Bitcoin heads for worst year since FTX collapse over encryption fears",
+          "url": "https://www.ft.com/content/d0437e9e-4a48-422f-8aa9-c0b269c902b7?syn-25a6b1a6=1",
+          "content": "Investors worry that advances in AI and quantum computing could leave wallets open to attack",
+          "source": "FT Markets",
+          "publishedAt": "Wed, 30 Dec 2026 05:00:24 GMT",
+          "summary": "Investors worry that advances in AI and quantum computing could leave wallets open to attack..."
+        },
+        {
+          "title": "Wild swings in metals markets leave traders bracing for turbulence ahead",
+          "url": "https://www.ft.com/content/b793f35d-f81d-440b-bd7c-e6813d89abee?syn-25a6b1a6=1",
+          "content": "‘Insanely volatile’ trading triggered by geopolitics, speculators and global race for resources",
+          "source": "FT Markets",
+          "publishedAt": "Wed, 30 Dec 2026 05:00:13 GMT",
+          "summary": "‘Insanely volatile’ trading triggered by geopolitics, speculators and global race for resources..."
+        },
+        {
+          "title": "\n        Will the stock market crash at last in 2027?\n      ",
+          "url": "https://www.economist.com/finance-and-economics/2026/12/29/will-the-stock-market-crash-at-last-in-2027",
+          "content": "Not necessarily. But growth in profits looks unsustainably hot",
+          "source": "The Economist",
+          "publishedAt": "Tue, 29 Dec 2026 17:53:05 +0000",
+          "summary": "Not necessarily. But growth in profits looks unsustainably hot..."
+        },
+        {
+          "title": "\n        AI is making recruiters return to old talent-hunting ways\n      ",
+          "url": "https://www.economist.com/finance-and-economics/2026/12/28/ai-is-making-recruiters-return-to-old-talent-hunting-ways",
+          "content": "Bot-generated CVs are eroding the value of digital applications",
+          "source": "The Economist",
+          "publishedAt": "Mon, 28 Dec 2026 18:44:36 +0000",
+          "summary": "Bot-generated CVs are eroding the value of digital applications..."
+        },
+        {
+          "title": "Dream Finders Homes files Form S-3 for resale of 675K preferred shares and up to 161.1M Class A shares",
+          "url": "https://seekingalpha.com/news/4687386-dream-finders-homes-files-form-s-3-for-resale-of-675k-preferred-shares-and-up-to-1611m-class-a-shares?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "content": "",
+          "source": "Seeking Alpha",
+          "publishedAt": "Wed, 30 Dec 2026 02:27:15 -0500",
+          "summary": "..."
+        },
+        {
+          "title": "South Korea blocks Naver's $11.34B takeover of crypto exchange Upbit's parent, Dunamu",
+          "url": "https://seekingalpha.com/news/4687388-south-korea-blocks-navers-1134b-takeover-of-crypto-exchange-upbits-parent-dunamu?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "content": "",
+          "source": "Seeking Alpha",
+          "publishedAt": "Wed, 30 Dec 2026 01:41:10 -0500",
+          "summary": "..."
+        },
+        {
+          "title": "Micron shares fall 4.5% for seventh straight session: What's behind the decline? ",
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/micron-shares-fall-4-5-for-seventh-straight-session-whats-behind-the-decline/slideshow/137161445.cms",
+          "content": "Micron shares fell 4.5%, extending losses to seven sessions amid concerns over Chinese competition, easing memory chip prices and potential pressure on profitability despite record quarterly revenue.",
+          "source": "ET Markets",
+          "publishedAt": "Wed, 30 Dec 2026 12:15:50 +0530",
+          "summary": "Micron shares fell 4.5%, extending losses to seven sessions amid concerns over Chinese competition, easing memory chip prices and potential pressure on profitability despite record quarterly revenue...."
+        },
+        {
+          "title": "Critical Metals stock jumps: Why the Greenland rare-earth developer is back in focus ",
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/critical-metals-stock-jumps-why-the-greenland-rare-earth-developer-is-back-in-focus/slideshow/137161116.cms",
+          "content": "Critical Metals shares surged nearly 20% amid renewed US-China rare-earth supply concerns. Its Greenland mining project attracted investor interest, though funding challenges, delayed revenue and execution risks remain significant.",
+          "source": "ET Markets",
+          "publishedAt": "Wed, 30 Dec 2026 11:49:03 +0530",
+          "summary": "Critical Metals shares surged nearly 20% amid renewed US-China rare-earth supply concerns. Its Greenland mining project attracted investor interest, though funding challenges, delayed revenue and exec..."
+        }
+      ],
+      "generatedAt": "2026-12-30T08:23:43.596Z"
+    },
+    {
+      "category": "breakthroughs",
+      "label": "Science Breakthroughs",
+      "color": "#ff6b6b",
+      "items": [
+        {
+          "title": "Squeaky sneakers and a big Schrödinger’s cat — the <i>Nature Podcast</i> highlights of 2026",
+          "url": "https://www.nature.com/articles/d41586-026-03924-0",
+          "content": "",
+          "source": "Nature",
+          "publishedAt": "2026-12-23T00:00:00.000Z",
+          "summary": "..."
+        },
+        {
+          "title": "Stabilizing low work function by basic phenoxides for organic photovoltaics",
+          "url": "https://www.nature.com/articles/s41586-026-11569-2",
+          "content": "",
+          "source": "Nature",
+          "publishedAt": "2026-12-23T00:00:00.000Z",
+          "summary": "..."
+        },
+        {
+          "title": "Scientists discover a hidden weakness in drug-resistant breast cancer",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261229020631.htm",
+          "content": "Scientists have uncovered a hidden weakness in breast cancers that develop resistance to standard treatments. Targeting this vulnerability slowed tumor growth and extended survival in preclinical models, offering hope for a new treatment strategy.",
+          "source": "Science Daily",
+          "publishedAt": "Tue, 29 Dec 2026 04:46:34 EST",
+          "summary": "Scientists have uncovered a hidden weakness in breast cancers that develop resistance to standard treatments. Targeting this vulnerability slowed tumor growth and extended survival in preclinical mode..."
+        },
+        {
+          "title": "The zombie fungus that inspired “The Last of Us” has a disturbing new secret",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm",
+          "content": "Scientists have discovered that the zombie fungus behind The Last of Us can leave dead ants clinging to plants for at least 10 months. These remarkably persistent corpses often form eerie “graveyards” that could make fungal outbreaks appear more widespread than they really are.",
+          "source": "Science Daily",
+          "publishedAt": "Tue, 29 Dec 2026 18:18:10 EST",
+          "summary": "Scientists have discovered that the zombie fungus behind The Last of Us can leave dead ants clinging to plants for at least 10 months. These remarkably persistent corpses often form eerie “graveyards”..."
+        },
+        {
+          "title": "Politics overrules personal experience: partisanship and antidepressants",
+          "url": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
+          "content": "Reading people info on RFK Jr.'s statements makes an existing polarization worse.",
+          "source": "Ars Technica",
+          "publishedAt": "Tue, 29 Dec 2026 20:41:40 +0000",
+          "summary": "Reading people info on RFK Jr.'s statements makes an existing polarization worse...."
+        },
+        {
+          "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
+          "url": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
+          "content": "Five out of six times, the egg (including the yolk) was still intact after impact.",
+          "source": "Ars Technica",
+          "publishedAt": "Tue, 29 Dec 2026 18:10:01 +0000",
+          "summary": "Five out of six times, the egg (including the yolk) was still intact after impact...."
+        }
+      ],
+      "generatedAt": "2026-12-30T08:23:44.357Z"
+    },
+    {
+      "category": "builder",
+      "label": "Builder & Product",
+      "color": "#c084fc",
+      "items": [
+        {
+          "title": "Surging electricity investment is transforming life in the global south",
+          "url": "https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south",
+          "content": "Article URL: https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south\nComments URL: https://news.ycombinator.com/item?id=51115743\nPoints: 8\n# Comments: 1",
+          "source": "Hacker News",
+          "publishedAt": "Wed, 30 Dec 2026 07:44:12 +0000",
+          "summary": "Article URL: https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south\nComments URL: https://news.ycombinator.com/item?id=51115743\nPoints: 8\n# C..."
+        },
+        {
+          "title": "Beating Neural Nets with Code",
+          "url": "https://trinkle23897.github.io/beating-neural-nets/",
+          "content": "Article URL: https://trinkle23897.github.io/beating-neural-nets/\nComments URL: https://news.ycombinator.com/item?id=51115249\nPoints: 56\n# Comments: 10",
+          "source": "Hacker News",
+          "publishedAt": "Wed, 30 Dec 2026 06:35:19 +0000",
+          "summary": "Article URL: https://trinkle23897.github.io/beating-neural-nets/\nComments URL: https://news.ycombinator.com/item?id=51115249\nPoints: 56\n# Comments: 10..."
+        }
+      ],
+      "generatedAt": "2026-12-30T08:23:48.320Z"
+    }
+  ]
+}
