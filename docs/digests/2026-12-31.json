@@ -1,0 +1,222 @@
+{
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T08:26:37.450Z",
+  "categories": [
+    {
+      "category": "credit_risk",
+      "label": "Credit Risk & Regulatory",
+      "color": "#e8c547",
+      "items": [
+        {
+          "title": "Sector-specific household inflation uncertainty and monetary policy",
+          "url": "https://www.bankofengland.co.uk/working-paper/2026/sector-specific-household-inflation-uncertainty-and-monetary-policy",
+          "content": "Staff working papers set out research in progress by our staff, with the aim of encouraging comments and debate.",
+          "source": "Bank of England",
+          "publishedAt": "Fri, 18 Dec 2026 14:02:00 Z",
+          "summary": "Staff working papers set out research in progress by our staff, with the aim of encouraging comments and debate...."
+        },
+        {
+          "title": "Unpacking firm wage-setting using open-text data",
+          "url": "https://www.bankofengland.co.uk/working-paper/2026/unpacking-firm-wage-setting-using-open-text-data",
+          "content": "Staff working papers set out research in progress by our staff, with the aim of encouraging comments and debate.",
+          "source": "Bank of England",
+          "publishedAt": "Fri, 18 Dec 2026 14:01:00 Z",
+          "summary": "Staff working papers set out research in progress by our staff, with the aim of encouraging comments and debate...."
+        }
+      ],
+      "generatedAt": "2026-12-31T08:26:33.663Z"
+    },
+    {
+      "category": "ai_research",
+      "label": "AI & ML Research",
+      "color": "#5e8aff",
+      "items": [
+        {
+          "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+          "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+          "content": "",
+          "source": "Hugging Face",
+          "publishedAt": "Mon, 21 Dec 2026 18:12:39 GMT",
+          "summary": "..."
+        },
+        {
+          "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+          "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+          "content": "",
+          "source": "Hugging Face",
+          "publishedAt": "Mon, 21 Dec 2026 17:08:49 GMT",
+          "summary": "..."
+        },
+        {
+          "title": "Job titles of the future: Neural implant trainer",
+          "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+          "content": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days earlier, surgeons had implanted four microelectrode arrays in Harrell’s speech motor cortex, positioned to record commands his body could no…",
+          "source": "MIT Tech Review",
+          "publishedAt": "Wed, 30 Dec 2026 10:00:00 +0000",
+          "summary": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosi..."
+        },
+        {
+          "title": "Here are the climate highs and lows of 2026",
+          "url": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
+          "content": "Covering climate change in any given year requires making sense of a mishmash of advances and setbacks. We’re constantly bombarded with news of technological breakthroughs, market stumbles, policy progress, and worsening climate impacts. But 2026 was a particularly whiplash-inducing year. Renewable power smashed records around the world, and support for climate action is growing in…",
+          "source": "MIT Tech Review",
+          "publishedAt": "Wed, 30 Dec 2026 10:00:00 +0000",
+          "summary": "Covering climate change in any given year requires making sense of a mishmash of advances and setbacks. We’re constantly bombarded with news of technological breakthroughs, market stumbles, policy pro..."
+        }
+      ],
+      "generatedAt": "2026-12-31T08:26:34.116Z"
+    },
+    {
+      "category": "macro",
+      "label": "Macro & Markets",
+      "color": "#3dd6c8",
+      "items": [
+        {
+          "title": "Copper surges after Trump imposes new tariff ",
+          "url": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1",
+          "content": "15% levy on refined metal to take effect in January",
+          "source": "FT Markets",
+          "publishedAt": "Thu, 31 Dec 2026 06:15:06 GMT",
+          "summary": "15% levy on refined metal to take effect in January..."
+        },
+        {
+          "title": "Oil rises on fears of fresh Iran attack",
+          "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893",
+          "content": "Trump reported to be seriously weighing return to major military strikes",
+          "source": "FT Markets",
+          "publishedAt": "Thu, 31 Dec 2026 06:06:35 GMT",
+          "summary": "Trump reported to be seriously weighing return to major military strikes..."
+        },
+        {
+          "title": "\n        In praise of pessimistic newspapers\n      ",
+          "url": "https://www.economist.com/finance-and-economics/2026/12/30/in-praise-of-pessimistic-newspapers",
+          "content": "Why do the media report more bad news than good?",
+          "source": "The Economist",
+          "publishedAt": "Wed, 30 Dec 2026 11:23:28 +0000",
+          "summary": "Why do the media report more bad news than good?..."
+        },
+        {
+          "title": "\n        Which stock markets did best in 2026?\n      ",
+          "url": "https://www.economist.com/finance-and-economics/2026/12/30/which-stock-markets-did-best-in-2026",
+          "content": "Eastern European bourses were at the head of the field",
+          "source": "The Economist",
+          "publishedAt": "Wed, 30 Dec 2026 11:20:53 +0000",
+          "summary": "Eastern European bourses were at the head of the field..."
+        },
+        {
+          "title": "Google, Meta and TikTok lose bid to block California's youth social media law",
+          "url": "https://seekingalpha.com/news/4687766-google-meta-and-tiktok-lose-bid-to-block-californias-youth-social-media-law?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "content": "",
+          "source": "Seeking Alpha",
+          "publishedAt": "Thu, 31 Dec 2026 03:23:48 -0500",
+          "summary": "..."
+        },
+        {
+          "title": "JPMorgan Flexible Income ETF declares monthly distribution of $0.3059",
+          "url": "https://seekingalpha.com/news/4687773-jpmorgan-flexible-income-etf-declares-monthly-distribution-of-03059?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "content": "",
+          "source": "Seeking Alpha",
+          "publishedAt": "Thu, 31 Dec 2026 03:12:56 -0500",
+          "summary": "..."
+        },
+        {
+          "title": "Meta stock outlook: What should investors watch next? ",
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/meta-stock-outlook-what-should-investors-watch-next/slideshow/137190917.cms",
+          "content": "Meta shares fell 2.3% after AI chief Alexandr Wang apologised for controversial remarks about human intelligence and AI. The incident raises questions about Meta’s AI strategy, public messaging and technology’s potential impact on jobs, society and the global economy.",
+          "source": "ET Markets",
+          "publishedAt": "Thu, 31 Dec 2026 11:22:38 +0530",
+          "summary": "Meta shares fell 2.3% after AI chief Alexandr Wang apologised for controversial remarks about human intelligence and AI. The incident raises questions about Meta’s AI strategy, public messaging and te..."
+        },
+        {
+          "title": "India bonds buckle on last day of worst year in four ",
+          "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-buckle-on-last-day-of-worst-year-in-four/articleshow/137189462.cms",
+          "content": "Indian government bonds fell after hawkish Federal Reserve minutes strengthened expectations of US rate hikes. The benchmark 6.94% 2036 bond yield rose 2.5 basis points to 7.2964% on Thursday morning. Yields have gained 70 basis points in 2026 amid inflation, high oil prices and tighter policy. Traders are split on a 2027 rate increase, while state borrowing, Treasury bills and liquidity remain key market drivers.",
+          "source": "ET Markets",
+          "publishedAt": "Thu, 31 Dec 2026 11:14:38 +0530",
+          "summary": "Indian government bonds fell after hawkish Federal Reserve minutes strengthened expectations of US rate hikes. The benchmark 6.94% 2036 bond yield rose 2.5 basis points to 7.2964% on Thursday morning...."
+        }
+      ],
+      "generatedAt": "2026-12-31T08:26:35.256Z"
+    },
+    {
+      "category": "breakthroughs",
+      "label": "Science Breakthroughs",
+      "color": "#ff6b6b",
+      "items": [
+        {
+          "title": "Squeaky sneakers and a big Schrödinger’s cat — the <i>Nature Podcast</i> highlights of 2026",
+          "url": "https://www.nature.com/articles/d41586-026-03924-0",
+          "content": "",
+          "source": "Nature",
+          "publishedAt": "2026-12-23T00:00:00.000Z",
+          "summary": "..."
+        },
+        {
+          "title": "Stabilizing low work function by basic phenoxides for organic photovoltaics",
+          "url": "https://www.nature.com/articles/s41586-026-11569-2",
+          "content": "",
+          "source": "Nature",
+          "publishedAt": "2026-12-23T00:00:00.000Z",
+          "summary": "..."
+        },
+        {
+          "title": "Do New Year’s resolutions really work? Scientists have a surprising answer",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm",
+          "content": "Nearly six in ten people who responded to a yearlong study were still sticking to their New Year’s resolutions, challenging the popular belief that most inevitably fail. Surprisingly, traditional goal-setting advice made little difference, suggesting that a more flexible, long-term approach may be worth considering.",
+          "source": "Science Daily",
+          "publishedAt": "Wed, 30 Dec 2026 09:13:57 EST",
+          "summary": "Nearly six in ten people who responded to a yearlong study were still sticking to their New Year’s resolutions, challenging the popular belief that most inevitably fail. Surprisingly, traditional goal..."
+        },
+        {
+          "title": "Life on Mars could be hiding just millimeters beneath the surface",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261230080907.htm",
+          "content": "Life on Mars could be hiding just millimeters beneath the surface, drawing water from the air and remaining dormant for nearly the entire Martian year. Scientists have outlined five remarkable survival strategies that could help guide the search for living Martian microbes.",
+          "source": "Science Daily",
+          "publishedAt": "Wed, 30 Dec 2026 10:49:22 EST",
+          "summary": "Life on Mars could be hiding just millimeters beneath the surface, drawing water from the air and remaining dormant for nearly the entire Martian year. Scientists have outlined five remarkable surviva..."
+        },
+        {
+          "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
+          "url": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/",
+          "content": "\"Dozens of people spontaneously combust each year; it's just not widely reported.\"",
+          "source": "Ars Technica",
+          "publishedAt": "Wed, 30 Dec 2026 21:07:58 +0000",
+          "summary": "\"Dozens of people spontaneously combust each year; it's just not widely reported.\"..."
+        },
+        {
+          "title": "The Trump Administration doesn't have a science policy; it has four",
+          "url": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/",
+          "content": "The administration's approach to science is even more confused than it needs to be.",
+          "source": "Ars Technica",
+          "publishedAt": "Wed, 30 Dec 2026 20:12:33 +0000",
+          "summary": "The administration's approach to science is even more confused than it needs to be...."
+        }
+      ],
+      "generatedAt": "2026-12-31T08:26:35.889Z"
+    },
+    {
+      "category": "builder",
+      "label": "Builder & Product",
+      "color": "#c084fc",
+      "items": [
+        {
+          "title": "California Outlaws Free AI Tools That Won't Tag Your Pictures",
+          "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+          "content": "Article URL: https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging\nComments URL: https://news.ycombinator.com/item?id=51129875\nPoints: 12\n# Comments: 1",
+          "source": "Hacker News",
+          "publishedAt": "Thu, 31 Dec 2026 08:00:01 +0000",
+          "summary": "Article URL: https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging\nComments URL: https://news.ycombinator.com/item?id=51129875\nPoints: 12\n# Comments: 1..."
+        },
+        {
+          "title": "The Global Impact of El Niño, as Shown in NASA Imagery",
+          "url": "https://e360.yale.edu/digest/nasa-satellite-images-2026",
+          "content": "Article URL: https://e360.yale.edu/digest/nasa-satellite-images-2026\nComments URL: https://news.ycombinator.com/item?id=51129748\nPoints: 6\n# Comments: 0",
+          "source": "Hacker News",
+          "publishedAt": "Thu, 31 Dec 2026 07:40:04 +0000",
+          "summary": "Article URL: https://e360.yale.edu/digest/nasa-satellite-images-2026\nComments URL: https://news.ycombinator.com/item?id=51129748\nPoints: 6\n# Comments: 0..."
+        }
+      ],
+      "generatedAt": "2026-12-31T08:26:37.450Z"
+    }
+  ]
+}
