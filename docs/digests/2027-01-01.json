@@ -1,0 +1,238 @@
+{
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T08:48:51.172Z",
+  "categories": [
+    {
+      "category": "credit_risk",
+      "label": "Credit Risk & Regulatory",
+      "color": "#e8c547",
+      "items": [
+        {
+          "title": "Sector-specific household inflation uncertainty and monetary policy",
+          "url": "https://www.bankofengland.co.uk/working-paper/2026/sector-specific-household-inflation-uncertainty-and-monetary-policy",
+          "content": "Staff working papers set out research in progress by our staff, with the aim of encouraging comments and debate.",
+          "source": "Bank of England",
+          "publishedAt": "Fri, 18 Dec 2026 14:02:00 Z",
+          "summary": "Staff working papers set out research in progress by our staff, with the aim of encouraging comments and debate...."
+        },
+        {
+          "title": "Unpacking firm wage-setting using open-text data",
+          "url": "https://www.bankofengland.co.uk/working-paper/2026/unpacking-firm-wage-setting-using-open-text-data",
+          "content": "Staff working papers set out research in progress by our staff, with the aim of encouraging comments and debate.",
+          "source": "Bank of England",
+          "publishedAt": "Fri, 18 Dec 2026 14:01:00 Z",
+          "summary": "Staff working papers set out research in progress by our staff, with the aim of encouraging comments and debate...."
+        }
+      ],
+      "generatedAt": "2027-01-01T08:48:47.459Z"
+    },
+    {
+      "category": "ai_research",
+      "label": "AI & ML Research",
+      "color": "#5e8aff",
+      "items": [
+        {
+          "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+          "url": "https://huggingface.co/blog/agentic-resource-discovery",
+          "content": "",
+          "source": "Hugging Face",
+          "publishedAt": "Wed, 30 Dec 2026 00:00:00 GMT",
+          "summary": "..."
+        },
+        {
+          "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+          "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+          "content": "",
+          "source": "Hugging Face",
+          "publishedAt": "Mon, 21 Dec 2026 18:12:39 GMT",
+          "summary": "..."
+        },
+        {
+          "title": "Dedicated cryptanalysis safeguards for Gemini",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+          "content": "",
+          "source": "DeepMind",
+          "publishedAt": "Sun, 27 Dec 2026 14:50:31 +0000",
+          "summary": "..."
+        },
+        {
+          "title": "Bringing real-time security oversight to AI agents",
+          "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+          "content": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+          "source": "DeepMind",
+          "publishedAt": "Tue, 22 Dec 2026 14:02:46 +0000",
+          "summary": "An early assessment of Google DeepMind’s built-in security oversight agent...."
+        },
+        {
+          "title": "How Copenhagen charts a path forward for clean shipping",
+          "url": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
+          "content": "Denmark ranks among the top five countries in the Climate Change Performance Index, which tracks nations’ efforts to mitigate warming. But international transport—including shipping—is one of the Scandinavian nation’s largest industries, and it’s a notoriously dirty sector, accounting for 57% of the country’s emissions.  Waves spray up the sides of the banana-yellow electric ferry as…",
+          "source": "MIT Tech Review",
+          "publishedAt": "Thu, 31 Dec 2026 10:00:00 +0000",
+          "summary": "Denmark ranks among the top five countries in the Climate Change Performance Index, which tracks nations’ efforts to mitigate warming. But international transport—including shipping—is one of the Scan..."
+        },
+        {
+          "title": "Job titles of the future: Neural implant trainer",
+          "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+          "content": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days earlier, surgeons had implanted four microelectrode arrays in Harrell’s speech motor cortex, positioned to record commands his body could no…",
+          "source": "MIT Tech Review",
+          "publishedAt": "Wed, 30 Dec 2026 10:00:00 +0000",
+          "summary": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosi..."
+        }
+      ],
+      "generatedAt": "2027-01-01T08:48:48.249Z"
+    },
+    {
+      "category": "macro",
+      "label": "Macro & Markets",
+      "color": "#3dd6c8",
+      "items": [
+        {
+          "title": "Trump says ‘nothing imminent’ on Iran",
+          "url": "https://www.ft.com/content/5f3fc329-58a8-4fd6-bba2-ca1a603dd800",
+          "content": "Oil prices rose on Thursday amid speculation that the US plans a new wave of strikes",
+          "source": "FT Markets",
+          "publishedAt": "Fri, 01 Jan 2027 02:55:23 GMT",
+          "summary": "Oil prices rose on Thursday amid speculation that the US plans a new wave of strikes..."
+        },
+        {
+          "title": "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
+          "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
+          "content": "Traders fret over spectre of fresh flare-up of hostilities in the Middle East",
+          "source": "FT Markets",
+          "publishedAt": "Thu, 31 Dec 2026 23:03:47 GMT",
+          "summary": "Traders fret over spectre of fresh flare-up of hostilities in the Middle East..."
+        },
+        {
+          "title": "\n        In praise of pessimistic newspapers\n      ",
+          "url": "https://www.economist.com/finance-and-economics/2026/12/30/in-praise-of-pessimistic-newspapers",
+          "content": "Why do the media report more bad news than good?",
+          "source": "The Economist",
+          "publishedAt": "Wed, 30 Dec 2026 11:23:28 +0000",
+          "summary": "Why do the media report more bad news than good?..."
+        },
+        {
+          "title": "\n        Which stock markets did best in 2026?\n      ",
+          "url": "https://www.economist.com/finance-and-economics/2026/12/30/which-stock-markets-did-best-in-2026",
+          "content": "Eastern European bourses were at the head of the field",
+          "source": "The Economist",
+          "publishedAt": "Wed, 30 Dec 2026 11:20:53 +0000",
+          "summary": "Eastern European bourses were at the head of the field..."
+        },
+        {
+          "title": "Total Metals appoints Michael Dehn as CEO",
+          "url": "https://seekingalpha.com/news/4687936-total-metals-appoints-michael-dehn-as-ceo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "content": "",
+          "source": "Seeking Alpha",
+          "publishedAt": "Fri, 01 Jan 2027 03:45:17 -0500",
+          "summary": "..."
+        },
+        {
+          "title": "Oriental Rise Holdings reports 1H 2026 results",
+          "url": "https://seekingalpha.com/news/4687892-oriental-rise-holdings-reports-1h-2026-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "content": "",
+          "source": "Seeking Alpha",
+          "publishedAt": "Fri, 01 Jan 2027 02:47:59 -0500",
+          "summary": "..."
+        },
+        {
+          "title": "Can Nvidia regain investor confidence and reclaim its record valuation in 2027? ",
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/can-nvidia-regain-investor-confidence-and-reclaim-its-record-valuation-in-2027/slideshow/137218824.cms",
+          "content": "Nvidia shares plunged 28% in 2026, wiping out nearly $1.3 trillion in market value despite strong financial performance. Governance concerns, US export restrictions and intensifying AI chip competition weighed on sentiment. With historical data pointing to potential rebounds after sharp declines, investors are watching whether Nvidia can stage a comeback in 2027.",
+          "source": "ET Markets",
+          "publishedAt": "Fri, 01 Jan 2027 11:58:37 +0530",
+          "summary": "Nvidia shares plunged 28% in 2026, wiping out nearly $1.3 trillion in market value despite strong financial performance. Governance concerns, US export restrictions and intensifying AI chip competitio..."
+        },
+        {
+          "title": "Beyond Rate Cuts: What will shape India's fixed income markets in 2027? ",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/beyond-rate-cuts-what-will-shape-indias-fixed-income-markets-in-2027/articleshow/137217277.cms",
+          "content": "IndiaBonds co-founder Vishal Goenka expects at least 50 bps more RBI tightening, taking the repo rate to 6.5% or higher before a prolonged pause. He prefers 5-7 year government securities and select two-to-three-year corporate bonds yielding 10-11%.",
+          "source": "ET Markets",
+          "publishedAt": "Fri, 01 Jan 2027 11:43:51 +0530",
+          "summary": "IndiaBonds co-founder Vishal Goenka expects at least 50 bps more RBI tightening, taking the repo rate to 6.5% or higher before a prolonged pause. He prefers 5-7 year government securities and select t..."
+        }
+      ],
+      "generatedAt": "2027-01-01T08:48:49.635Z"
+    },
+    {
+      "category": "breakthroughs",
+      "label": "Science Breakthroughs",
+      "color": "#ff6b6b",
+      "items": [
+        {
+          "title": "Squeaky sneakers and a big Schrödinger’s cat — the <i>Nature Podcast</i> highlights of 2026",
+          "url": "https://www.nature.com/articles/d41586-026-03924-0",
+          "content": "",
+          "source": "Nature",
+          "publishedAt": "2026-12-23T00:00:00.000Z",
+          "summary": "..."
+        },
+        {
+          "title": "Stabilizing low work function by basic phenoxides for organic photovoltaics",
+          "url": "https://www.nature.com/articles/s41586-026-11569-2",
+          "content": "",
+          "source": "Nature",
+          "publishedAt": "2026-12-23T00:00:00.000Z",
+          "summary": "..."
+        },
+        {
+          "title": "Do New Year’s resolutions really work? Scientists have a surprising answer",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm",
+          "content": "Nearly six in ten people who responded to a yearlong study were still sticking to their New Year’s resolutions, challenging the popular belief that most inevitably fail. Surprisingly, traditional goal-setting advice made little difference, suggesting that a more flexible, long-term approach may be worth considering.",
+          "source": "Science Daily",
+          "publishedAt": "Wed, 30 Dec 2026 09:13:57 EST",
+          "summary": "Nearly six in ten people who responded to a yearlong study were still sticking to their New Year’s resolutions, challenging the popular belief that most inevitably fail. Surprisingly, traditional goal..."
+        },
+        {
+          "title": "Life on Mars could be hiding just millimeters beneath the surface",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261230080907.htm",
+          "content": "Life on Mars could be hiding just millimeters beneath the surface, drawing water from the air and remaining dormant for nearly the entire Martian year. Scientists have outlined five remarkable survival strategies that could help guide the search for living Martian microbes.",
+          "source": "Science Daily",
+          "publishedAt": "Wed, 30 Dec 2026 10:49:22 EST",
+          "summary": "Life on Mars could be hiding just millimeters beneath the surface, drawing water from the air and remaining dormant for nearly the entire Martian year. Scientists have outlined five remarkable surviva..."
+        },
+        {
+          "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
+          "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
+          "content": "Misidentified as fungus, humans apparently prepared them and stored them in the soil.",
+          "source": "Ars Technica",
+          "publishedAt": "Thu, 31 Dec 2026 13:00:55 +0000",
+          "summary": "Misidentified as fungus, humans apparently prepared them and stored them in the soil...."
+        },
+        {
+          "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
+          "url": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/",
+          "content": "\"Dozens of people spontaneously combust each year; it's just not widely reported.\"",
+          "source": "Ars Technica",
+          "publishedAt": "Wed, 30 Dec 2026 21:07:58 +0000",
+          "summary": "\"Dozens of people spontaneously combust each year; it's just not widely reported.\"..."
+        }
+      ],
+      "generatedAt": "2027-01-01T08:48:50.554Z"
+    },
+    {
+      "category": "builder",
+      "label": "Builder & Product",
+      "color": "#c084fc",
+      "items": [
+        {
+          "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+          "url": "https://github.com/openai/codex/issues/71902",
+          "content": "Article URL: https://github.com/openai/codex/issues/71902\nComments URL: https://news.ycombinator.com/item?id=51143884\nPoints: 72\n# Comments: 13",
+          "source": "Hacker News",
+          "publishedAt": "Fri, 01 Jan 2027 07:21:10 +0000",
+          "summary": "Article URL: https://github.com/openai/codex/issues/71902\nComments URL: https://news.ycombinator.com/item?id=51143884\nPoints: 72\n# Comments: 13..."
+        },
+        {
+          "title": "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube",
+          "url": "https://henrygetz.github.io/PhotoBomb3D/",
+          "content": "Hey Hacker News community, I just thought I'd share a fun project with you guys that I made for myself.\nTry me here: https://henrygetz.github.io/PhotoBomb3D/\nI've always loved making origami water bombs, and so for Christmas this year at a white elephant gift exchange, I used AI to turn a friend of mine's head into a cube map, and then an origami water bomb. Since nothing online had a high-quality, easy way to do this, I applied agentic engineering to create a solution.\nI also made this project out of curiosity to see how well AI can do at understanding 3D objects like origami. It took a fair amount of time iterating with Antigravity and Gemini 4 Hydrogen Xhigh, running asynchronously for a combined 30 hours between check-ins. The orchestrator model I used was Gemini 4 Neon High, which also did a very good job giving design feedback and critique.\nI included the cube map generation prompt in here as well because it actually took a fair amount of iteration to get right. I also added Minecraft block and head integration for fun, along with some folding animations in case you've never made one of these before, so it's really easy. In addition, I added the ability for it to project out from HDRIs and textures of things like planets. It easily supports visualizing texture changes and seeing how they will look on the final folded model, which I found incredibly helpful for my own use case.\nI'm really happy with how it turned out on both desktop and mobile. I hope it's helpful and interesting to you, and I would love any comments or feedback you guys have!\nHappy folding!\n(yes this is a new account post, sorry! I've read a lot of posts and things in the past years, just never had a reason to create an account)\nComments URL: https://news.ycombinator.com/item?id=51143447\nPoints: 25\n# Comments: 1",
+          "source": "Hacker News",
+          "publishedAt": "Fri, 01 Jan 2027 06:00:27 +0000",
+          "summary": "Hey Hacker News community, I just thought I'd share a fun project with you guys that I made for myself.\nTry me here: https://henrygetz.github.io/PhotoBomb3D/\nI've always loved making origami water bom..."
+        }
+      ],
+      "generatedAt": "2027-01-01T08:48:51.172Z"
+    }
+  ]
+}
