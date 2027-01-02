@@ -1,0 +1,222 @@
+{
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T08:14:06.399Z",
+  "categories": [
+    {
+      "category": "credit_risk",
+      "label": "Credit Risk & Regulatory",
+      "color": "#e8c547",
+      "items": [
+        {
+          "title": "Sector-specific household inflation uncertainty and monetary policy",
+          "url": "https://www.bankofengland.co.uk/working-paper/2026/sector-specific-household-inflation-uncertainty-and-monetary-policy",
+          "content": "Staff working papers set out research in progress by our staff, with the aim of encouraging comments and debate.",
+          "source": "Bank of England",
+          "publishedAt": "Fri, 18 Dec 2026 14:02:00 Z",
+          "summary": "Staff working papers set out research in progress by our staff, with the aim of encouraging comments and debate...."
+        },
+        {
+          "title": "Unpacking firm wage-setting using open-text data",
+          "url": "https://www.bankofengland.co.uk/working-paper/2026/unpacking-firm-wage-setting-using-open-text-data",
+          "content": "Staff working papers set out research in progress by our staff, with the aim of encouraging comments and debate.",
+          "source": "Bank of England",
+          "publishedAt": "Fri, 18 Dec 2026 14:01:00 Z",
+          "summary": "Staff working papers set out research in progress by our staff, with the aim of encouraging comments and debate...."
+        }
+      ],
+      "generatedAt": "2027-01-02T08:13:53.268Z"
+    },
+    {
+      "category": "ai_research",
+      "label": "AI & ML Research",
+      "color": "#5e8aff",
+      "items": [
+        {
+          "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+          "url": "https://huggingface.co/blog/agentic-resource-discovery",
+          "content": "",
+          "source": "Hugging Face",
+          "publishedAt": "Thu, 31 Dec 2026 00:00:00 GMT",
+          "summary": "..."
+        },
+        {
+          "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+          "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+          "content": "",
+          "source": "Hugging Face",
+          "publishedAt": "Mon, 21 Dec 2026 18:12:39 GMT",
+          "summary": "..."
+        },
+        {
+          "title": "Until breathing feels good",
+          "url": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/",
+          "content": "“Potential homicide on a farm,” Huxley says from the wallscreen. “Three suspects, all of them still on site. Come on, Cu. The fresh air will do you good.” He signs it simultaneously, either to butter her up or because he has his daughter this week and his hands are in the habit. Cu’s lost track…",
+          "source": "MIT Tech Review",
+          "publishedAt": "Fri, 01 Jan 2027 10:00:00 +0000",
+          "summary": "“Potential homicide on a farm,” Huxley says from the wallscreen. “Three suspects, all of them still on site. Come on, Cu. The fresh air will do you good.” He signs it simultaneously, either to butter ..."
+        },
+        {
+          "title": "How Copenhagen charts a path forward for clean shipping",
+          "url": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
+          "content": "Denmark ranks among the top five countries in the Climate Change Performance Index, which tracks nations’ efforts to mitigate warming. But international transport—including shipping—is one of the Scandinavian nation’s largest industries, and it’s a notoriously dirty sector, accounting for 57% of the country’s emissions.  Waves spray up the sides of the banana-yellow electric ferry as…",
+          "source": "MIT Tech Review",
+          "publishedAt": "Thu, 31 Dec 2026 10:00:00 +0000",
+          "summary": "Denmark ranks among the top five countries in the Climate Change Performance Index, which tracks nations’ efforts to mitigate warming. But international transport—including shipping—is one of the Scan..."
+        }
+      ],
+      "generatedAt": "2027-01-02T08:13:53.564Z"
+    },
+    {
+      "category": "macro",
+      "label": "Macro & Markets",
+      "color": "#3dd6c8",
+      "items": [
+        {
+          "title": "Lessons from the manager of a giant active mutual fund",
+          "url": "https://www.ft.com/content/9fe6abb6-2076-48ef-8f33-291b4ed7fa6e",
+          "content": "Takeaways for investors from a 40-year career as a star stockpicker at Fidelity",
+          "source": "FT Markets",
+          "publishedAt": "Sat, 02 Jan 2027 05:00:39 GMT",
+          "summary": "Takeaways for investors from a 40-year career as a star stockpicker at Fidelity..."
+        },
+        {
+          "title": "Peter Hargreaves’ Blue Whale fund to reduce Nvidia holding",
+          "url": "https://www.ft.com/content/6b43b126-0350-429c-9fa6-9a0aaa8ca6d7?syn-25a6b1a6=1",
+          "content": "Uncertainty over chipmaker’s future performance prompts reassessment at UK fund",
+          "source": "FT Markets",
+          "publishedAt": "Sat, 02 Jan 2027 05:00:30 GMT",
+          "summary": "Uncertainty over chipmaker’s future performance prompts reassessment at UK fund..."
+        },
+        {
+          "title": "\n        In praise of pessimistic newspapers\n      ",
+          "url": "https://www.economist.com/finance-and-economics/2026/12/30/in-praise-of-pessimistic-newspapers",
+          "content": "Why do the media report more bad news than good?",
+          "source": "The Economist",
+          "publishedAt": "Wed, 30 Dec 2026 11:23:28 +0000",
+          "summary": "Why do the media report more bad news than good?..."
+        },
+        {
+          "title": "\n        Which stock markets did best in 2026?\n      ",
+          "url": "https://www.economist.com/finance-and-economics/2026/12/30/which-stock-markets-did-best-in-2026",
+          "content": "Eastern European bourses were at the head of the field",
+          "source": "The Economist",
+          "publishedAt": "Wed, 30 Dec 2026 11:20:53 +0000",
+          "summary": "Eastern European bourses were at the head of the field..."
+        },
+        {
+          "title": "Value beats growth by 27.8 percentage points in 2026, marking biggest gap since 2000",
+          "url": "https://seekingalpha.com/news/4687972-value-beats-growth-by-278-percentage-points-in-2026-marking-biggest-gap-since-2000?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "content": "",
+          "source": "Seeking Alpha",
+          "publishedAt": "Fri, 01 Jan 2027 22:33:41 -0500",
+          "summary": "..."
+        },
+        {
+          "title": "U.S., Israel launch joint strikes on Iran",
+          "url": "https://seekingalpha.com/news/4687971-us-israel-launch-joint-strikes-on-iran?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "content": "",
+          "source": "Seeking Alpha",
+          "publishedAt": "Fri, 01 Jan 2027 18:52:43 -0500",
+          "summary": "..."
+        },
+        {
+          "title": "Binance Wallet suspends crypto relay services after security incident ",
+          "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/binance-wallet-suspends-crypto-relay-services-after-security-incident/articleshow/137242652.cms",
+          "content": "Following a security incident, Relay Protocol paused operations across blockchains, prompting Binance Wallet to suspend its route and blacklist Relay’s contracts. The move blocked approval requests through the bridge. Binance said incident-related losses were held in Relay’s contracts, while Binance bridge users lost nothing. Relay has not confirmed when services will resume, leaving users without a return date.",
+          "source": "ET Markets",
+          "publishedAt": "Sat, 02 Jan 2027 13:23:38 +0530",
+          "summary": "Following a security incident, Relay Protocol paused operations across blockchains, prompting Binance Wallet to suspend its route and blacklist Relay’s contracts. The move blocked approval requests th..."
+        },
+        {
+          "title": "Beyond the Nifty: 10 numbers that tell India's stock market story ",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/beyond-the-nifty-10-numbers-that-tell-indias-stock-market-story/slideshow/137242451.cms",
+          "content": "India's stock market crossed Rs 500 lakh crore in market capitalisation in 2026, while investor registrations, IPO fundraising and trading activity expanded. Here are 10 numbers capturing the market's evolution.",
+          "source": "ET Markets",
+          "publishedAt": "Sat, 02 Jan 2027 12:47:52 +0530",
+          "summary": "India's stock market crossed Rs 500 lakh crore in market capitalisation in 2026, while investor registrations, IPO fundraising and trading activity expanded. Here are 10 numbers capturing the market's..."
+        }
+      ],
+      "generatedAt": "2027-01-02T08:13:54.391Z"
+    },
+    {
+      "category": "breakthroughs",
+      "label": "Science Breakthroughs",
+      "color": "#ff6b6b",
+      "items": [
+        {
+          "title": "Squeaky sneakers and a big Schrödinger’s cat — the <i>Nature Podcast</i> highlights of 2026",
+          "url": "https://www.nature.com/articles/d41586-026-03924-0",
+          "content": "",
+          "source": "Nature",
+          "publishedAt": "2026-12-23T00:00:00.000Z",
+          "summary": "..."
+        },
+        {
+          "title": "Stabilizing low work function by basic phenoxides for organic photovoltaics",
+          "url": "https://www.nature.com/articles/s41586-026-11569-2",
+          "content": "",
+          "source": "Nature",
+          "publishedAt": "2026-12-23T00:00:00.000Z",
+          "summary": "..."
+        },
+        {
+          "title": "Do New Year’s resolutions really work? Scientists have a surprising answer",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm",
+          "content": "Nearly six in ten people who responded to a yearlong study were still sticking to their New Year’s resolutions, challenging the popular belief that most inevitably fail. Surprisingly, traditional goal-setting advice made little difference, suggesting that a more flexible, long-term approach may be worth considering.",
+          "source": "Science Daily",
+          "publishedAt": "Wed, 30 Dec 2026 09:13:57 EST",
+          "summary": "Nearly six in ten people who responded to a yearlong study were still sticking to their New Year’s resolutions, challenging the popular belief that most inevitably fail. Surprisingly, traditional goal..."
+        },
+        {
+          "title": "Life on Mars could be hiding just millimeters beneath the surface",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261230080907.htm",
+          "content": "Life on Mars could be hiding just millimeters beneath the surface, drawing water from the air and remaining dormant for nearly the entire Martian year. Scientists have outlined five remarkable survival strategies that could help guide the search for living Martian microbes.",
+          "source": "Science Daily",
+          "publishedAt": "Wed, 30 Dec 2026 10:49:22 EST",
+          "summary": "Life on Mars could be hiding just millimeters beneath the surface, drawing water from the air and remaining dormant for nearly the entire Martian year. Scientists have outlined five remarkable surviva..."
+        },
+        {
+          "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+          "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+          "content": "Math describing a soap solution flowing past an obstacle matches quantum behavior.",
+          "source": "Ars Technica",
+          "publishedAt": "Fri, 01 Jan 2027 19:01:50 +0000",
+          "summary": "Math describing a soap solution flowing past an obstacle matches quantum behavior...."
+        },
+        {
+          "title": "Bacterial debris can reset cells' internal clocks",
+          "url": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/",
+          "content": "Different cells respond differently, and we don't know what mediates the effect.",
+          "source": "Ars Technica",
+          "publishedAt": "Fri, 01 Jan 2027 17:01:02 +0000",
+          "summary": "Different cells respond differently, and we don't know what mediates the effect...."
+        }
+      ],
+      "generatedAt": "2027-01-02T08:13:54.856Z"
+    },
+    {
+      "category": "builder",
+      "label": "Builder & Product",
+      "color": "#c084fc",
+      "items": [
+        {
+          "title": "Blood language: More sweat and tears than proper benchmarking",
+          "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+          "content": "Article URL: https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1\nComments URL: https://news.ycombinator.com/item?id=51156787\nPoints: 62\n# Comments: 21",
+          "source": "Hacker News",
+          "publishedAt": "Sat, 02 Jan 2027 05:49:21 +0000",
+          "summary": "Article URL: https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1\nComments URL: https://news.ycombinator.com/item?id=51156787\nPoints: 62\n# Comments: 21..."
+        },
+        {
+          "title": "Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]",
+          "url": "https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf",
+          "content": "Article URL: https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf\nComments URL: https://news.ycombinator.com/item?id=51156396\nPoints: 38\n# Comments: 19",
+          "source": "Hacker News",
+          "publishedAt": "Sat, 02 Jan 2027 04:43:15 +0000",
+          "summary": "Article URL: https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf\nComments URL: https://news.ycombinator.com/item?id=51156396\nPoints: 38\n# Comments: 19..."
+        }
+      ],
+      "generatedAt": "2027-01-02T08:14:06.399Z"
+    }
+  ]
+}
